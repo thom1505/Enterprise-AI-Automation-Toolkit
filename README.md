@@ -1,26 +1,163 @@
-# Enterprise AI Automation Toolkit
+# Integrated Digital Transformation Research
 
-## v0.1 — Knowledge retrieval and human-review baseline
+**Enterprise AI | Digital Inclusion | Cyber Resilience |
+Innovation Ecosystems**
 
-An independent research prototype exploring auditable institutional knowledge and workflow automation. It uses lexical passage retrieval, source identifiers and content hashes, a local SQLite review queue, and event logging. It does not use an LLM, implement semantic retrieval, or deploy agents. No external network calls or API keys are needed. The demonstration policies are entirely fictional, not those of ITU, WASA or any other real organization.
+![Python](https://img.shields.io/badge/Python-3.11+-blue)
+![Version](https://img.shields.io/badge/version-0.1-blue)
+![Baseline tests](https://img.shields.io/badge/baseline_tests-4%2F4_passed-green)
+![Status](https://img.shields.io/badge/status-active_development-orange)
 
-### Run (Python 3.11+, standard library only)
+## Research Vision
 
-```powershell
-py -3.11 -m unittest discover -s tests -v
-py -3.11 assistant.py ask "What procurement approvals and quotations are required?"
-py -3.11 assistant.py review 1 approve
-py -3.11 assistant.py audit
+Develop an integrated, reproducible digital transformation
+framework supporting intelligent, inclusive, secure and
+evidence-based institutional development.
+
+The research combines artificial intelligence, data science,
+geographic information systems, computational modelling,
+workflow automation and responsible technology governance.
+
+The programme is informed by publicly advertised international
+development consultancy requirements, including those of the
+International Telecommunication Union (ITU).
+
+It is independent research and is not commissioned or
+endorsed by ITU.
+
+## Research Architecture
+
+```mermaid
+flowchart TD
+    A[Integrated Digital Transformation Research]
+    A --> B[Enterprise AI and Automation]
+    A --> C[Digital Inclusion]
+    A --> D[Cybersecurity Capacity Development]
+    A --> E[Digital Innovation Ecosystems]
+    B --> F[Shared Infrastructure]
+    C --> F
+    D --> F
+    E --> F
+    F --> G[Governance and Evaluation]
 ```
 
-Use the actual draft ID printed by `ask` when reviewing. Check the excerpts before approving. Approval records a local status only; no purchase, message or external action is triggered. Low lexical relevance can produce misleading results; absence of matches is not proof of absence of policy.
+## Research Workstreams
 
-### Architecture
+| Workstream | Research Focus | Status |
+| --- | --- | --- |
+| [A. Enterprise AI](01_Enterprise_AI/) | Generative AI, agents, knowledge retrieval and workflow automation | Prototype implemented |
+| [B. Digital Inclusion](02_Digital_Inclusion/) | Digital accessibility, connectivity, skills and spatial analytics | Planned |
+| [C. Cybersecurity](03_Cybersecurity/) | Defensive security, governance and capacity development | Planned |
+| [D. Innovation Ecosystems](04_Innovation_Ecosystems/) | Stakeholder networks, innovation indicators and policy analysis | Planned |
+| [Shared Infrastructure](05_Shared_Infrastructure/) | APIs, databases, auditability, governance and evaluation | Planned expansion |
 
-Document paragraphs -> lexical ranking -> cited excerpts -> pending review -> local decision event.
+## Research Objectives
 
-### Limitations and next steps
+1. Develop source-grounded enterprise AI assistants.
+2. Implement supervised agentic AI workflows.
+3. Automate institutional knowledge and reporting processes.
+4. Develop digital inclusion assessment frameworks.
+5. Strengthen cybersecurity governance and capacity development.
+6. Develop innovation ecosystem analytics.
+7. Establish reproducible software evaluation methodologies.
+8. Integrate human oversight, accountability and responsible AI.
 
-Single-user local prototype, no authentication, access enforcement, tamper-resistant logs, production deployment, formal evaluation or generative AI. The SQLite database contains query and evidence text; keep it private. Do not ingest real confidential documents. Next: retrieval evaluation with labeled questions, optional LLM grounded synthesis with refusal/abstention checks and prompt-injection tests, structured agent tool calls, authenticated role-based review and deployment controls. No claim of enterprise production experience is made.
+## Development Roadmap
 
-Licensing: no open-source license has been selected yet. Choose a suitable license before inviting reuse or contributions.
+| Release | Primary Deliverable | Status |
+| --- | --- | --- |
+| v0.1 | Institutional knowledge retrieval and human review | Implemented |
+| v0.2 | Quantitative retrieval benchmarking | Planned |
+| v0.3 | Generative AI and grounded responses | Planned |
+| v0.4 | Agentic AI and institutional automation | Planned |
+| v0.5 | Digital inclusion analytics | Planned |
+| v0.6 | Cybersecurity capacity development | Planned |
+| v0.7 | Innovation ecosystem analytics | Planned |
+| v0.8 | Integrated API and dashboard | Planned |
+| v0.9 | Security and accessibility evaluation | Planned |
+| v1.0 | Integrated evaluated research demonstrator | Planned |
+
+## Current Research Results
+
+The initial v0.1 prototype demonstrated:
+
+- Python-based document retrieval.
+- Source paragraph identification.
+- SHA-256 document content hashing.
+- SQLite workflow state management.
+- Human approval and rejection.
+- Timestamped audit event logging.
+- Four passing automated tests.
+- Three reviewed demonstration drafts.
+- Two approvals and one rejection.
+- Six recorded audit events.
+
+These results were demonstrated in a local Windows
+environment using fictional institutional policies.
+
+The initial procurement query retrieved an irrelevant
+reporting passage. Quantitative relevance evaluation
+is therefore a priority for v0.2.
+
+The baseline does not yet implement generative AI,
+semantic retrieval or agentic AI.
+
+[View the v0.1 baseline documentation](01_Enterprise_AI/V0.1_BASELINE.md)
+
+## Reference Opportunities
+
+The research is informed by the following public
+ITU consultancy notices:
+
+- [Internal AI Strategy and Agentic AI Enablement](https://jobs.itu.int/job/Home-Based-Roster-Internal-AI-Strategy%2C-Automation-and-Agentic-AI-Enablement-Consultant/1361937355/)
+- [Digital Inclusion](https://jobs.itu.int/job/Home-Based-Roster-Digital-Inclusion-Consultant/1356218155/)
+- [Cybersecurity Programme](https://jobs.itu.int/job/Home-Based-Roster-Cybersecurity-Programme-Consultant/1356599355/)
+- [Innovation Ecosystem](https://jobs.itu.int/job/Home-Based-Roster-Innovation-Ecosystem-Consultant/1364924755/)
+
+## Related Computational Research
+
+This programme complements existing research and software
+development in infrastructure modelling, spatial analytics
+and automated engineering verification.
+
+- [Penal Basin Flood Research](https://github.com/thom1505/Penal-basin-flood-research)
+- [Maraval WTP Bridge Design](https://github.com/thom1505/Maraval-WTP-Bridge-Design)
+- [WNTR Software Contribution](https://github.com/USEPA/WNTR/pull/578)
+
+## Research Governance
+
+All research workstreams will prioritize:
+
+- Human accountability and oversight.
+- Data protection and privacy.
+- Source traceability.
+- Reproducible evaluation.
+- Transparent reporting of limitations.
+- Explicit approval for external actions.
+- Accessible and inclusive technology.
+- Responsible AI implementation.
+
+Only synthetic or appropriately licensed public data
+should be included in the public repository.
+
+Confidential records, credentials, runtime databases
+and personal information must remain excluded.
+
+## Research Status
+
+Active independent research and development.
+
+This project is not a production-certified enterprise
+system. Planned capabilities must not be represented
+as completed functionality or professional experience.
+
+Software licensing remains to be finalized.
+
+## Research Lead
+
+**Rheal Thomas**
+
+Civil Engineering | Data Science |
+Computational Research | Applied Artificial Intelligence
+
+[GitHub Research Portfolio](https://github.com/thom1505)
