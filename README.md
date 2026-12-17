@@ -2,8 +2,6 @@
 
 ## Integrated Digital Transformation 
 
-Enterprise AI | Digital Inclusion | Cyber Resilience | Innovation Ecosystems
-
 **Enterprise AI | Digital Inclusion | Cyber Resilience |
 Innovation Ecosystems**
 
