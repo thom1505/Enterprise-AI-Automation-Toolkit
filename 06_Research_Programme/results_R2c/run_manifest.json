@@ -1,0 +1,13 @@
+﻿{
+    "model_revision":  "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "model_integrity_verified":  true,
+    "model_license":  "Apache-2.0",
+    "source_commit":  "f7070fe34e4f7f82dcca8852490a413e33f1852f",
+    "benchmark_elapsed_seconds":  7.1558294999999994,
+    "phase":  "R2c",
+    "reserved_unscored":  15,
+    "evaluations":  275,
+    "model":  "sentence-transformers/all-MiniLM-L6-v2",
+    "device":  "CPU",
+    "embedding_dimensions":  384
+}

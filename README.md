@@ -306,3 +306,22 @@ Civil Engineering | Data Science |
 Computational Research | Applied Artificial Intelligence
 
 [GitHub Research Portfolio](https://github.com/thom1505)
+
+
+## R2c Neural Retrieval Research
+
+Pretrained MiniLM neural retrieval was executed offline on a
+Windows CPU. All 15 reserved author-draft questions remain unscored.
+
+| Metric | Gated neural retrieval |
+| --- | ---: |
+| Returned precision | 65.6% |
+| Recall@3 | 96.7% |
+| Unsupported abstention | 80.0% |
+
+- [Open neural research laboratory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/neural-study.html)
+- [R2c research report](06_Research_Programme/results_R2c/REPORT.md)
+- [Experimental results](06_Research_Programme/results_R2c/query_results.csv)
+
+Exploratory development results only. Independent validation
+and generative AI evaluation remain outstanding.

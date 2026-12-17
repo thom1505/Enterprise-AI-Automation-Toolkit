@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bridgewell | Neural AI Research</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f5f7fa;color:#10243e;
+font:16px/1.6 system-ui,sans-serif}
+header {background:#10243e;color:white;padding:2rem}
+main {max-width:1200px;margin:auto;padding:1.25rem}
+a {color:#215f8b}
+header a {color:#f0cb87}
+.cards {display:grid;gap:1rem;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card {background:white;padding:1.25rem;
+border:1px solid #d7e0ea;border-radius:12px}
+.value {font-size:2rem;font-weight:700}
+.table {overflow-x:auto;background:white}
+table {border-collapse:collapse;width:100%;font-size:14px}
+td,th {padding:12px;border-bottom:1px solid #d7e0ea;
+text-align:left;white-space:nowrap}
+thead {background:#10243e;color:white}
+</style>
+</head>
+<body>
+<header>
+<p>BRIDGEWELL ADVISORY LTD.</p>
+<h1>Neural AI Research Laboratory</h1>
+<p>R2c | Pretrained semantic retrieval</p>
+<a href="index.html">Company platform</a> |
+<a href="research-lab.html">Research laboratory</a> |
+<a href="retrieval-study.html">R2b study</a>
+</header>
+<main>
+<h2>CPU-based institutional knowledge retrieval</h2>
+<p>MiniLM: 384-dimensional embeddings. Offline CPU inference.
+32 synthetic passages and 25 development questions.</p>
+<div class="cards">
+<div class="card">Returned precision
+<div class="value">65.6%</div></div>
+<div class="card">Recall@3
+<div class="value">96.7%</div></div>
+<div class="card">Unsupported abstention
+<div class="value">80.0%</div></div>
+<div class="card">Evaluations
+<div class="value">275</div></div>
+</div>
+<h2>Comparative results</h2>
+<div class="table" tabindex="0">
+<table>
+<thead><tr>
+<th>Method</th>
+<th>Returned precision</th>
+<th>P@3</th>
+<th>Recall@3</th>
+<th>MRR@3</th>
+<th>Unsupported abstention</th>
+<th>Answerable abstention</th>
+</tr></thead>
+<tbody><tr><th scope='row'>BM25</th><td>43.3%</td><td>35.6%</td><td>86.7%</td><td>83.3%</td><td>30.0%</td><td>13.3%</td></tr><tr><th scope='row'>BM25 coverage 0.5</th><td>10.0%</td><td>4.4%</td><td>13.3%</td><td>13.3%</td><td>90.0%</td><td>86.7%</td></tr><tr><th scope='row'>Word TF-IDF</th><td>43.3%</td><td>35.6%</td><td>86.7%</td><td>83.3%</td><td>30.0%</td><td>13.3%</td></tr><tr><th scope='row'>Character TF-IDF</th><td>37.8%</td><td>37.8%</td><td>90.0%</td><td>85.6%</td><td>0.0%</td><td>0.0%</td></tr><tr><th scope='row'>LSA-8</th><td>31.1%</td><td>31.1%</td><td>80.0%</td><td>71.1%</td><td>30.0%</td><td>13.3%</td></tr><tr><th scope='row'>LSA-8 gated 0.20</th><td>31.1%</td><td>31.1%</td><td>80.0%</td><td>71.1%</td><td>30.0%</td><td>13.3%</td></tr><tr><th scope='row'>Hybrid BM25+LSA</th><td>31.1%</td><td>31.1%</td><td>80.0%</td><td>83.3%</td><td>30.0%</td><td>13.3%</td></tr><tr><th scope='row'>Hybrid BM25+char</th><td>37.8%</td><td>37.8%</td><td>90.0%</td><td>90.0%</td><td>0.0%</td><td>0.0%</td></tr><tr><th scope='row'>Pretrained dense forced</th><td>44.4%</td><td>44.4%</td><td>100.0%</td><td>96.7%</td><td>0.0%</td><td>0.0%</td></tr><tr><th scope='row'>Pretrained dense gated 0.35</th><td>65.6%</td><td>42.2%</td><td>96.7%</td><td>96.7%</td><td>80.0%</td><td>0.0%</td></tr><tr><th scope='row'>Hybrid BM25+dense</th><td>53.3%</td><td>42.2%</td><td>96.7%</td><td>96.7%</td><td>30.0%</td><td>0.0%</td></tr></tbody>
+</table>
+</div>
+<h2>Research interpretation</h2>
+<p>Gated neural retrieval is a promising development candidate.
+Lexical fusion reduced unsupported abstention in this experiment.</p>
+<h2>Limitations</h2>
+<p>Exploratory synthetic benchmark. The 275 evaluations reuse
+25 questions. Fifteen reserved questions remain unscored.
+No independent relevance labels, production validation,
+generative answer evaluation or measured client outcomes.</p>
+<p><a href="https://github.com/thom1505/Enterprise-AI-Automation-Toolkit/tree/main/06_Research_Programme/results_R2c">Reproducible research evidence</a></p>
+</main>
+</body>
+</html>

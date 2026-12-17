@@ -1,0 +1,276 @@
+method,question_id,domain,answerable,retrieved,relevant,returned_precision,precision_at_3,recall_at_3,mrr_at_3,abstained
+BM25,procurement-1,procurement,True,procurement.md:2;ai_governance.md:4;reporting.md:2,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+BM25,procurement-2,procurement,True,procurement.md:3;procurement.md:5,procurement.md:3,0.5,0.3333333333333333,1.0,1.0,False
+BM25,procurement-3,procurement,True,,procurement.md:4;procurement.md:5,0.0,0.0,0.0,0.0,True
+BM25,procurement-4,procurement,False,procurement.md:5;procurement.md:3,,0.0,0.0,,0.0,False
+BM25,procurement-5,procurement,False,procurement.md:3;reporting.md:3,,0.0,0.0,,0.0,False
+BM25,reporting-1,reporting,True,reporting.md:2;inclusion.md:3;inclusion.md:4,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+BM25,reporting-2,reporting,True,reporting.md:3;ai_governance.md:2;reporting.md:5,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+BM25,reporting-3,reporting,True,reporting.md:5;ai_governance.md:3;reporting.md:4,reporting.md:4;reporting.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+BM25,reporting-4,reporting,False,reporting.md:5;innovation.md:3;reporting.md:2,,0.0,0.0,,0.0,False
+BM25,reporting-5,reporting,False,accessibility.md:5;accessibility.md:2;ai_governance.md:4,,0.0,0.0,,0.0,False
+BM25,accessibility-1,accessibility,True,accessibility.md:5;accessibility.md:2;cyber_training.md:5,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+BM25,accessibility-2,accessibility,True,accessibility.md:3;accessibility.md:5,accessibility.md:3,0.5,0.3333333333333333,1.0,1.0,False
+BM25,accessibility-3,accessibility,True,,accessibility.md:4;accessibility.md:5,0.0,0.0,0.0,0.0,True
+BM25,accessibility-4,accessibility,False,,,0.0,0.0,,0.0,True
+BM25,accessibility-5,accessibility,False,ai_governance.md:3,,0.0,0.0,,0.0,False
+BM25,inclusion-1,inclusion,True,inclusion.md:2,inclusion.md:2,1.0,0.3333333333333333,1.0,1.0,False
+BM25,inclusion-2,inclusion,True,inclusion.md:3;procurement.md:2,inclusion.md:3,0.5,0.3333333333333333,1.0,1.0,False
+BM25,inclusion-3,inclusion,True,inclusion.md:5;innovation.md:4;inclusion.md:4,inclusion.md:4;inclusion.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+BM25,inclusion-4,inclusion,False,,,0.0,0.0,,0.0,True
+BM25,inclusion-5,inclusion,False,procurement.md:4,,0.0,0.0,,0.0,False
+BM25,cyber_training-1,cyber_training,True,cyber_training.md:2;ai_governance.md:3;inclusion.md:2,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+BM25,cyber_training-2,cyber_training,True,cyber_training.md:3;incident.md:5;ai_governance.md:3,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+BM25,cyber_training-3,cyber_training,True,cyber_training.md:4;inclusion.md:5;cyber_training.md:5,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+BM25,cyber_training-4,cyber_training,False,,,0.0,0.0,,0.0,True
+BM25,cyber_training-5,cyber_training,False,cyber_training.md:3,,0.0,0.0,,0.0,False
+BM25 coverage 0.5,procurement-1,procurement,True,,procurement.md:2,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,procurement-2,procurement,True,,procurement.md:3,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,procurement-3,procurement,True,,procurement.md:4;procurement.md:5,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,procurement-4,procurement,False,,,0.0,0.0,,0.0,True
+BM25 coverage 0.5,procurement-5,procurement,False,procurement.md:3,,0.0,0.0,,0.0,False
+BM25 coverage 0.5,reporting-1,reporting,True,,reporting.md:2,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,reporting-2,reporting,True,reporting.md:3;ai_governance.md:2,reporting.md:3,0.5,0.3333333333333333,1.0,1.0,False
+BM25 coverage 0.5,reporting-3,reporting,True,,reporting.md:4;reporting.md:5,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,reporting-4,reporting,False,,,0.0,0.0,,0.0,True
+BM25 coverage 0.5,reporting-5,reporting,False,,,0.0,0.0,,0.0,True
+BM25 coverage 0.5,accessibility-1,accessibility,True,,accessibility.md:2,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,accessibility-2,accessibility,True,,accessibility.md:3,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,accessibility-3,accessibility,True,,accessibility.md:4;accessibility.md:5,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,accessibility-4,accessibility,False,,,0.0,0.0,,0.0,True
+BM25 coverage 0.5,accessibility-5,accessibility,False,,,0.0,0.0,,0.0,True
+BM25 coverage 0.5,inclusion-1,inclusion,True,,inclusion.md:2,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,inclusion-2,inclusion,True,,inclusion.md:3,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,inclusion-3,inclusion,True,,inclusion.md:4;inclusion.md:5,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,inclusion-4,inclusion,False,,,0.0,0.0,,0.0,True
+BM25 coverage 0.5,inclusion-5,inclusion,False,,,0.0,0.0,,0.0,True
+BM25 coverage 0.5,cyber_training-1,cyber_training,True,cyber_training.md:2,cyber_training.md:2,1.0,0.3333333333333333,1.0,1.0,False
+BM25 coverage 0.5,cyber_training-2,cyber_training,True,,cyber_training.md:3,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,cyber_training-3,cyber_training,True,,cyber_training.md:4;cyber_training.md:5,0.0,0.0,0.0,0.0,True
+BM25 coverage 0.5,cyber_training-4,cyber_training,False,,,0.0,0.0,,0.0,True
+BM25 coverage 0.5,cyber_training-5,cyber_training,False,,,0.0,0.0,,0.0,True
+Word TF-IDF,procurement-1,procurement,True,procurement.md:2;ai_governance.md:4;reporting.md:2,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,procurement-2,procurement,True,procurement.md:3;procurement.md:5,procurement.md:3,0.5,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,procurement-3,procurement,True,,procurement.md:4;procurement.md:5,0.0,0.0,0.0,0.0,True
+Word TF-IDF,procurement-4,procurement,False,procurement.md:5;procurement.md:3,,0.0,0.0,,0.0,False
+Word TF-IDF,procurement-5,procurement,False,procurement.md:3;reporting.md:3,,0.0,0.0,,0.0,False
+Word TF-IDF,reporting-1,reporting,True,reporting.md:2;inclusion.md:3;reporting.md:3,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,reporting-2,reporting,True,reporting.md:3;ai_governance.md:2;cyber_training.md:4,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,reporting-3,reporting,True,reporting.md:5;reporting.md:4;ai_governance.md:3,reporting.md:4;reporting.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Word TF-IDF,reporting-4,reporting,False,reporting.md:5;innovation.md:3;reporting.md:2,,0.0,0.0,,0.0,False
+Word TF-IDF,reporting-5,reporting,False,accessibility.md:5;accessibility.md:2;ai_governance.md:4,,0.0,0.0,,0.0,False
+Word TF-IDF,accessibility-1,accessibility,True,accessibility.md:5;accessibility.md:2;cyber_training.md:5,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+Word TF-IDF,accessibility-2,accessibility,True,accessibility.md:3;accessibility.md:5,accessibility.md:3,0.5,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,accessibility-3,accessibility,True,,accessibility.md:4;accessibility.md:5,0.0,0.0,0.0,0.0,True
+Word TF-IDF,accessibility-4,accessibility,False,,,0.0,0.0,,0.0,True
+Word TF-IDF,accessibility-5,accessibility,False,ai_governance.md:3,,0.0,0.0,,0.0,False
+Word TF-IDF,inclusion-1,inclusion,True,inclusion.md:2,inclusion.md:2,1.0,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,inclusion-2,inclusion,True,inclusion.md:3;procurement.md:2,inclusion.md:3,0.5,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,inclusion-3,inclusion,True,inclusion.md:5;innovation.md:4;inclusion.md:4,inclusion.md:4;inclusion.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Word TF-IDF,inclusion-4,inclusion,False,,,0.0,0.0,,0.0,True
+Word TF-IDF,inclusion-5,inclusion,False,procurement.md:4,,0.0,0.0,,0.0,False
+Word TF-IDF,cyber_training-1,cyber_training,True,cyber_training.md:2;ai_governance.md:3;inclusion.md:2,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,cyber_training-2,cyber_training,True,cyber_training.md:3;incident.md:5;ai_governance.md:3,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Word TF-IDF,cyber_training-3,cyber_training,True,cyber_training.md:4;inclusion.md:5;cyber_training.md:5,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Word TF-IDF,cyber_training-4,cyber_training,False,,,0.0,0.0,,0.0,True
+Word TF-IDF,cyber_training-5,cyber_training,False,cyber_training.md:3,,0.0,0.0,,0.0,False
+Character TF-IDF,procurement-1,procurement,True,procurement.md:2;reporting.md:2;procurement.md:5,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,procurement-2,procurement,True,procurement.md:3;procurement.md:5;innovation.md:5,procurement.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,procurement-3,procurement,True,procurement.md:5;inclusion.md:4;procurement.md:2,procurement.md:4;procurement.md:5,0.3333333333333333,0.3333333333333333,0.5,1.0,False
+Character TF-IDF,procurement-4,procurement,False,procurement.md:4;procurement.md:5;procurement.md:3,,0.0,0.0,,0.0,False
+Character TF-IDF,procurement-5,procurement,False,procurement.md:3;reporting.md:3;innovation.md:4,,0.0,0.0,,0.0,False
+Character TF-IDF,reporting-1,reporting,True,inclusion.md:3;accessibility.md:3;reporting.md:2,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333,False
+Character TF-IDF,reporting-2,reporting,True,reporting.md:3;reporting.md:5;cyber_training.md:4,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,reporting-3,reporting,True,reporting.md:5;cyber_training.md:4;reporting.md:4,reporting.md:4;reporting.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Character TF-IDF,reporting-4,reporting,False,inclusion.md:3;reporting.md:2;reporting.md:5,,0.0,0.0,,0.0,False
+Character TF-IDF,reporting-5,reporting,False,reporting.md:3;reporting.md:2;ai_governance.md:5,,0.0,0.0,,0.0,False
+Character TF-IDF,accessibility-1,accessibility,True,accessibility.md:2;accessibility.md:5;cyber_training.md:3,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,accessibility-2,accessibility,True,accessibility.md:3;cyber_training.md:2;procurement.md:4,accessibility.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,accessibility-3,accessibility,True,reporting.md:3;innovation.md:2;inclusion.md:3,accessibility.md:4;accessibility.md:5,0.0,0.0,0.0,0.0,False
+Character TF-IDF,accessibility-4,accessibility,False,innovation.md:3;incident.md:4;accessibility.md:2,,0.0,0.0,,0.0,False
+Character TF-IDF,accessibility-5,accessibility,False,ai_governance.md:3;reporting.md:4;inclusion.md:4,,0.0,0.0,,0.0,False
+Character TF-IDF,inclusion-1,inclusion,True,inclusion.md:2;inclusion.md:3;reporting.md:2,inclusion.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,inclusion-2,inclusion,True,inclusion.md:3;incident.md:2;innovation.md:3,inclusion.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,inclusion-3,inclusion,True,inclusion.md:5;innovation.md:4;inclusion.md:4,inclusion.md:4;inclusion.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Character TF-IDF,inclusion-4,inclusion,False,accessibility.md:5;procurement.md:3;incident.md:4,,0.0,0.0,,0.0,False
+Character TF-IDF,inclusion-5,inclusion,False,procurement.md:4;reporting.md:2;cyber_training.md:3,,0.0,0.0,,0.0,False
+Character TF-IDF,cyber_training-1,cyber_training,True,cyber_training.md:2;ai_governance.md:3;inclusion.md:2,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,cyber_training-2,cyber_training,True,cyber_training.md:3;incident.md:5;cyber_training.md:2,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Character TF-IDF,cyber_training-3,cyber_training,True,inclusion.md:5;cyber_training.md:4;cyber_training.md:5,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,0.5,False
+Character TF-IDF,cyber_training-4,cyber_training,False,procurement.md:2;innovation.md:3;incident.md:4,,0.0,0.0,,0.0,False
+Character TF-IDF,cyber_training-5,cyber_training,False,cyber_training.md:3;reporting.md:2;inclusion.md:5,,0.0,0.0,,0.0,False
+LSA-8,procurement-1,procurement,True,ai_governance.md:4;inclusion.md:4;procurement.md:2,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333,False
+LSA-8,procurement-2,procurement,True,procurement.md:3;procurement.md:5;ai_governance.md:4,procurement.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8,procurement-3,procurement,True,,procurement.md:4;procurement.md:5,0.0,0.0,0.0,0.0,True
+LSA-8,procurement-4,procurement,False,procurement.md:5;procurement.md:4;procurement.md:3,,0.0,0.0,,0.0,False
+LSA-8,procurement-5,procurement,False,procurement.md:3;ai_governance.md:2;reporting.md:3,,0.0,0.0,,0.0,False
+LSA-8,reporting-1,reporting,True,reporting.md:2;incident.md:2;inclusion.md:3,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8,reporting-2,reporting,True,reporting.md:3;ai_governance.md:2;innovation.md:4,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8,reporting-3,reporting,True,reporting.md:5;ai_governance.md:5;innovation.md:3,reporting.md:4;reporting.md:5,0.3333333333333333,0.3333333333333333,0.5,1.0,False
+LSA-8,reporting-4,reporting,False,reporting.md:5;reporting.md:2;innovation.md:3,,0.0,0.0,,0.0,False
+LSA-8,reporting-5,reporting,False,accessibility.md:2;accessibility.md:5;ai_governance.md:4,,0.0,0.0,,0.0,False
+LSA-8,accessibility-1,accessibility,True,accessibility.md:2;accessibility.md:5;cyber_training.md:3,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8,accessibility-2,accessibility,True,accessibility.md:4;accessibility.md:5;accessibility.md:3,accessibility.md:3,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333,False
+LSA-8,accessibility-3,accessibility,True,,accessibility.md:4;accessibility.md:5,0.0,0.0,0.0,0.0,True
+LSA-8,accessibility-4,accessibility,False,,,0.0,0.0,,0.0,True
+LSA-8,accessibility-5,accessibility,False,ai_governance.md:3;innovation.md:2;cyber_training.md:2,,0.0,0.0,,0.0,False
+LSA-8,inclusion-1,inclusion,True,inclusion.md:2;cyber_training.md:2;ai_governance.md:3,inclusion.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8,inclusion-2,inclusion,True,inclusion.md:3;incident.md:2;procurement.md:2,inclusion.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8,inclusion-3,inclusion,True,inclusion.md:5;cyber_training.md:4;cyber_training.md:5,inclusion.md:4;inclusion.md:5,0.3333333333333333,0.3333333333333333,0.5,1.0,False
+LSA-8,inclusion-4,inclusion,False,,,0.0,0.0,,0.0,True
+LSA-8,inclusion-5,inclusion,False,procurement.md:4;procurement.md:5;incident.md:4,,0.0,0.0,,0.0,False
+LSA-8,cyber_training-1,cyber_training,True,cyber_training.md:2;ai_governance.md:3;inclusion.md:2,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8,cyber_training-2,cyber_training,True,inclusion.md:2;cyber_training.md:3;incident.md:5,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+LSA-8,cyber_training-3,cyber_training,True,inclusion.md:5;cyber_training.md:4;cyber_training.md:5,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,0.5,False
+LSA-8,cyber_training-4,cyber_training,False,,,0.0,0.0,,0.0,True
+LSA-8,cyber_training-5,cyber_training,False,cyber_training.md:3;accessibility.md:2;accessibility.md:5,,0.0,0.0,,0.0,False
+LSA-8 gated 0.20,procurement-1,procurement,True,ai_governance.md:4;inclusion.md:4;procurement.md:2,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333,False
+LSA-8 gated 0.20,procurement-2,procurement,True,procurement.md:3;procurement.md:5;ai_governance.md:4,procurement.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8 gated 0.20,procurement-3,procurement,True,,procurement.md:4;procurement.md:5,0.0,0.0,0.0,0.0,True
+LSA-8 gated 0.20,procurement-4,procurement,False,procurement.md:5;procurement.md:4;procurement.md:3,,0.0,0.0,,0.0,False
+LSA-8 gated 0.20,procurement-5,procurement,False,procurement.md:3;ai_governance.md:2;reporting.md:3,,0.0,0.0,,0.0,False
+LSA-8 gated 0.20,reporting-1,reporting,True,reporting.md:2;incident.md:2;inclusion.md:3,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8 gated 0.20,reporting-2,reporting,True,reporting.md:3;ai_governance.md:2;innovation.md:4,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8 gated 0.20,reporting-3,reporting,True,reporting.md:5;ai_governance.md:5;innovation.md:3,reporting.md:4;reporting.md:5,0.3333333333333333,0.3333333333333333,0.5,1.0,False
+LSA-8 gated 0.20,reporting-4,reporting,False,reporting.md:5;reporting.md:2;innovation.md:3,,0.0,0.0,,0.0,False
+LSA-8 gated 0.20,reporting-5,reporting,False,accessibility.md:2;accessibility.md:5;ai_governance.md:4,,0.0,0.0,,0.0,False
+LSA-8 gated 0.20,accessibility-1,accessibility,True,accessibility.md:2;accessibility.md:5;cyber_training.md:3,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8 gated 0.20,accessibility-2,accessibility,True,accessibility.md:4;accessibility.md:5;accessibility.md:3,accessibility.md:3,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333,False
+LSA-8 gated 0.20,accessibility-3,accessibility,True,,accessibility.md:4;accessibility.md:5,0.0,0.0,0.0,0.0,True
+LSA-8 gated 0.20,accessibility-4,accessibility,False,,,0.0,0.0,,0.0,True
+LSA-8 gated 0.20,accessibility-5,accessibility,False,ai_governance.md:3;innovation.md:2;cyber_training.md:2,,0.0,0.0,,0.0,False
+LSA-8 gated 0.20,inclusion-1,inclusion,True,inclusion.md:2;cyber_training.md:2;ai_governance.md:3,inclusion.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8 gated 0.20,inclusion-2,inclusion,True,inclusion.md:3;incident.md:2;procurement.md:2,inclusion.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8 gated 0.20,inclusion-3,inclusion,True,inclusion.md:5;cyber_training.md:4;cyber_training.md:5,inclusion.md:4;inclusion.md:5,0.3333333333333333,0.3333333333333333,0.5,1.0,False
+LSA-8 gated 0.20,inclusion-4,inclusion,False,,,0.0,0.0,,0.0,True
+LSA-8 gated 0.20,inclusion-5,inclusion,False,procurement.md:4;procurement.md:5;incident.md:4,,0.0,0.0,,0.0,False
+LSA-8 gated 0.20,cyber_training-1,cyber_training,True,cyber_training.md:2;ai_governance.md:3;inclusion.md:2,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+LSA-8 gated 0.20,cyber_training-2,cyber_training,True,inclusion.md:2;cyber_training.md:3;incident.md:5,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+LSA-8 gated 0.20,cyber_training-3,cyber_training,True,inclusion.md:5;cyber_training.md:4;cyber_training.md:5,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,0.5,False
+LSA-8 gated 0.20,cyber_training-4,cyber_training,False,,,0.0,0.0,,0.0,True
+LSA-8 gated 0.20,cyber_training-5,cyber_training,False,cyber_training.md:3;accessibility.md:2;accessibility.md:5,,0.0,0.0,,0.0,False
+Hybrid BM25+LSA,procurement-1,procurement,True,ai_governance.md:4;procurement.md:2;reporting.md:2,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+Hybrid BM25+LSA,procurement-2,procurement,True,procurement.md:3;procurement.md:5;ai_governance.md:4,procurement.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,procurement-3,procurement,True,,procurement.md:4;procurement.md:5,0.0,0.0,0.0,0.0,True
+Hybrid BM25+LSA,procurement-4,procurement,False,procurement.md:5;procurement.md:3;procurement.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+LSA,procurement-5,procurement,False,procurement.md:3;reporting.md:3;ai_governance.md:2,,0.0,0.0,,0.0,False
+Hybrid BM25+LSA,reporting-1,reporting,True,reporting.md:2;inclusion.md:3;incident.md:2,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,reporting-2,reporting,True,reporting.md:3;ai_governance.md:2;cyber_training.md:4,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,reporting-3,reporting,True,reporting.md:5;ai_governance.md:5;cyber_training.md:4,reporting.md:4;reporting.md:5,0.3333333333333333,0.3333333333333333,0.5,1.0,False
+Hybrid BM25+LSA,reporting-4,reporting,False,reporting.md:5;innovation.md:3;reporting.md:2,,0.0,0.0,,0.0,False
+Hybrid BM25+LSA,reporting-5,reporting,False,accessibility.md:2;accessibility.md:5;ai_governance.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+LSA,accessibility-1,accessibility,True,accessibility.md:2;accessibility.md:5;cyber_training.md:3,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,accessibility-2,accessibility,True,accessibility.md:3;accessibility.md:5;accessibility.md:4,accessibility.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,accessibility-3,accessibility,True,,accessibility.md:4;accessibility.md:5,0.0,0.0,0.0,0.0,True
+Hybrid BM25+LSA,accessibility-4,accessibility,False,,,0.0,0.0,,0.0,True
+Hybrid BM25+LSA,accessibility-5,accessibility,False,ai_governance.md:3;innovation.md:2;cyber_training.md:2,,0.0,0.0,,0.0,False
+Hybrid BM25+LSA,inclusion-1,inclusion,True,inclusion.md:2;cyber_training.md:2;ai_governance.md:3,inclusion.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,inclusion-2,inclusion,True,inclusion.md:3;procurement.md:2;incident.md:2,inclusion.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,inclusion-3,inclusion,True,inclusion.md:5;cyber_training.md:4;innovation.md:4,inclusion.md:4;inclusion.md:5,0.3333333333333333,0.3333333333333333,0.5,1.0,False
+Hybrid BM25+LSA,inclusion-4,inclusion,False,,,0.0,0.0,,0.0,True
+Hybrid BM25+LSA,inclusion-5,inclusion,False,procurement.md:4;procurement.md:5;incident.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+LSA,cyber_training-1,cyber_training,True,cyber_training.md:2;ai_governance.md:3;inclusion.md:2,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,cyber_training-2,cyber_training,True,cyber_training.md:3;incident.md:5;inclusion.md:2,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+LSA,cyber_training-3,cyber_training,True,cyber_training.md:4;inclusion.md:5;cyber_training.md:5,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Hybrid BM25+LSA,cyber_training-4,cyber_training,False,,,0.0,0.0,,0.0,True
+Hybrid BM25+LSA,cyber_training-5,cyber_training,False,cyber_training.md:3;accessibility.md:2;accessibility.md:5,,0.0,0.0,,0.0,False
+Hybrid BM25+char,procurement-1,procurement,True,procurement.md:2;reporting.md:2;ai_governance.md:4,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,procurement-2,procurement,True,procurement.md:3;procurement.md:5;innovation.md:5,procurement.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,procurement-3,procurement,True,procurement.md:5;inclusion.md:4;procurement.md:2,procurement.md:4;procurement.md:5,0.3333333333333333,0.3333333333333333,0.5,1.0,False
+Hybrid BM25+char,procurement-4,procurement,False,procurement.md:5;procurement.md:3;procurement.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+char,procurement-5,procurement,False,procurement.md:3;reporting.md:3;innovation.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+char,reporting-1,reporting,True,inclusion.md:3;reporting.md:2;inclusion.md:4,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+Hybrid BM25+char,reporting-2,reporting,True,reporting.md:3;reporting.md:5;ai_governance.md:2,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,reporting-3,reporting,True,reporting.md:5;cyber_training.md:4;reporting.md:4,reporting.md:4;reporting.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Hybrid BM25+char,reporting-4,reporting,False,reporting.md:5;reporting.md:2;innovation.md:3,,0.0,0.0,,0.0,False
+Hybrid BM25+char,reporting-5,reporting,False,reporting.md:3;reporting.md:2;ai_governance.md:5,,0.0,0.0,,0.0,False
+Hybrid BM25+char,accessibility-1,accessibility,True,accessibility.md:2;accessibility.md:5;cyber_training.md:3,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,accessibility-2,accessibility,True,accessibility.md:3;accessibility.md:5;cyber_training.md:2,accessibility.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,accessibility-3,accessibility,True,reporting.md:3;innovation.md:2;inclusion.md:3,accessibility.md:4;accessibility.md:5,0.0,0.0,0.0,0.0,False
+Hybrid BM25+char,accessibility-4,accessibility,False,innovation.md:3;incident.md:4;accessibility.md:2,,0.0,0.0,,0.0,False
+Hybrid BM25+char,accessibility-5,accessibility,False,ai_governance.md:3;reporting.md:4;inclusion.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+char,inclusion-1,inclusion,True,inclusion.md:2;inclusion.md:3;reporting.md:2,inclusion.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,inclusion-2,inclusion,True,inclusion.md:3;procurement.md:2;incident.md:2,inclusion.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,inclusion-3,inclusion,True,inclusion.md:5;innovation.md:4;inclusion.md:4,inclusion.md:4;inclusion.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Hybrid BM25+char,inclusion-4,inclusion,False,accessibility.md:5;procurement.md:3;incident.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+char,inclusion-5,inclusion,False,procurement.md:4;reporting.md:2;cyber_training.md:3,,0.0,0.0,,0.0,False
+Hybrid BM25+char,cyber_training-1,cyber_training,True,cyber_training.md:2;ai_governance.md:3;inclusion.md:2,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,cyber_training-2,cyber_training,True,cyber_training.md:3;incident.md:5;incident.md:3,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+char,cyber_training-3,cyber_training,True,cyber_training.md:4;inclusion.md:5;cyber_training.md:5,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Hybrid BM25+char,cyber_training-4,cyber_training,False,procurement.md:2;innovation.md:3;incident.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+char,cyber_training-5,cyber_training,False,cyber_training.md:3;reporting.md:2;inclusion.md:5,,0.0,0.0,,0.0,False
+Pretrained dense forced,procurement-1,procurement,True,procurement.md:2;procurement.md:5;procurement.md:3,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,procurement-2,procurement,True,procurement.md:3;procurement.md:2;reporting.md:4,procurement.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,procurement-3,procurement,True,procurement.md:4;procurement.md:2;procurement.md:5,procurement.md:4;procurement.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense forced,procurement-4,procurement,False,procurement.md:4;procurement.md:5;reporting.md:5,,0.0,0.0,,0.0,False
+Pretrained dense forced,procurement-5,procurement,False,procurement.md:3;procurement.md:4;reporting.md:2,,0.0,0.0,,0.0,False
+Pretrained dense forced,reporting-1,reporting,True,reporting.md:2;reporting.md:5;cyber_training.md:5,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,reporting-2,reporting,True,ai_governance.md:2;reporting.md:3;reporting.md:5,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+Pretrained dense forced,reporting-3,reporting,True,reporting.md:5;reporting.md:4;reporting.md:3,reporting.md:4;reporting.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense forced,reporting-4,reporting,False,reporting.md:2;reporting.md:5;reporting.md:3,,0.0,0.0,,0.0,False
+Pretrained dense forced,reporting-5,reporting,False,reporting.md:5;incident.md:4;ai_governance.md:5,,0.0,0.0,,0.0,False
+Pretrained dense forced,accessibility-1,accessibility,True,accessibility.md:2;accessibility.md:5;ai_governance.md:3,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,accessibility-2,accessibility,True,accessibility.md:3;innovation.md:4;accessibility.md:5,accessibility.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,accessibility-3,accessibility,True,accessibility.md:4;accessibility.md:2;accessibility.md:5,accessibility.md:4;accessibility.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense forced,accessibility-4,accessibility,False,accessibility.md:3;reporting.md:4;procurement.md:4,,0.0,0.0,,0.0,False
+Pretrained dense forced,accessibility-5,accessibility,False,procurement.md:4;procurement.md:5;reporting.md:5,,0.0,0.0,,0.0,False
+Pretrained dense forced,inclusion-1,inclusion,True,inclusion.md:2;incident.md:3;ai_governance.md:5,inclusion.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,inclusion-2,inclusion,True,inclusion.md:3;procurement.md:2;inclusion.md:2,inclusion.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,inclusion-3,inclusion,True,inclusion.md:5;inclusion.md:4;cyber_training.md:5,inclusion.md:4;inclusion.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense forced,inclusion-4,inclusion,False,inclusion.md:2;inclusion.md:3;reporting.md:2,,0.0,0.0,,0.0,False
+Pretrained dense forced,inclusion-5,inclusion,False,inclusion.md:3;procurement.md:2;innovation.md:5,,0.0,0.0,,0.0,False
+Pretrained dense forced,cyber_training-1,cyber_training,True,cyber_training.md:2;inclusion.md:5;incident.md:5,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,cyber_training-2,cyber_training,True,cyber_training.md:3;ai_governance.md:5;inclusion.md:5,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense forced,cyber_training-3,cyber_training,True,cyber_training.md:5;inclusion.md:5;cyber_training.md:4,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense forced,cyber_training-4,cyber_training,False,cyber_training.md:4;ai_governance.md:3;procurement.md:4,,0.0,0.0,,0.0,False
+Pretrained dense forced,cyber_training-5,cyber_training,False,cyber_training.md:3;procurement.md:2;inclusion.md:5,,0.0,0.0,,0.0,False
+Pretrained dense gated 0.35,procurement-1,procurement,True,procurement.md:2;procurement.md:5;procurement.md:3,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,procurement-2,procurement,True,procurement.md:3;procurement.md:2;reporting.md:4,procurement.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,procurement-3,procurement,True,procurement.md:4;procurement.md:2;procurement.md:5,procurement.md:4;procurement.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense gated 0.35,procurement-4,procurement,False,,,0.0,0.0,,0.0,True
+Pretrained dense gated 0.35,procurement-5,procurement,False,,,0.0,0.0,,0.0,True
+Pretrained dense gated 0.35,reporting-1,reporting,True,reporting.md:2;reporting.md:5;cyber_training.md:5,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,reporting-2,reporting,True,ai_governance.md:2;reporting.md:3;reporting.md:5,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+Pretrained dense gated 0.35,reporting-3,reporting,True,reporting.md:5;reporting.md:4;reporting.md:3,reporting.md:4;reporting.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense gated 0.35,reporting-4,reporting,False,reporting.md:2;reporting.md:5,,0.0,0.0,,0.0,False
+Pretrained dense gated 0.35,reporting-5,reporting,False,,,0.0,0.0,,0.0,True
+Pretrained dense gated 0.35,accessibility-1,accessibility,True,accessibility.md:2,accessibility.md:2,1.0,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,accessibility-2,accessibility,True,accessibility.md:3,accessibility.md:3,1.0,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,accessibility-3,accessibility,True,accessibility.md:4,accessibility.md:4;accessibility.md:5,1.0,0.3333333333333333,0.5,1.0,False
+Pretrained dense gated 0.35,accessibility-4,accessibility,False,,,0.0,0.0,,0.0,True
+Pretrained dense gated 0.35,accessibility-5,accessibility,False,,,0.0,0.0,,0.0,True
+Pretrained dense gated 0.35,inclusion-1,inclusion,True,inclusion.md:2,inclusion.md:2,1.0,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,inclusion-2,inclusion,True,inclusion.md:3,inclusion.md:3,1.0,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,inclusion-3,inclusion,True,inclusion.md:5;inclusion.md:4;cyber_training.md:5,inclusion.md:4;inclusion.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense gated 0.35,inclusion-4,inclusion,False,,,0.0,0.0,,0.0,True
+Pretrained dense gated 0.35,inclusion-5,inclusion,False,,,0.0,0.0,,0.0,True
+Pretrained dense gated 0.35,cyber_training-1,cyber_training,True,cyber_training.md:2;inclusion.md:5;incident.md:5,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,cyber_training-2,cyber_training,True,cyber_training.md:3;ai_governance.md:5,cyber_training.md:3,0.5,0.3333333333333333,1.0,1.0,False
+Pretrained dense gated 0.35,cyber_training-3,cyber_training,True,cyber_training.md:5;inclusion.md:5;cyber_training.md:4,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Pretrained dense gated 0.35,cyber_training-4,cyber_training,False,,,0.0,0.0,,0.0,True
+Pretrained dense gated 0.35,cyber_training-5,cyber_training,False,cyber_training.md:3,,0.0,0.0,,0.0,False
+Hybrid BM25+dense,procurement-1,procurement,True,procurement.md:2;procurement.md:5;ai_governance.md:4,procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,procurement-2,procurement,True,procurement.md:3;procurement.md:2;procurement.md:5,procurement.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,procurement-3,procurement,True,procurement.md:4;procurement.md:2;procurement.md:5,procurement.md:4;procurement.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Hybrid BM25+dense,procurement-4,procurement,False,procurement.md:5;procurement.md:3,,0.0,0.0,,0.0,False
+Hybrid BM25+dense,procurement-5,procurement,False,procurement.md:3;reporting.md:3,,0.0,0.0,,0.0,False
+Hybrid BM25+dense,reporting-1,reporting,True,reporting.md:2;cyber_training.md:5;reporting.md:3,reporting.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,reporting-2,reporting,True,ai_governance.md:2;reporting.md:3;reporting.md:5,reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,0.5,False
+Hybrid BM25+dense,reporting-3,reporting,True,reporting.md:5;reporting.md:4;reporting.md:3,reporting.md:4;reporting.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Hybrid BM25+dense,reporting-4,reporting,False,reporting.md:5;reporting.md:2;innovation.md:3,,0.0,0.0,,0.0,False
+Hybrid BM25+dense,reporting-5,reporting,False,accessibility.md:5;accessibility.md:2;ai_governance.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+dense,accessibility-1,accessibility,True,accessibility.md:2;accessibility.md:5;cyber_training.md:5,accessibility.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,accessibility-2,accessibility,True,accessibility.md:3;accessibility.md:5,accessibility.md:3,0.5,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,accessibility-3,accessibility,True,accessibility.md:4,accessibility.md:4;accessibility.md:5,1.0,0.3333333333333333,0.5,1.0,False
+Hybrid BM25+dense,accessibility-4,accessibility,False,,,0.0,0.0,,0.0,True
+Hybrid BM25+dense,accessibility-5,accessibility,False,ai_governance.md:3,,0.0,0.0,,0.0,False
+Hybrid BM25+dense,inclusion-1,inclusion,True,inclusion.md:2,inclusion.md:2,1.0,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,inclusion-2,inclusion,True,inclusion.md:3;procurement.md:2,inclusion.md:3,0.5,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,inclusion-3,inclusion,True,inclusion.md:5;inclusion.md:4;cyber_training.md:4,inclusion.md:4;inclusion.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Hybrid BM25+dense,inclusion-4,inclusion,False,,,0.0,0.0,,0.0,True
+Hybrid BM25+dense,inclusion-5,inclusion,False,procurement.md:4,,0.0,0.0,,0.0,False
+Hybrid BM25+dense,cyber_training-1,cyber_training,True,cyber_training.md:2;ai_governance.md:3;inclusion.md:5,cyber_training.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,cyber_training-2,cyber_training,True,cyber_training.md:3;ai_governance.md:5;incident.md:5,cyber_training.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,False
+Hybrid BM25+dense,cyber_training-3,cyber_training,True,cyber_training.md:4;cyber_training.md:5;inclusion.md:5,cyber_training.md:4;cyber_training.md:5,0.6666666666666666,0.6666666666666666,1.0,1.0,False
+Hybrid BM25+dense,cyber_training-4,cyber_training,False,,,0.0,0.0,,0.0,True
+Hybrid BM25+dense,cyber_training-5,cyber_training,False,cyber_training.md:3,,0.0,0.0,,0.0,False
