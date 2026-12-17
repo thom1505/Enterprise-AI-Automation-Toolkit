@@ -25,6 +25,17 @@ Integrated Digital Transformation Research
 ![Baseline tests](https://img.shields.io/badge/baseline_tests-4%2F4_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
+
+<p align="center">
+  <a href="https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/">
+    <img src="https://img.shields.io/badge/LAUNCH-INTERACTIVE_DASHBOARD-10243e?style=for-the-badge" alt="Launch Interactive Dashboard">
+  </a>
+</p>
+
+<p align="center">
+  Public interactive demonstration - mobile and desktop
+</p>
+
 ## Interactive Research Dashboard
 
 Bridgewell Advisory has developed a working local
