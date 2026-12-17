@@ -68,6 +68,15 @@ The following research roadmap and Python validation evidence are retained as th
 
 [Public dashboard validation](docs/PUBLIC_DEMO_VALIDATION.md)
 
+## R2b retrieval study
+
+[**Explore the interactive method comparison**](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/retrieval-study.html)
+
+Eight retrieval methods were compared on the same 25 development questions (200 repeated evaluations). Character TF-IDF and BM25/character rank fusion reached 90.0% recall@3 but abstained on none of the ten unsupported queries. BM25 achieved 86.7% recall and 30.0% unsupported abstention. Corpus-derived LSA did not improve recall. No method has been adopted. Pretrained neural embeddings and generative AI have not yet been evaluated.
+
+[Results](06_Research_Programme/results_R2b/REPORT.md) | [Protocol](06_Research_Programme/R2B_PROTOCOL.md) | [Independent review guide](06_Research_Programme/INDEPENDENT_REVIEW_GUIDE.md) | [Validation](06_Research_Programme/R2B_VALIDATION.md)
+
+
 ## Integrated research laboratory — R2a
 
 [**Open the interactive research laboratory (mobile and desktop)**](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/research-lab.html)

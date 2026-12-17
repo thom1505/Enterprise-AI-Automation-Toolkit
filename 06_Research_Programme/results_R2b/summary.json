@@ -1,0 +1,115 @@
+{
+  "status": "EXPLORATORY_DEVELOPMENT_ONLY",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "passages": 32,
+  "development_questions": 25,
+  "reserved_unscored": 15,
+  "evaluations": 200,
+  "parameters": {
+    "k": 3,
+    "latent_dimensions": 8,
+    "lsa_gate": 0.2,
+    "dense_gate": 0.35,
+    "rrf_k": 60,
+    "candidate_pool": 10
+  },
+  "pretrained_model_executed": false,
+  "metrics": [
+    {
+      "method": "BM25",
+      "returned_precision": 0.4333333333333333,
+      "precision_at_3": 0.3555555555555555,
+      "recall_at_3": 0.8666666666666667,
+      "mrr_at_3": 0.8333333333333334,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10
+    },
+    {
+      "method": "BM25 coverage 0.5",
+      "returned_precision": 0.1,
+      "precision_at_3": 0.04444444444444444,
+      "recall_at_3": 0.13333333333333333,
+      "mrr_at_3": 0.13333333333333333,
+      "unsupported_abstention": 0.9,
+      "answerable_abstention": 0.8666666666666667,
+      "answerable_count": 15,
+      "unsupported_count": 10
+    },
+    {
+      "method": "Word TF-IDF",
+      "returned_precision": 0.4333333333333333,
+      "precision_at_3": 0.3555555555555555,
+      "recall_at_3": 0.8666666666666667,
+      "mrr_at_3": 0.8333333333333334,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10
+    },
+    {
+      "method": "Character TF-IDF",
+      "returned_precision": 0.37777777777777777,
+      "precision_at_3": 0.37777777777777777,
+      "recall_at_3": 0.9,
+      "mrr_at_3": 0.8555555555555555,
+      "unsupported_abstention": 0,
+      "answerable_abstention": 0,
+      "answerable_count": 15,
+      "unsupported_count": 10
+    },
+    {
+      "method": "LSA-8",
+      "returned_precision": 0.3111111111111111,
+      "precision_at_3": 0.3111111111111111,
+      "recall_at_3": 0.8,
+      "mrr_at_3": 0.7111111111111111,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10
+    },
+    {
+      "method": "LSA-8 gated 0.20",
+      "returned_precision": 0.3111111111111111,
+      "precision_at_3": 0.3111111111111111,
+      "recall_at_3": 0.8,
+      "mrr_at_3": 0.7111111111111111,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10
+    },
+    {
+      "method": "Hybrid BM25+LSA",
+      "returned_precision": 0.3111111111111111,
+      "precision_at_3": 0.3111111111111111,
+      "recall_at_3": 0.8,
+      "mrr_at_3": 0.8333333333333334,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10
+    },
+    {
+      "method": "Hybrid BM25+char",
+      "returned_precision": 0.37777777777777777,
+      "precision_at_3": 0.37777777777777777,
+      "recall_at_3": 0.9,
+      "mrr_at_3": 0.9,
+      "unsupported_abstention": 0,
+      "answerable_abstention": 0,
+      "answerable_count": 15,
+      "unsupported_count": 10
+    }
+  ],
+  "sha256": {
+    "assistant.py": "f1679f3ef8a2d4719d79f417fd24002ee2e0abc49ea62b8bd5f13886b8fe5944",
+    "06_Research_Programme/run_research.py": "5bdca000f4f76b24241a70e65ac268da64805d43d7226636a9d19227eecf0e30",
+    "06_Research_Programme/semantic_study.py": "4af0e5bfba1c4f7a4f7876b68884f349c6507efc03e06fbe80771218612bda8c",
+    "06_Research_Programme/corpus.json": "a0c95d8c9508ef9003bbfb235c578b1d3c3a0df0f9877838d08700426afd501f",
+    "06_Research_Programme/questions.json": "aa50dd2a49e228d5b3d62895cc8c9abfac876c903374d0b7e2ddf561b9a8ebb3"
+  }
+}
