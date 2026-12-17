@@ -1,9 +1,24 @@
-# Bridgewell Advisory 
+<p align="center">
+  <img src="assets/bridgewell-logo.png"
+       alt="Bridgewell Advisory"
+       width="230">
+</p>
 
-## Integrated Digital Transformation 
+<h1 align="center">Bridgewell Advisory</h1>
 
-**Enterprise AI | Digital Inclusion | Cyber Resilience |
-Innovation Ecosystems**
+<h2 align="center">
+Integrated Digital Transformation Research
+</h2>
+
+<p align="center">
+  <em>From Insight to Impact</em>
+</p>
+
+<p align="center">
+  <strong>
+  Research | Technology | Innovation | Sustainable Development
+  </strong>
+</p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
 ![Version](https://img.shields.io/badge/version-0.1-blue)
