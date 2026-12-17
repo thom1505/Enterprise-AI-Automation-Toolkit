@@ -21,9 +21,74 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Version](https://img.shields.io/badge/version-0.1-blue)
+![Version](https://img.shields.io/badge/version-0.2-blue)
 ![Baseline tests](https://img.shields.io/badge/baseline_tests-4%2F4_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
+
+## Interactive Research Dashboard
+
+Bridgewell Advisory has developed a working local
+browser-based research application integrating
+institutional knowledge retrieval, human review,
+audit records and quantitative research analytics.
+
+### Implemented capabilities
+
+- Interactive institutional knowledge assistant.
+- Source paragraph references and SHA-256 verification.
+- Human approval and rejection workflows.
+- Timestamped audit records.
+- Comparative retrieval research analytics.
+- Corporate-branded browser interface.
+
+### Validated research results
+
+| Validation component | Result |
+| --- | --- |
+| Baseline automated tests | 4/4 passed |
+| Dashboard HTTP acceptance checks | 15/15 passed |
+| Benchmark questions | 24 |
+| Retrieval algorithms | 3 |
+| Retrieval evaluations | 72 |
+
+### Retrieval research findings
+
+| Algorithm | Returned precision | Recall@3 | Unsupported abstention |
+| --- | ---: | ---: | ---: |
+| Lexical baseline | 59.3% | 100.0% | 33.3% |
+| BM25 | 59.3% | 100.0% | 33.3% |
+| Filtered BM25 | 79.6% | 83.3% | 66.7% |
+
+Filtering improves returned precision and unsupported
+query abstention, but reduces recall. Further
+independent evaluation is required.
+
+### Research evidence
+
+- [Functional demonstration](01_Enterprise_AI/DEMONSTRATION.md)
+- [Dashboard acceptance testing](01_Enterprise_AI/DASHBOARD_ACCEPTANCE.md)
+- [Retrieval benchmark report](01_Enterprise_AI/benchmark_v02/REPORT.md)
+- [Individual evaluation results](01_Enterprise_AI/benchmark_v02/query_results.csv)
+- [Dashboard source code](01_Enterprise_AI/bridgewell_dashboard.py)
+
+### Run the dashboard locally
+
+Requires Python 3.11 or later.
+
+From the repository root:
+
+```powershell
+py -3.11 01_Enterprise_AI/bridgewell_dashboard.py
+```
+
+Open http://127.0.0.1:8765 in your browser.
+
+The dashboard currently uses fictional institutional
+policies and lexical retrieval. Generative AI and
+agentic orchestration remain under development.
+
+The application is not publicly hosted or
+production-security certified.
 
 ## Research Vision
 
@@ -84,7 +149,7 @@ flowchart TD
 | Release | Primary Deliverable | Status |
 | --- | --- | --- |
 | v0.1 | Institutional knowledge retrieval and human review | Implemented |
-| v0.2 | Quantitative retrieval benchmarking | Planned |
+| v0.2 | Quantitative retrieval benchmarking and interactive dashboard | Initial validation completed |
 | v0.3 | Generative AI and grounded responses | Planned |
 | v0.4 | Agentic AI and institutional automation | Planned |
 | v0.5 | Digital inclusion analytics | Planned |

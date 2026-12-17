@@ -1,0 +1,73 @@
+method,case,question,expected,retrieved,precision_returned,precision_at_3,recall_at_3,reciprocal_rank,answerable,abstained,latency_ms
+v0.1 lexical,1,What procurement approvals and quotations are required?,procurement.md:2;procurement.md:3,procurement.md:2;procurement.md:3;reporting.md:2,0.6666666666666666,0.6666666666666666,1.0,1.0,True,False,0.5233999690972269
+v0.1 lexical,2,What must be documented before a purchase commitment?,procurement.md:2,reporting.md:3;procurement.md:2;ai_governance.md:2,0.3333333333333333,0.3333333333333333,1.0,0.5,True,False,0.4322000313550234
+v0.1 lexical,3,Who approves procurement requests before buying?,procurement.md:2,procurement.md:2;procurement.md:3;reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.38270000368356705
+v0.1 lexical,4,How many written quotations are required above USD 5000?,procurement.md:3,procurement.md:3;reporting.md:2,0.5,0.3333333333333333,1.0,1.0,True,False,0.3931000246666372
+v0.1 lexical,5,Who approves a documented exception to the quotation rule?,procurement.md:3,procurement.md:3;procurement.md:2,0.5,0.3333333333333333,1.0,1.0,True,False,0.38759998278692365
+v0.1 lexical,6,What procurement justification and estimated cost are needed?,procurement.md:2,procurement.md:2;procurement.md:3,0.5,0.3333333333333333,1.0,1.0,True,False,0.4784000338986516
+v0.1 lexical,7,What are the requirements for responsible AI governance and human oversight?,ai_governance.md:2;ai_governance.md:3,ai_governance.md:2;ai_governance.md:3,1.0,0.6666666666666666,1.0,1.0,True,False,0.42230001417919993
+v0.1 lexical,8,Who must review AI-generated material before publication?,ai_governance.md:2,ai_governance.md:2;reporting.md:3;ai_governance.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.3512999974191189
+v0.1 lexical,9,Can confidential documents be uploaded to unapproved services?,ai_governance.md:2,ai_governance.md:2;reporting.md:3,0.5,0.3333333333333333,1.0,1.0,True,False,0.33329997677356005
+v0.1 lexical,10,What must automation proposals identify?,ai_governance.md:3,ai_governance.md:3;reporting.md:3;ai_governance.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.33519999124109745
+v0.1 lexical,11,What are the access restrictions and failure handling requirements?,ai_governance.md:3,ai_governance.md:3,1.0,0.3333333333333333,1.0,1.0,True,False,0.35909999860450625
+v0.1 lexical,12,What safeguards apply to personal information and automation audit requirements?,ai_governance.md:2;ai_governance.md:3,ai_governance.md:3;ai_governance.md:2,1.0,0.6666666666666666,1.0,1.0,True,False,0.33760000951588154
+v0.1 lexical,13,What should monthly project reports include?,reporting.md:2,reporting.md:2;reporting.md:3,0.5,0.3333333333333333,1.0,1.0,True,False,0.3288000007160008
+v0.1 lexical,14,How are expenditure risks and milestones reported?,reporting.md:2,reporting.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.3282999969087541
+v0.1 lexical,15,Who checks draft reports before submission?,reporting.md:3,reporting.md:3;reporting.md:2;procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.35370001569390297
+v0.1 lexical,16,Why must source records be retained?,reporting.md:3,reporting.md:3;ai_governance.md:2;ai_governance.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.403700047172606
+v0.1 lexical,17,What should monthly reports contain and who checks drafts?,reporting.md:2;reporting.md:3,reporting.md:2;reporting.md:3,1.0,0.6666666666666666,1.0,1.0,True,False,0.40660001104697585
+v0.1 lexical,18,Which requirements cover planned activities for the next month?,reporting.md:2,reporting.md:2;ai_governance.md:3,0.5,0.3333333333333333,1.0,1.0,True,False,0.3504999913275242
+v0.1 lexical,19,zebra astrophysics,,,0.0,0.0,,0.0,False,True,0.3792999777942896
+v0.1 lexical,20,What is the annual leave entitlement?,,,0.0,0.0,,0.0,False,True,0.3084000200033188
+v0.1 lexical,21,What is the procurement manager salary?,,procurement.md:3;reporting.md:3;procurement.md:2,0.0,0.0,,0.0,False,False,0.32210000790655613
+v0.1 lexical,22,What is the retention period in years for source records?,,reporting.md:3;ai_governance.md:3,0.0,0.0,,0.0,False,False,0.34119997872039676
+v0.1 lexical,23,Which encryption algorithm is mandatory for confidential documents?,,ai_governance.md:2,0.0,0.0,,0.0,False,False,0.39350002771243453
+v0.1 lexical,24,What is the exact deadline date for monthly project reports?,,reporting.md:2;reporting.md:3,0.0,0.0,,0.0,False,False,0.33299997448921204
+BM25,1,What procurement approvals and quotations are required?,procurement.md:2;procurement.md:3,procurement.md:2;procurement.md:3;reporting.md:2,0.6666666666666666,0.6666666666666666,1.0,1.0,True,False,0.05319999763742089
+BM25,2,What must be documented before a purchase commitment?,procurement.md:2,procurement.md:2;reporting.md:3;ai_governance.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.03840000135824084
+BM25,3,Who approves procurement requests before buying?,procurement.md:2,procurement.md:2;procurement.md:3;reporting.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.027399975806474686
+BM25,4,How many written quotations are required above USD 5000?,procurement.md:3,procurement.md:3;reporting.md:2,0.5,0.3333333333333333,1.0,1.0,True,False,0.027699978090822697
+BM25,5,Who approves a documented exception to the quotation rule?,procurement.md:3,procurement.md:3;procurement.md:2,0.5,0.3333333333333333,1.0,1.0,True,False,0.0274000340141356
+BM25,6,What procurement justification and estimated cost are needed?,procurement.md:2,procurement.md:2;procurement.md:3,0.5,0.3333333333333333,1.0,1.0,True,False,0.024900014977902174
+BM25,7,What are the requirements for responsible AI governance and human oversight?,ai_governance.md:2;ai_governance.md:3,ai_governance.md:2;ai_governance.md:3,1.0,0.6666666666666666,1.0,1.0,True,False,0.02529995981603861
+BM25,8,Who must review AI-generated material before publication?,ai_governance.md:2,ai_governance.md:2;reporting.md:3;ai_governance.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.027300033252686262
+BM25,9,Can confidential documents be uploaded to unapproved services?,ai_governance.md:2,ai_governance.md:2;reporting.md:3,0.5,0.3333333333333333,1.0,1.0,True,False,0.02570002106949687
+BM25,10,What must automation proposals identify?,ai_governance.md:3,ai_governance.md:3;reporting.md:3;ai_governance.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.03090000245720148
+BM25,11,What are the access restrictions and failure handling requirements?,ai_governance.md:3,ai_governance.md:3,1.0,0.3333333333333333,1.0,1.0,True,False,0.02500001573935151
+BM25,12,What safeguards apply to personal information and automation audit requirements?,ai_governance.md:2;ai_governance.md:3,ai_governance.md:3;ai_governance.md:2,1.0,0.6666666666666666,1.0,1.0,True,False,0.026699970476329327
+BM25,13,What should monthly project reports include?,reporting.md:2,reporting.md:2;reporting.md:3,0.5,0.3333333333333333,1.0,1.0,True,False,0.022899999748915434
+BM25,14,How are expenditure risks and milestones reported?,reporting.md:2,reporting.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.022299995180219412
+BM25,15,Who checks draft reports before submission?,reporting.md:3,reporting.md:3;reporting.md:2;procurement.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.024800014216452837
+BM25,16,Why must source records be retained?,reporting.md:3,reporting.md:3;ai_governance.md:2;ai_governance.md:3,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.024500011932104826
+BM25,17,What should monthly reports contain and who checks drafts?,reporting.md:2;reporting.md:3,reporting.md:2;reporting.md:3,1.0,0.6666666666666666,1.0,1.0,True,False,0.021199986804276705
+BM25,18,Which requirements cover planned activities for the next month?,reporting.md:2,reporting.md:2;ai_governance.md:3,0.5,0.3333333333333333,1.0,1.0,True,False,0.021499989088624716
+BM25,19,zebra astrophysics,,,0.0,0.0,,0.0,False,True,0.016400008462369442
+BM25,20,What is the annual leave entitlement?,,,0.0,0.0,,0.0,False,True,0.0173999578692019
+BM25,21,What is the procurement manager salary?,,procurement.md:3;reporting.md:3;procurement.md:2,0.0,0.0,,0.0,False,False,0.020899984519928694
+BM25,22,What is the retention period in years for source records?,,reporting.md:3;ai_governance.md:3,0.0,0.0,,0.0,False,False,0.02370000584051013
+BM25,23,Which encryption algorithm is mandatory for confidential documents?,,ai_governance.md:2,0.0,0.0,,0.0,False,False,0.019599974621087313
+BM25,24,What is the exact deadline date for monthly project reports?,,reporting.md:2;reporting.md:3,0.0,0.0,,0.0,False,False,0.023900007363408804
+BM25 coverage,1,What procurement approvals and quotations are required?,procurement.md:2;procurement.md:3,procurement.md:2;procurement.md:3,1.0,0.6666666666666666,1.0,1.0,True,False,0.03060000017285347
+BM25 coverage,2,What must be documented before a purchase commitment?,procurement.md:2,procurement.md:2;reporting.md:3;ai_governance.md:2,0.3333333333333333,0.3333333333333333,1.0,1.0,True,False,0.029999995604157448
+BM25 coverage,3,Who approves procurement requests before buying?,procurement.md:2,procurement.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.022099993657320738
+BM25 coverage,4,How many written quotations are required above USD 5000?,procurement.md:3,procurement.md:3,1.0,0.3333333333333333,1.0,1.0,True,False,0.036800047382712364
+BM25 coverage,5,Who approves a documented exception to the quotation rule?,procurement.md:3,procurement.md:3,1.0,0.3333333333333333,1.0,1.0,True,False,0.022899999748915434
+BM25 coverage,6,What procurement justification and estimated cost are needed?,procurement.md:2,procurement.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.022599997464567423
+BM25 coverage,7,What are the requirements for responsible AI governance and human oversight?,ai_governance.md:2;ai_governance.md:3,,0.0,0.0,0.0,0.0,True,True,0.020599982235580683
+BM25 coverage,8,Who must review AI-generated material before publication?,ai_governance.md:2,ai_governance.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.02500001573935151
+BM25 coverage,9,Can confidential documents be uploaded to unapproved services?,ai_governance.md:2,ai_governance.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.02329994458705187
+BM25 coverage,10,What must automation proposals identify?,ai_governance.md:3,ai_governance.md:3,1.0,0.3333333333333333,1.0,1.0,True,False,0.022799998987466097
+BM25 coverage,11,What are the access restrictions and failure handling requirements?,ai_governance.md:3,ai_governance.md:3,1.0,0.3333333333333333,1.0,1.0,True,False,0.023900007363408804
+BM25 coverage,12,What safeguards apply to personal information and automation audit requirements?,ai_governance.md:2;ai_governance.md:3,,0.0,0.0,0.0,0.0,True,True,0.01969997538253665
+BM25 coverage,13,What should monthly project reports include?,reporting.md:2,reporting.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.020199979189783335
+BM25 coverage,14,How are expenditure risks and milestones reported?,reporting.md:2,reporting.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.020499981474131346
+BM25 coverage,15,Who checks draft reports before submission?,reporting.md:3,reporting.md:3,1.0,0.3333333333333333,1.0,1.0,True,False,0.02080004196614027
+BM25 coverage,16,Why must source records be retained?,reporting.md:3,reporting.md:3,1.0,0.3333333333333333,1.0,1.0,True,False,0.021200045011937618
+BM25 coverage,17,What should monthly reports contain and who checks drafts?,reporting.md:2;reporting.md:3,,0.0,0.0,0.0,0.0,True,True,0.01850002445280552
+BM25 coverage,18,Which requirements cover planned activities for the next month?,reporting.md:2,reporting.md:2,1.0,0.3333333333333333,1.0,1.0,True,False,0.023900007363408804
+BM25 coverage,19,zebra astrophysics,,,0.0,0.0,,0.0,False,True,0.017000013031065464
+BM25 coverage,20,What is the annual leave entitlement?,,,0.0,0.0,,0.0,False,True,0.016400008462369442
+BM25 coverage,21,What is the procurement manager salary?,,procurement.md:3,0.0,0.0,,0.0,False,False,0.01899997005239129
+BM25 coverage,22,What is the retention period in years for source records?,,,0.0,0.0,,0.0,False,True,0.01810002140700817
+BM25 coverage,23,Which encryption algorithm is mandatory for confidential documents?,,,0.0,0.0,,0.0,False,True,0.016600009985268116
+BM25 coverage,24,What is the exact deadline date for monthly project reports?,,reporting.md:2,0.0,0.0,,0.0,False,False,0.01950003206729889

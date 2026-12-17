@@ -1,0 +1,51 @@
+{
+  "cases": 24,
+  "answerable": 18,
+  "unsupported": 6,
+  "passages": 6,
+  "k": 3,
+  "coverage_threshold": 0.5,
+  "python": "3.11.9",
+  "sha256": {
+    "assistant.py": "f1679f3ef8a2d4719d79f417fd24002ee2e0abc49ea62b8bd5f13886b8fe5944",
+    "01_Enterprise_AI/bridgewell_retrieval_benchmark.py": "82e3996c89e671ef6588cffa847c6ba51b77dc57ef936016e7f11fd2fb2b1d57",
+    "samples/ai_governance.md": "42063be7a4541c0b04b3a9e92830aecc16217392b8c0e9615ed193facb320f60",
+    "samples/procurement.md": "6064ec31c08c1d068ac44836c3cc20c810e45c9ca344e5dec1e13fad2710db3e",
+    "samples/reporting.md": "0b4bc3623994a91f3a129392e121a15b5d6339fa67f60d5775107e8372cef057"
+  },
+  "metrics": [
+    {
+      "method": "v0.1 lexical",
+      "precision_returned": 0.5925925925925926,
+      "precision_at_3": 0.4074074074074074,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 0.9722222222222222,
+      "f1_of_macro_precision_recall": 0.7441860465116279,
+      "unsupported_abstention": 0.3333333333333333,
+      "answerable_abstention": 0,
+      "mean_latency_ms": 0.3743875034463902
+    },
+    {
+      "method": "BM25",
+      "precision_returned": 0.5925925925925926,
+      "precision_at_3": 0.4074074074074074,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "f1_of_macro_precision_recall": 0.7441860465116279,
+      "unsupported_abstention": 0.3333333333333333,
+      "answerable_abstention": 0,
+      "mean_latency_ms": 0.025791664180966716
+    },
+    {
+      "method": "BM25 coverage",
+      "precision_returned": 0.7962962962962963,
+      "precision_at_3": 0.2962962962962963,
+      "recall_at_3": 0.8333333333333334,
+      "mrr_at_3": 0.8333333333333334,
+      "f1_of_macro_precision_recall": 0.8143939393939394,
+      "unsupported_abstention": 0.6666666666666666,
+      "answerable_abstention": 0.16666666666666666,
+      "mean_latency_ms": 0.022166670532897115
+    }
+  ]
+}
