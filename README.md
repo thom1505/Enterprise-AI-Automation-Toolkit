@@ -36,6 +36,38 @@ Integrated Digital Transformation Research
   Public interactive demonstration - mobile and desktop
 </p>
 
+## Bridgewell Advisory | Consulting and client digital transformation
+
+**Caribbean-rooted. Globally available.** Bridgewell Advisory Ltd combines senior international development leadership, civil engineering, data science and commercial communications to help organizations move decisions forward.
+
+[**Open the interactive client-facing platform**](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/)
+
+### Consulting services and team
+
+| Service area | Lead specialist | Example first engagement |
+| --- | --- | --- |
+| Funding strategy and programme delivery | Jewel Ali | Proposal readiness or programme delivery review |
+| Infrastructure and data | Rheal Thomas | Technical or data diagnostic |
+| Writing and customer experience | Torshia Arias Seales | Business communication review |
+
+Teams, scope, deliverables, timing and fees are agreed for each assignment. Prior career achievements are attributed to the relevant individuals and organizations. Contact **bridgewelladvisory@gmail.com** to arrange a 20-minute scoping conversation.
+
+### Bridgewell as a reusable company template
+
+The public browser demonstrator combines company services, specialist profiles, a client-scoping brief generator, research evidence, a company-configuration preview, lexical knowledge retrieval, human review, session audit and published research analytics. Visitors can try the functions with fictional inputs and export their own brief or configuration JSON. The public company knowledge base uses selected paraphrases of the 2026 Global Consulting Profile (pages 2–9); fictional policy documents remain a separate selectable knowledge base.
+
+The public demonstration is browser-only: it does not connect to the local Python service, submit enquiries automatically, generate AI answers or create a production client system. Client-specific deployment would require approved data, authentication, integration, security, accessibility and acceptance testing. [See the client template guide](docs/CLIENT_TEMPLATE_GUIDE.md).
+
+### Selected technical research evidence
+
+- [WNTR hydraulic design-verification extension](https://github.com/USEPA/WNTR/pull/578) — externally reviewed contribution merged 11 November 2026.
+- [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
+- [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
+
+The following research roadmap and Python validation evidence are retained as the technical foundation of the platform.
+
+[Public dashboard validation](docs/PUBLIC_DEMO_VALIDATION.md)
+
 ## Interactive Research Dashboard
 
 Bridgewell Advisory has developed a working local
@@ -98,8 +130,7 @@ The dashboard currently uses fictional institutional
 policies and lexical retrieval. Generative AI and
 agentic orchestration remain under development.
 
-The application is not publicly hosted or
-production-security certified.
+The Python backend remains local. The public browser demonstration is hosted separately and is not production-security certified.
 
 ## Research Vision
 
