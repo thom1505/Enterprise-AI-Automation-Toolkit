@@ -1,0 +1,71 @@
+{
+  "brief_hash": "2f8f3cdcb2f7c2769525c9aa690a44174f8b951847adb416c102960d9630e05f",
+  "case_id": "AI-01",
+  "catalog_hash": "5dc73ad8fe768672a3b26fe0c17e99dfac76ebd7d76de3437e8f254bdb57b882",
+  "classification": "SYNTHETIC",
+  "inputs": [
+    "Fictional structured assignment brief",
+    "Bridgewell delivery matrix mapping"
+  ],
+  "limitations": "Structured template plan only; no fieldwork, LLM planning, external integrations or completed consultancy deliverables.",
+  "requirements_matrix": [
+    {
+      "acceptance": "Inventory owner, baseline, sensitivity, risk and approval; validate with client",
+      "depends_on": [],
+      "output": "AI readiness and task inventory",
+      "owner": "AI strategy lead",
+      "requirement": "A1",
+      "sequence": 1,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Frozen evidence dataset, source traceability and answer assessment",
+      "depends_on": [
+        "A1"
+      ],
+      "output": "Knowledge assistant evaluation plan",
+      "owner": "Technical lead",
+      "requirement": "A2",
+      "sequence": 2,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Reference report and acceptance criteria agreed",
+      "depends_on": [
+        "A2"
+      ],
+      "output": "Reporting copilot workplan",
+      "owner": "Programme lead",
+      "requirement": "A3",
+      "sequence": 3,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Allowlisted actions, review, exceptions and rollback tested",
+      "depends_on": [
+        "A3"
+      ],
+      "output": "Supervised automation plan",
+      "owner": "Technical lead",
+      "requirement": "A4",
+      "sequence": 4,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Permissions, training, maintenance and sign-off agreed",
+      "depends_on": [
+        "A4"
+      ],
+      "output": "Governance and handover plan",
+      "owner": "Governance lead",
+      "requirement": "A5",
+      "sequence": 5,
+      "status": "PROPOSED_NOT_DELIVERED"
+    }
+  ],
+  "risks": [
+    "Client data and stakeholder access not confirmed",
+    "Independent acceptance and authorization required"
+  ],
+  "workstream": "enterprise_ai"
+}

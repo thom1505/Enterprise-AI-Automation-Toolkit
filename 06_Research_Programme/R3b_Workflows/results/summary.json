@@ -1,0 +1,47 @@
+{
+  "status": "SYNTHETIC_WORKFLOW_DEMONSTRATION",
+  "cases": [
+    {
+      "case": "AI-01",
+      "workstream": "enterprise_ai",
+      "requirements": 5,
+      "premature_release_blocked": true,
+      "decision": "APPROVED",
+      "state": "RELEASED"
+    },
+    {
+      "case": "INCLUSION-01",
+      "workstream": "digital_inclusion",
+      "requirements": 4,
+      "premature_release_blocked": true,
+      "decision": "APPROVED",
+      "state": "RELEASED"
+    },
+    {
+      "case": "CYBER-01",
+      "workstream": "cybersecurity",
+      "requirements": 4,
+      "premature_release_blocked": true,
+      "decision": "REJECTED",
+      "state": "REJECTED"
+    },
+    {
+      "case": "INNOVATION-01",
+      "workstream": "innovation",
+      "requirements": 3,
+      "premature_release_blocked": true,
+      "decision": "APPROVED",
+      "state": "RELEASED"
+    }
+  ],
+  "audit_events": 11,
+  "local_releases": 3,
+  "external_actions": 0,
+  "model_executed": false,
+  "sha256": {
+    "workflow.py": "102c92abc913c3a2c04faa4213cf57db5e39e2b033652f7d07a13deb4cd929f8",
+    "catalog.json": "a4db04f7bd7a73ffd1016ee77110e506d210ea90906ba4a4e26553249585305a",
+    "demo_briefs.json": "b13c41078aee52a5791c2574fd38026f0f6aaae036f03f4052964d089533194e"
+  },
+  "limitations": "Scripted demo reviews, no authentication, no measured organizational outcomes; hash chain is not tamper-proof against database owner."
+}

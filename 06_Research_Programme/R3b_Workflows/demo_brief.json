@@ -1,0 +1,17 @@
+{
+  "case_id": "AI-01",
+  "workstream": "enterprise_ai",
+  "requester": "DEMO_REQUESTER",
+  "requirements": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+  ],
+  "inputs": [
+    "Fictional structured assignment brief",
+    "Bridgewell delivery matrix mapping"
+  ],
+  "classification": "SYNTHETIC"
+}

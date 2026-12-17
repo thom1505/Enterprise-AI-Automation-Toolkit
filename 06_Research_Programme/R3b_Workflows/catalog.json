@@ -1,0 +1,90 @@
+{
+  "enterprise_ai": {
+    "A1": {
+      "output": "AI readiness and task inventory",
+      "acceptance": "Inventory owner, baseline, sensitivity, risk and approval; validate with client",
+      "owner": "AI strategy lead"
+    },
+    "A2": {
+      "output": "Knowledge assistant evaluation plan",
+      "acceptance": "Frozen evidence dataset, source traceability and answer assessment",
+      "owner": "Technical lead"
+    },
+    "A3": {
+      "output": "Reporting copilot workplan",
+      "acceptance": "Reference report and acceptance criteria agreed",
+      "owner": "Programme lead"
+    },
+    "A4": {
+      "output": "Supervised automation plan",
+      "acceptance": "Allowlisted actions, review, exceptions and rollback tested",
+      "owner": "Technical lead"
+    },
+    "A5": {
+      "output": "Governance and handover plan",
+      "acceptance": "Permissions, training, maintenance and sign-off agreed",
+      "owner": "Governance lead"
+    }
+  },
+  "digital_inclusion": {
+    "B1": {
+      "output": "Needs assessment and indicator registry",
+      "acceptance": "Document definitions, sources, denominators, missingness and privacy",
+      "owner": "Inclusion lead"
+    },
+    "B2": {
+      "output": "Policy and accessibility review",
+      "acceptance": "Source-supported gaps and manual accessibility checks",
+      "owner": "Accessibility lead"
+    },
+    "B3": {
+      "output": "Programme logic model and monitoring plan",
+      "acceptance": "Stakeholders agree outcomes, targets and risks",
+      "owner": "Programme lead"
+    },
+    "B4": {
+      "output": "Accessible training and engagement plan",
+      "acceptance": "Materials, feedback and beneficiary consultation reviewed",
+      "owner": "Training lead"
+    }
+  },
+  "cybersecurity": {
+    "C1": {
+      "output": "Capacity-development and mentoring workplan",
+      "acceptance": "Cohort criteria, roles, schedule, risks and barriers validated",
+      "owner": "Programme lead"
+    },
+    "C2": {
+      "output": "Defensive training and assessment plan",
+      "acceptance": "Safe fictional exercises and pre/post instrument reviewed",
+      "owner": "Training lead"
+    },
+    "C3": {
+      "output": "Research and monitoring report plan",
+      "acceptance": "Participation and learning indicators with confidentiality controls",
+      "owner": "Monitoring lead"
+    },
+    "C4": {
+      "output": "Communications and event plan",
+      "acceptance": "Accessible agenda and follow-up responsibilities approved",
+      "owner": "Engagement lead"
+    }
+  },
+  "innovation": {
+    "D1": {
+      "output": "Country innovation profile plan",
+      "acceptance": "Evidence register, country-specific indicators and limitations",
+      "owner": "Research lead"
+    },
+    "D2": {
+      "output": "Six-sector stakeholder consultation plan",
+      "acceptance": "Consent, stakeholder coverage and interview instruments reviewed",
+      "owner": "Engagement lead"
+    },
+    "D3": {
+      "output": "Validation and recommendations plan",
+      "acceptance": "Feedback log, revisions and feasible recommendations agreed",
+      "owner": "Policy lead"
+    }
+  }
+}

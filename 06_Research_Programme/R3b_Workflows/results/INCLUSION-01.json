@@ -1,0 +1,60 @@
+{
+  "brief_hash": "4d62f7b463ff1021b81805b490bff1f155043ab02ae2de6ac0b310186b7919da",
+  "case_id": "INCLUSION-01",
+  "catalog_hash": "5dc73ad8fe768672a3b26fe0c17e99dfac76ebd7d76de3437e8f254bdb57b882",
+  "classification": "SYNTHETIC",
+  "inputs": [
+    "Fictional structured assignment brief",
+    "Bridgewell delivery matrix mapping"
+  ],
+  "limitations": "Structured template plan only; no fieldwork, LLM planning, external integrations or completed consultancy deliverables.",
+  "requirements_matrix": [
+    {
+      "acceptance": "Document definitions, sources, denominators, missingness and privacy",
+      "depends_on": [],
+      "output": "Needs assessment and indicator registry",
+      "owner": "Inclusion lead",
+      "requirement": "B1",
+      "sequence": 1,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Source-supported gaps and manual accessibility checks",
+      "depends_on": [
+        "B1"
+      ],
+      "output": "Policy and accessibility review",
+      "owner": "Accessibility lead",
+      "requirement": "B2",
+      "sequence": 2,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Stakeholders agree outcomes, targets and risks",
+      "depends_on": [
+        "B2"
+      ],
+      "output": "Programme logic model and monitoring plan",
+      "owner": "Programme lead",
+      "requirement": "B3",
+      "sequence": 3,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Materials, feedback and beneficiary consultation reviewed",
+      "depends_on": [
+        "B3"
+      ],
+      "output": "Accessible training and engagement plan",
+      "owner": "Training lead",
+      "requirement": "B4",
+      "sequence": 4,
+      "status": "PROPOSED_NOT_DELIVERED"
+    }
+  ],
+  "risks": [
+    "Client data and stakeholder access not confirmed",
+    "Independent acceptance and authorization required"
+  ],
+  "workstream": "digital_inclusion"
+}

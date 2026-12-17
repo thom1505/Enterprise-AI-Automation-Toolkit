@@ -1,0 +1,112 @@
+[
+  {
+    "seq": 1,
+    "job_id": "AI-01",
+    "event": "DRAFTED",
+    "actor": "DEMO_REQUESTER",
+    "ts": "2026-12-17T21:08:19.730121+00:00",
+    "details": "{\"draft_hash\":\"71a183f0e3d7d6db40c9d9a17109c9acac499c768ea7fb3af94103403eddd2a4\"}",
+    "prev": "GENESIS",
+    "hash": "ee3b22d338ff7244ced673ea3879a73bdab38c1a9d35541a784e5427fd2921ab"
+  },
+  {
+    "seq": 2,
+    "job_id": "AI-01",
+    "event": "APPROVED",
+    "actor": "DEMO_REVIEWER",
+    "ts": "2026-12-17T21:08:19.745945+00:00",
+    "details": "{\"draft_hash\":\"71a183f0e3d7d6db40c9d9a17109c9acac499c768ea7fb3af94103403eddd2a4\"}",
+    "prev": "ee3b22d338ff7244ced673ea3879a73bdab38c1a9d35541a784e5427fd2921ab",
+    "hash": "cc11501d23a8651b0405e6fc23a438ed4804529ebac034f35c3d6a7a4fb01f6b"
+  },
+  {
+    "seq": 3,
+    "job_id": "AI-01",
+    "event": "RELEASED",
+    "actor": "local-release",
+    "ts": "2026-12-17T21:08:19.745945+00:00",
+    "details": "{\"draft_hash\":\"71a183f0e3d7d6db40c9d9a17109c9acac499c768ea7fb3af94103403eddd2a4\"}",
+    "prev": "cc11501d23a8651b0405e6fc23a438ed4804529ebac034f35c3d6a7a4fb01f6b",
+    "hash": "fbbb09531430acb0f0b0e3770204a29127e1efa1329d498f209aec708006869c"
+  },
+  {
+    "seq": 4,
+    "job_id": "INCLUSION-01",
+    "event": "DRAFTED",
+    "actor": "DEMO_REQUESTER",
+    "ts": "2026-12-17T21:08:19.761916+00:00",
+    "details": "{\"draft_hash\":\"79a3e2e0dcada8c5336faff1a8156eafc393e398dca3a02ceec53ff17a145e97\"}",
+    "prev": "fbbb09531430acb0f0b0e3770204a29127e1efa1329d498f209aec708006869c",
+    "hash": "7a92cf0e4a699ebc95eb0bd7727600500be685947e91805ffc1ef170f46877a9"
+  },
+  {
+    "seq": 5,
+    "job_id": "INCLUSION-01",
+    "event": "APPROVED",
+    "actor": "DEMO_REVIEWER",
+    "ts": "2026-12-17T21:08:19.761916+00:00",
+    "details": "{\"draft_hash\":\"79a3e2e0dcada8c5336faff1a8156eafc393e398dca3a02ceec53ff17a145e97\"}",
+    "prev": "7a92cf0e4a699ebc95eb0bd7727600500be685947e91805ffc1ef170f46877a9",
+    "hash": "7bd029fb2653e988070c83d275683502a83e08dfc747b108c6f93bb545e2e50f"
+  },
+  {
+    "seq": 6,
+    "job_id": "INCLUSION-01",
+    "event": "RELEASED",
+    "actor": "local-release",
+    "ts": "2026-12-17T21:08:19.777852+00:00",
+    "details": "{\"draft_hash\":\"79a3e2e0dcada8c5336faff1a8156eafc393e398dca3a02ceec53ff17a145e97\"}",
+    "prev": "7bd029fb2653e988070c83d275683502a83e08dfc747b108c6f93bb545e2e50f",
+    "hash": "b0e1502b63e32065951734f3d9241a5b47ae996687231f2d222e77af825e2aba"
+  },
+  {
+    "seq": 7,
+    "job_id": "CYBER-01",
+    "event": "DRAFTED",
+    "actor": "DEMO_REQUESTER",
+    "ts": "2026-12-17T21:08:19.777852+00:00",
+    "details": "{\"draft_hash\":\"640555b562fbf2472dc40c764e2c054265c8683374155bd0b78a422ba4ee606c\"}",
+    "prev": "b0e1502b63e32065951734f3d9241a5b47ae996687231f2d222e77af825e2aba",
+    "hash": "628e6cc293bea066fdd23dd2eea3d6b243dc3427f96cb67abfa9a0d7f54d0d89"
+  },
+  {
+    "seq": 8,
+    "job_id": "CYBER-01",
+    "event": "REJECTED",
+    "actor": "DEMO_REVIEWER",
+    "ts": "2026-12-17T21:08:19.857821+00:00",
+    "details": "{\"draft_hash\":\"640555b562fbf2472dc40c764e2c054265c8683374155bd0b78a422ba4ee606c\"}",
+    "prev": "628e6cc293bea066fdd23dd2eea3d6b243dc3427f96cb67abfa9a0d7f54d0d89",
+    "hash": "16656bf8c215168ac97284047cb9d168631bfaab20283c5393f3ebb0d723fca1"
+  },
+  {
+    "seq": 9,
+    "job_id": "INNOVATION-01",
+    "event": "DRAFTED",
+    "actor": "DEMO_REQUESTER",
+    "ts": "2026-12-17T21:08:19.857821+00:00",
+    "details": "{\"draft_hash\":\"6f1b081a66350b10d05766e3446af46f057c194d0e209f501edf345aa43f66b1\"}",
+    "prev": "16656bf8c215168ac97284047cb9d168631bfaab20283c5393f3ebb0d723fca1",
+    "hash": "d74755e4e41978180b0ceb161c1a707c17992f7313cdc6ce18170b3011430716"
+  },
+  {
+    "seq": 10,
+    "job_id": "INNOVATION-01",
+    "event": "APPROVED",
+    "actor": "DEMO_REVIEWER",
+    "ts": "2026-12-17T21:08:19.873655+00:00",
+    "details": "{\"draft_hash\":\"6f1b081a66350b10d05766e3446af46f057c194d0e209f501edf345aa43f66b1\"}",
+    "prev": "d74755e4e41978180b0ceb161c1a707c17992f7313cdc6ce18170b3011430716",
+    "hash": "818c1a876784301472a03bb6d7752e4239d93caa72d66403cfe25d4839f9014e"
+  },
+  {
+    "seq": 11,
+    "job_id": "INNOVATION-01",
+    "event": "RELEASED",
+    "actor": "local-release",
+    "ts": "2026-12-17T21:08:19.873655+00:00",
+    "details": "{\"draft_hash\":\"6f1b081a66350b10d05766e3446af46f057c194d0e209f501edf345aa43f66b1\"}",
+    "prev": "818c1a876784301472a03bb6d7752e4239d93caa72d66403cfe25d4839f9014e",
+    "hash": "9b4bd93a6cbb02d7859e88fc8dc85c05fa8c0d9c94734d3a2db94637e4f5cb8a"
+  }
+]

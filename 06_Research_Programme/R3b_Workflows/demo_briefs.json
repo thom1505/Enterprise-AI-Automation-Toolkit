@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "AI-01",
+    "workstream": "enterprise_ai",
+    "requester": "DEMO_REQUESTER",
+    "requirements": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5"
+    ],
+    "inputs": [
+      "Fictional structured assignment brief",
+      "Bridgewell delivery matrix mapping"
+    ],
+    "classification": "SYNTHETIC"
+  },
+  {
+    "case_id": "INCLUSION-01",
+    "workstream": "digital_inclusion",
+    "requester": "DEMO_REQUESTER",
+    "requirements": [
+      "B1",
+      "B2",
+      "B3",
+      "B4"
+    ],
+    "inputs": [
+      "Fictional structured assignment brief",
+      "Bridgewell delivery matrix mapping"
+    ],
+    "classification": "SYNTHETIC"
+  },
+  {
+    "case_id": "CYBER-01",
+    "workstream": "cybersecurity",
+    "requester": "DEMO_REQUESTER",
+    "requirements": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "inputs": [
+      "Fictional structured assignment brief",
+      "Bridgewell delivery matrix mapping"
+    ],
+    "classification": "SYNTHETIC"
+  },
+  {
+    "case_id": "INNOVATION-01",
+    "workstream": "innovation",
+    "requester": "DEMO_REQUESTER",
+    "requirements": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "inputs": [
+      "Fictional structured assignment brief",
+      "Bridgewell delivery matrix mapping"
+    ],
+    "classification": "SYNTHETIC"
+  }
+]

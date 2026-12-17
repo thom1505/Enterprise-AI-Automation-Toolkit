@@ -1,0 +1,49 @@
+{
+  "brief_hash": "563c14ad5749fc7af160753c3bd8b3a0fb2cd7784b61ccb0014f908202e788bb",
+  "case_id": "INNOVATION-01",
+  "catalog_hash": "5dc73ad8fe768672a3b26fe0c17e99dfac76ebd7d76de3437e8f254bdb57b882",
+  "classification": "SYNTHETIC",
+  "inputs": [
+    "Fictional structured assignment brief",
+    "Bridgewell delivery matrix mapping"
+  ],
+  "limitations": "Structured template plan only; no fieldwork, LLM planning, external integrations or completed consultancy deliverables.",
+  "requirements_matrix": [
+    {
+      "acceptance": "Evidence register, country-specific indicators and limitations",
+      "depends_on": [],
+      "output": "Country innovation profile plan",
+      "owner": "Research lead",
+      "requirement": "D1",
+      "sequence": 1,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Consent, stakeholder coverage and interview instruments reviewed",
+      "depends_on": [
+        "D1"
+      ],
+      "output": "Six-sector stakeholder consultation plan",
+      "owner": "Engagement lead",
+      "requirement": "D2",
+      "sequence": 2,
+      "status": "PROPOSED_NOT_DELIVERED"
+    },
+    {
+      "acceptance": "Feedback log, revisions and feasible recommendations agreed",
+      "depends_on": [
+        "D2"
+      ],
+      "output": "Validation and recommendations plan",
+      "owner": "Policy lead",
+      "requirement": "D3",
+      "sequence": 3,
+      "status": "PROPOSED_NOT_DELIVERED"
+    }
+  ],
+  "risks": [
+    "Client data and stakeholder access not confirmed",
+    "Independent acceptance and authorization required"
+  ],
+  "workstream": "innovation"
+}

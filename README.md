@@ -325,3 +325,24 @@ Windows CPU. All 15 reserved author-draft questions remain unscored.
 
 Exploratory development results only. Independent validation
 and generative AI evaluation remain outstanding.
+
+
+## R3b Supervised Workflows
+
+Deterministic, approval-controlled consultancy workflow pilot.
+
+- Four synthetic consultancy scenarios.
+- Sixteen mapped requirements.
+- Four premature releases blocked.
+- Three approved local plans released.
+- One rejected plan withheld.
+- Eleven verified audit events.
+
+[Interactive workflow laboratory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/workflow-lab.html)
+
+[Technical documentation](06_Research_Programme/R3b_Workflows/README.md)
+
+[Experimental results](06_Research_Programme/R3b_Workflows/results/summary.json)
+
+No language-model task planning, authenticated approval or external
+actions are implemented. Independent validation remains outstanding.
