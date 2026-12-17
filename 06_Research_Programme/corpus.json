@@ -1,0 +1,162 @@
+[
+  {
+    "id": "procurement.md:2",
+    "domain": "procurement",
+    "text": "Before placing an order, staff submit a business justification and estimated cost to the budget owner."
+  },
+  {
+    "id": "procurement.md:3",
+    "domain": "procurement",
+    "text": "Purchases exceeding 5000 demonstration dollars require three written quotations unless the procurement manager records an exception."
+  },
+  {
+    "id": "procurement.md:4",
+    "domain": "procurement",
+    "text": "The purchasing officer compares supplier offers using documented quality and price criteria."
+  },
+  {
+    "id": "procurement.md:5",
+    "domain": "procurement",
+    "text": "Goods receipt is confirmed by an officer who did not authorize the purchase."
+  },
+  {
+    "id": "reporting.md:2",
+    "domain": "reporting",
+    "text": "Monthly project reports record milestones, expenditure, risks and planned activities."
+  },
+  {
+    "id": "reporting.md:3",
+    "domain": "reporting",
+    "text": "The project manager checks draft reports before submission; supporting evidence is retained for traceability."
+  },
+  {
+    "id": "reporting.md:4",
+    "domain": "reporting",
+    "text": "A variance exceeding ten percent requires a corrective action note from the programme lead."
+  },
+  {
+    "id": "reporting.md:5",
+    "domain": "reporting",
+    "text": "The reporting register stores the submission date and version identifier."
+  },
+  {
+    "id": "accessibility.md:2",
+    "domain": "accessibility",
+    "text": "All functional controls must be operable by keyboard without requiring a pointing device."
+  },
+  {
+    "id": "accessibility.md:3",
+    "domain": "accessibility",
+    "text": "Informative graphics require text alternatives conveying the same essential meaning."
+  },
+  {
+    "id": "accessibility.md:4",
+    "domain": "accessibility",
+    "text": "Forms identify invalid fields in text and preserve other entered values during correction."
+  },
+  {
+    "id": "accessibility.md:5",
+    "domain": "accessibility",
+    "text": "Users must be able to enlarge text without losing content or functionality."
+  },
+  {
+    "id": "inclusion.md:2",
+    "domain": "inclusion",
+    "text": "The digital access assessment records access to a usable device and reliable connectivity separately."
+  },
+  {
+    "id": "inclusion.md:3",
+    "domain": "inclusion",
+    "text": "Affordability is measured as the monthly service cost divided by reported monthly household income."
+  },
+  {
+    "id": "inclusion.md:4",
+    "domain": "inclusion",
+    "text": "Small subgroup counts below five are suppressed in public reports to protect confidentiality."
+  },
+  {
+    "id": "inclusion.md:5",
+    "domain": "inclusion",
+    "text": "Training outcomes distinguish attendance from verified completion of practical tasks."
+  },
+  {
+    "id": "cyber_training.md:2",
+    "domain": "cyber_training",
+    "text": "Participants complete a diagnostic knowledge assessment before cyber hygiene training and a comparable assessment afterward."
+  },
+  {
+    "id": "cyber_training.md:3",
+    "domain": "cyber_training",
+    "text": "Mentors record completed sessions and agreed follow-up actions without including private discussion content."
+  },
+  {
+    "id": "cyber_training.md:4",
+    "domain": "cyber_training",
+    "text": "Workshop completion requires attendance and submission of the designated practical exercise."
+  },
+  {
+    "id": "cyber_training.md:5",
+    "domain": "cyber_training",
+    "text": "Programme reports present aggregate completion and learning outcomes without identifying individual participants."
+  },
+  {
+    "id": "incident.md:2",
+    "domain": "incident",
+    "text": "Staff report suspected phishing through the designated internal incident channel rather than replying to the sender."
+  },
+  {
+    "id": "incident.md:3",
+    "domain": "incident",
+    "text": "The incident coordinator records the time, affected service and observed symptoms in the response register."
+  },
+  {
+    "id": "incident.md:4",
+    "domain": "incident",
+    "text": "Restoration requires documented authorization from the designated service owner."
+  },
+  {
+    "id": "incident.md:5",
+    "domain": "incident",
+    "text": "After closure the response team reviews lessons and assigns corrective actions."
+  },
+  {
+    "id": "innovation.md:2",
+    "domain": "innovation",
+    "text": "The ecosystem mapping exercise includes public institutions, businesses, universities, investors, entrepreneurs and support organizations."
+  },
+  {
+    "id": "innovation.md:3",
+    "domain": "innovation",
+    "text": "Each stakeholder record specifies its sector, mandate, source and date of verification."
+  },
+  {
+    "id": "innovation.md:4",
+    "domain": "innovation",
+    "text": "Interview findings are coded by theme and distinguished from secondary documentary evidence."
+  },
+  {
+    "id": "innovation.md:5",
+    "domain": "innovation",
+    "text": "Policy options are assessed against feasibility, expected benefit and implementation constraints."
+  },
+  {
+    "id": "ai_governance.md:2",
+    "domain": "ai_governance",
+    "text": "AI-generated drafts require human review before any external distribution."
+  },
+  {
+    "id": "ai_governance.md:3",
+    "domain": "ai_governance",
+    "text": "Only approved public or appropriately authorized documents may enter the knowledge system."
+  },
+  {
+    "id": "ai_governance.md:4",
+    "domain": "ai_governance",
+    "text": "Tool requests that affect external systems must be rejected unless the assigned reviewer authorizes the specific action."
+  },
+  {
+    "id": "ai_governance.md:5",
+    "domain": "ai_governance",
+    "text": "The audit trail records the request identifier, evidence references and final reviewer decision."
+  }
+]

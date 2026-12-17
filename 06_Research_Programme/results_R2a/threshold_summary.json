@@ -1,0 +1,136 @@
+{
+  "status": "EXPLORATORY_DEVELOPMENT_ONLY",
+  "passages": 32,
+  "reserved_unscored": 15,
+  "evaluations": 275,
+  "thresholds": [
+    {
+      "threshold": 0.0,
+      "returned_precision": 0.4333333333333333,
+      "recall": 0.8666666666666667,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 3,
+      "answerable_abstained": 2
+    },
+    {
+      "threshold": 0.1,
+      "returned_precision": 0.4333333333333333,
+      "recall": 0.8666666666666667,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 3,
+      "answerable_abstained": 2
+    },
+    {
+      "threshold": 0.2,
+      "returned_precision": 0.45555555555555555,
+      "recall": 0.7333333333333333,
+      "unsupported_abstention": 0.4,
+      "answerable_abstention": 0.2,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 4,
+      "answerable_abstained": 3
+    },
+    {
+      "threshold": 0.3,
+      "returned_precision": 0.5666666666666667,
+      "recall": 0.6333333333333333,
+      "unsupported_abstention": 0.7,
+      "answerable_abstention": 0.3333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 7,
+      "answerable_abstained": 5
+    },
+    {
+      "threshold": 0.4,
+      "returned_precision": 0.4,
+      "recall": 0.4666666666666667,
+      "unsupported_abstention": 0.9,
+      "answerable_abstention": 0.5333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 9,
+      "answerable_abstained": 8
+    },
+    {
+      "threshold": 0.5,
+      "returned_precision": 0.1,
+      "recall": 0.13333333333333333,
+      "unsupported_abstention": 0.9,
+      "answerable_abstention": 0.8666666666666667,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 9,
+      "answerable_abstained": 13
+    },
+    {
+      "threshold": 0.6,
+      "returned_precision": 0.06666666666666667,
+      "recall": 0.06666666666666667,
+      "unsupported_abstention": 0.9,
+      "answerable_abstention": 0.9333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 9,
+      "answerable_abstained": 14
+    },
+    {
+      "threshold": 0.7,
+      "returned_precision": 0.06666666666666667,
+      "recall": 0.06666666666666667,
+      "unsupported_abstention": 1,
+      "answerable_abstention": 0.9333333333333333,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 10,
+      "answerable_abstained": 14
+    },
+    {
+      "threshold": 0.8,
+      "returned_precision": 0.0,
+      "recall": 0.0,
+      "unsupported_abstention": 1,
+      "answerable_abstention": 1,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 10,
+      "answerable_abstained": 15
+    },
+    {
+      "threshold": 0.9,
+      "returned_precision": 0.0,
+      "recall": 0.0,
+      "unsupported_abstention": 1,
+      "answerable_abstention": 1,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 10,
+      "answerable_abstained": 15
+    },
+    {
+      "threshold": 1.0,
+      "returned_precision": 0.0,
+      "recall": 0.0,
+      "unsupported_abstention": 1,
+      "answerable_abstention": 1,
+      "answerable_count": 15,
+      "unsupported_count": 10,
+      "unsupported_abstained": 10,
+      "answerable_abstained": 15
+    }
+  ],
+  "sha256": {
+    "assistant.py": "f1679f3ef8a2d4719d79f417fd24002ee2e0abc49ea62b8bd5f13886b8fe5944",
+    "06_Research_Programme/run_research.py": "5bdca000f4f76b24241a70e65ac268da64805d43d7226636a9d19227eecf0e30",
+    "06_Research_Programme/threshold_study.py": "4050c38aa78f84a89953830bd9554f302911c3fec5f4bc5b5df75eb701be40ce",
+    "06_Research_Programme/corpus.json": "a0c95d8c9508ef9003bbfb235c578b1d3c3a0df0f9877838d08700426afd501f",
+    "06_Research_Programme/questions.json": "aa50dd2a49e228d5b3d62895cc8c9abfac876c903374d0b7e2ddf561b9a8ebb3"
+  }
+}

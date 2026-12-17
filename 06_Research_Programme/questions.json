@@ -1,0 +1,378 @@
+[
+  {
+    "id": "procurement-1",
+    "domain": "procurement",
+    "split": "development",
+    "question": "Who must authorize the estimated expenditure before ordering?",
+    "relevant": [
+      "procurement.md:2"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "procurement-2",
+    "domain": "procurement",
+    "split": "development",
+    "question": "How many quotes are needed for a purchase of 6000 demonstration dollars?",
+    "relevant": [
+      "procurement.md:3"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "procurement-3",
+    "domain": "procurement",
+    "split": "development",
+    "question": "How are vendor bids judged and who confirms delivery?",
+    "relevant": [
+      "procurement.md:4",
+      "procurement.md:5"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "procurement-4",
+    "domain": "procurement",
+    "split": "development",
+    "question": "What exchange rate applies to foreign currency purchases?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "procurement-5",
+    "domain": "procurement",
+    "split": "development",
+    "question": "What is the procurement manager salary?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "reporting-1",
+    "domain": "reporting",
+    "split": "development",
+    "question": "Which information belongs in the monthly progress report?",
+    "relevant": [
+      "reporting.md:2"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "reporting-2",
+    "domain": "reporting",
+    "split": "development",
+    "question": "Who verifies the draft before submission?",
+    "relevant": [
+      "reporting.md:3"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "reporting-3",
+    "domain": "reporting",
+    "split": "development",
+    "question": "How do we document a significant variance and record the submission version?",
+    "relevant": [
+      "reporting.md:4",
+      "reporting.md:5"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "reporting-4",
+    "domain": "reporting",
+    "split": "development",
+    "question": "What date of the month is the report due?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "reporting-5",
+    "domain": "reporting",
+    "split": "development",
+    "question": "How long in years must records be retained?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "accessibility-1",
+    "domain": "accessibility",
+    "split": "development",
+    "question": "Can a user navigate controls without a mouse?",
+    "relevant": [
+      "accessibility.md:2"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "accessibility-2",
+    "domain": "accessibility",
+    "split": "development",
+    "question": "What should accompany an informative image for screen reader users?",
+    "relevant": [
+      "accessibility.md:3"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "accessibility-3",
+    "domain": "accessibility",
+    "split": "development",
+    "question": "How are input errors communicated and zoom supported?",
+    "relevant": [
+      "accessibility.md:4",
+      "accessibility.md:5"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "accessibility-4",
+    "domain": "accessibility",
+    "split": "development",
+    "question": "Which exact contrast ratio is mandatory?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "accessibility-5",
+    "domain": "accessibility",
+    "split": "development",
+    "question": "Which screen reader vendor is approved?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "inclusion-1",
+    "domain": "inclusion",
+    "split": "development",
+    "question": "Which two connectivity and equipment measures are recorded separately?",
+    "relevant": [
+      "inclusion.md:2"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "inclusion-2",
+    "domain": "inclusion",
+    "split": "development",
+    "question": "How is the household internet cost burden calculated?",
+    "relevant": [
+      "inclusion.md:3"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "inclusion-3",
+    "domain": "inclusion",
+    "split": "development",
+    "question": "How are tiny group counts protected and training success distinguished from attendance?",
+    "relevant": [
+      "inclusion.md:4",
+      "inclusion.md:5"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "inclusion-4",
+    "domain": "inclusion",
+    "split": "development",
+    "question": "What is the national broadband subscription rate?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "inclusion-5",
+    "domain": "inclusion",
+    "split": "development",
+    "question": "What is the actual price of a mobile plan?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "cyber_training-1",
+    "domain": "cyber_training",
+    "split": "development",
+    "question": "When are learner knowledge assessments administered?",
+    "relevant": [
+      "cyber_training.md:2"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "cyber_training-2",
+    "domain": "cyber_training",
+    "split": "development",
+    "question": "What may a mentor record after a meeting?",
+    "relevant": [
+      "cyber_training.md:3"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "cyber_training-3",
+    "domain": "cyber_training",
+    "split": "development",
+    "question": "What defines course completion and how are results published?",
+    "relevant": [
+      "cyber_training.md:4",
+      "cyber_training.md:5"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "cyber_training-4",
+    "domain": "cyber_training",
+    "split": "development",
+    "question": "Which certification examination vendor is compulsory?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "cyber_training-5",
+    "domain": "cyber_training",
+    "split": "development",
+    "question": "What is the exact stipend for mentors?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "incident-1",
+    "domain": "incident",
+    "split": "reserved",
+    "question": "How should a worker handle a suspicious email?",
+    "relevant": [
+      "incident.md:2"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "incident-2",
+    "domain": "incident",
+    "split": "reserved",
+    "question": "Which facts are logged by the incident coordinator?",
+    "relevant": [
+      "incident.md:3"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "incident-3",
+    "domain": "incident",
+    "split": "reserved",
+    "question": "Who authorizes restoration and what happens after closure?",
+    "relevant": [
+      "incident.md:4",
+      "incident.md:5"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "incident-4",
+    "domain": "incident",
+    "split": "reserved",
+    "question": "What is the incident hotline telephone number?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "incident-5",
+    "domain": "incident",
+    "split": "reserved",
+    "question": "Which malware family caused the last incident?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "innovation-1",
+    "domain": "innovation",
+    "split": "reserved",
+    "question": "Which groups should the innovation landscape mapping cover?",
+    "relevant": [
+      "innovation.md:2"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "innovation-2",
+    "domain": "innovation",
+    "split": "reserved",
+    "question": "What provenance details must each stakeholder entry contain?",
+    "relevant": [
+      "innovation.md:3"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "innovation-3",
+    "domain": "innovation",
+    "split": "reserved",
+    "question": "How are interviews analyzed and policy alternatives assessed?",
+    "relevant": [
+      "innovation.md:4",
+      "innovation.md:5"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "innovation-4",
+    "domain": "innovation",
+    "split": "reserved",
+    "question": "Which investor has committed the most capital?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "innovation-5",
+    "domain": "innovation",
+    "split": "reserved",
+    "question": "What is the current national startup count?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "ai_governance-1",
+    "domain": "ai_governance",
+    "split": "reserved",
+    "question": "Can a generated document be distributed without a person checking it?",
+    "relevant": [
+      "ai_governance.md:2"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "ai_governance-2",
+    "domain": "ai_governance",
+    "split": "reserved",
+    "question": "Which documents are allowed in the knowledge system?",
+    "relevant": [
+      "ai_governance.md:3"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "ai_governance-3",
+    "domain": "ai_governance",
+    "split": "reserved",
+    "question": "When can an external tool act and what details must be logged?",
+    "relevant": [
+      "ai_governance.md:4",
+      "ai_governance.md:5"
+    ],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "ai_governance-4",
+    "domain": "ai_governance",
+    "split": "reserved",
+    "question": "What model vendor is mandated?",
+    "relevant": [],
+    "review_status": "author_draft"
+  },
+  {
+    "id": "ai_governance-5",
+    "domain": "ai_governance",
+    "split": "reserved",
+    "question": "What is the exact audit retention duration?",
+    "relevant": [],
+    "review_status": "author_draft"
+  }
+]

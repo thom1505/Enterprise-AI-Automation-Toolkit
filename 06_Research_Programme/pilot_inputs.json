@@ -1,0 +1,99 @@
+{
+  "note": "Entirely invented aggregates for calculation tests; not national estimates or real beneficiaries.",
+  "inclusion": [
+    {
+      "area": "Demo urban",
+      "surveyed": 80,
+      "device": 68,
+      "connected": 60
+    },
+    {
+      "area": "Demo rural",
+      "surveyed": 60,
+      "device": 42,
+      "connected": 30
+    },
+    {
+      "area": "Demo remote",
+      "surveyed": 40,
+      "device": 24,
+      "connected": 16
+    },
+    {
+      "area": "Demo small cell",
+      "surveyed": 4,
+      "device": 3,
+      "connected": 2
+    }
+  ],
+  "cyber": [
+    {
+      "cohort": "Demo A",
+      "enrolled": 20,
+      "completed": 16,
+      "paired": 15,
+      "pre_sum": 750,
+      "post_sum": 1125,
+      "mentor_sessions": 12
+    },
+    {
+      "cohort": "Demo B",
+      "enrolled": 15,
+      "completed": 12,
+      "paired": 10,
+      "pre_sum": 600,
+      "post_sum": 760,
+      "mentor_sessions": 9
+    }
+  ],
+  "innovation": {
+    "nodes": [
+      {
+        "id": "G",
+        "group": "public sector"
+      },
+      {
+        "id": "B",
+        "group": "private sector"
+      },
+      {
+        "id": "U",
+        "group": "academia"
+      },
+      {
+        "id": "F",
+        "group": "finance"
+      },
+      {
+        "id": "E",
+        "group": "entrepreneurs"
+      },
+      {
+        "id": "S",
+        "group": "entrepreneurial support"
+      }
+    ],
+    "edges": [
+      [
+        "G",
+        "U"
+      ],
+      [
+        "G",
+        "S"
+      ],
+      [
+        "U",
+        "E"
+      ],
+      [
+        "B",
+        "E"
+      ],
+      [
+        "S",
+        "E"
+      ]
+    ]
+  }
+}

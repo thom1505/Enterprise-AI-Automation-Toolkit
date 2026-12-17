@@ -68,6 +68,18 @@ The following research roadmap and Python validation evidence are retained as th
 
 [Public dashboard validation](docs/PUBLIC_DEMO_VALIDATION.md)
 
+## Integrated research laboratory — R2a
+
+[**Open the interactive research laboratory (mobile and desktop)**](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/research-lab.html)
+
+Bridgewell is the reference implementation for four independent research and consultancy workstreams: enterprise AI, digital inclusion, cybersecurity capacity development and innovation ecosystem analytics. The lab presents measured synthetic retrieval experiments and editable illustrative calculators with local JSON exports.
+
+- 32 synthetic passages, 25 development questions, 11 coverage thresholds and 275 correlated query-setting evaluations; 15 reserved author-draft queries remain unscored.
+- 14 Python unit tests passed in the development environment. Browser checks passed at 390 × 844 and 1440 × 900 in Chromium.
+- [Research protocol](06_Research_Programme/PROTOCOL.md) · [ITU-aligned delivery matrix](06_Research_Programme/DELIVERY_MATRIX.md) · [Threshold study](06_Research_Programme/results_R2a/REPORT.md) · [Validation and reproduction](06_Research_Programme/R2A_VALIDATION.md).
+
+The threshold slider displays precomputed Python results. Other lab modules calculate from fictional inputs. These are work samples, not commissioned ITU deliverables, independent field validation, actual programme outcomes or production enterprise AI. No optimal threshold has been selected. The existing company portal and Python backend are retained.
+
 ## Interactive Research Dashboard
 
 Bridgewell Advisory has developed a working local

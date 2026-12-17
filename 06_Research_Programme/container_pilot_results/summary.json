@@ -1,0 +1,125 @@
+{
+  "status": "EXPLORATORY_SYNTHETIC_DEVELOPMENT_ONLY",
+  "passages": 32,
+  "development": 25,
+  "reserved_unscored": 15,
+  "evaluations": 75,
+  "metrics": [
+    {
+      "method": "lexical",
+      "returned_precision": 0.4333333333333333,
+      "precision_at_3": 0.3555555555555555,
+      "recall_at_3": 0.8666666666666667,
+      "mrr_at_3": 0.8333333333333334,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333
+    },
+    {
+      "method": "BM25",
+      "returned_precision": 0.4333333333333333,
+      "precision_at_3": 0.3555555555555555,
+      "recall_at_3": 0.8666666666666667,
+      "mrr_at_3": 0.8333333333333334,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333
+    },
+    {
+      "method": "BM25 coverage 0.5",
+      "returned_precision": 0.1,
+      "precision_at_3": 0.04444444444444444,
+      "recall_at_3": 0.13333333333333333,
+      "mrr_at_3": 0.13333333333333333,
+      "unsupported_abstention": 0.9,
+      "answerable_abstention": 0.8666666666666667
+    }
+  ],
+  "pilots": {
+    "inclusion": [
+      {
+        "area": "Demo urban",
+        "suppressed": false,
+        "surveyed": 80,
+        "device_rate": 0.85,
+        "connectivity_rate": 0.75,
+        "device_connectivity_gap": 0.09999999999999998
+      },
+      {
+        "area": "Demo rural",
+        "suppressed": false,
+        "surveyed": 60,
+        "device_rate": 0.7,
+        "connectivity_rate": 0.5,
+        "device_connectivity_gap": 0.19999999999999996
+      },
+      {
+        "area": "Demo remote",
+        "suppressed": false,
+        "surveyed": 40,
+        "device_rate": 0.6,
+        "connectivity_rate": 0.4,
+        "device_connectivity_gap": 0.19999999999999996
+      },
+      {
+        "area": "Demo small cell",
+        "suppressed": true,
+        "surveyed": null,
+        "device_rate": null,
+        "connectivity_rate": null,
+        "device_connectivity_gap": null
+      }
+    ],
+    "cyber": [
+      {
+        "cohort": "Demo A",
+        "enrolled": 20,
+        "completion_rate": 0.8,
+        "paired_assessment_rate": 0.75,
+        "mean_pre": 50.0,
+        "mean_post": 75.0,
+        "mean_change_points": 25.0,
+        "mentor_sessions": 12
+      },
+      {
+        "cohort": "Demo B",
+        "enrolled": 15,
+        "completion_rate": 0.8,
+        "paired_assessment_rate": 0.6666666666666666,
+        "mean_pre": 60.0,
+        "mean_post": 76.0,
+        "mean_change_points": 16.0,
+        "mentor_sessions": 9
+      }
+    ],
+    "innovation": {
+      "groups": [
+        "academia",
+        "entrepreneurial support",
+        "entrepreneurs",
+        "finance",
+        "private sector",
+        "public sector"
+      ],
+      "nodes": 6,
+      "edges": 5,
+      "degree": {
+        "G": 2,
+        "B": 1,
+        "U": 2,
+        "F": 0,
+        "E": 3,
+        "S": 2
+      },
+      "isolates": [
+        "F"
+      ],
+      "density": 0.3333333333333333
+    }
+  },
+  "input_sha256": {
+    "corpus.json": "a0c95d8c9508ef9003bbfb235c578b1d3c3a0df0f9877838d08700426afd501f",
+    "questions.json": "aa50dd2a49e228d5b3d62895cc8c9abfac876c903374d0b7e2ddf561b9a8ebb3",
+    "pilot_inputs.json": "bb559539af7b28d7bf4749506447736bd9201acd8579d0cb06f0ddded3234901",
+    "run_research.py": "5bdca000f4f76b24241a70e65ac268da64805d43d7226636a9d19227eecf0e30",
+    "assistant.py": "f1679f3ef8a2d4719d79f417fd24002ee2e0abc49ea62b8bd5f13886b8fe5944"
+  }
+}
