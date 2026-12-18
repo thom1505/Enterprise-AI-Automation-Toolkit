@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R6a-blue)
+![Research release](https://img.shields.io/badge/research_release-R7a-blue)
 ![Baseline tests](https://img.shields.io/badge/baseline_tests-4%2F4_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -78,6 +78,7 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 | R5c | [Constraint-aware delivery planner](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/cybersecurity-delivery.html) | [Robust planning stress test](03_Cybersecurity/R5c/results/REPORT.md) |
 | R5d | [Calendar-based programme scheduling](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/cybersecurity-schedule.html) | [Scheduling and stress-test evidence](03_Cybersecurity/R5d/results/REPORT.md) |
 | R6a | [Innovation ecosystem intelligence](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/innovation-ecosystem.html) | [Evidence, source and working manuscript](04_Innovation_Ecosystems/R6a/) |
+| R7a | [Integrated research console](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/integrated-research.html) | [Execution, evidence packet and research software](05_Shared_Infrastructure/R7a/) |
 
 The experiments differ in scope and evidence. R2c is a synthetic development benchmark, R3b is a scripted workflow demonstration, and R4a is descriptive public-data research using rounded observations. R3a grounded generation and R4b live acquisition remain outstanding.
 
@@ -211,7 +212,7 @@ flowchart TD
 | [B. Digital Inclusion](02_Digital_Inclusion/) | Digital accessibility, connectivity, skills and spatial analytics | R4a descriptive national baseline and proposed toolkit published; full-precision acquisition pending |
 | [C. Cybersecurity](03_Cybersecurity/) | Defensive security, governance and capacity development | Synthetic capacity calculator and workflow demo; real programme validation pending |
 | [D. Innovation Ecosystems](04_Innovation_Ecosystems/) | Stakeholder networks, innovation indicators and policy analysis | R6a public-data profile, stakeholder register and synthetic portfolio model; field validation pending |
-| [Shared Infrastructure](05_Shared_Infrastructure/) | APIs, databases, auditability, governance and evaluation | Planned expansion |
+| [Shared Infrastructure](05_Shared_Infrastructure/) | APIs, databases, auditability, governance and evaluation | R7a pinned execution and local demo review gate; production validation pending |
 
 ## Research Objectives
 
@@ -382,3 +383,9 @@ The frozen dataset is a rounded public-table transcription. Full-precision API e
 - [R6a Python API and reproducibility guide](04_Innovation_Ecosystems/R6a/README.md)
 - [R6a working paper draft](04_Innovation_Ecosystems/R6a/PAPER_DRAFT.md) — not peer reviewed
 - [R6a consultancy delivery toolkit](04_Innovation_Ecosystems/R6a/CONSULTANCY_TOOLKIT.md)
+
+### Integrated research execution (R7a)
+
+- [Python API and reproducibility guide](05_Shared_Infrastructure/R7a/README.md)
+- [Evidence packet and proposed calendar](05_Shared_Infrastructure/R7a/results/REPORT.md)
+- [Working manuscript outline](05_Shared_Infrastructure/R7a/PAPER_OUTLINE.md) — not peer reviewed

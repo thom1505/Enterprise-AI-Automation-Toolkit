@@ -1,0 +1,26 @@
+{
+ "id":"BW-DEMO-TTO",
+ "classification":"PUBLIC_DATA_AND_SYNTHETIC_DEMONSTRATION",
+ "country":"TTO",
+ "requester":"DEMO_REQUESTER",
+ "start":"2027-01-11",
+ "horizon":25,
+ "absent":{"governance":[],"technical":[],"coordination":[]},
+ "innovation":{"budget":70,"days":36,"community_floor":3,"profile":"balanced"},
+ "tasks":[
+  {"id":"SCOPE","label":"Agree scope and evidence permissions","workstream":"shared","role":"governance","days":2,"deps":[]},
+  {"id":"DATA","label":"Public data integrity review","workstream":"inclusion","role":"technical","days":2,"deps":["SCOPE"]},
+  {"id":"STAKE","label":"Stakeholder recruitment design","workstream":"innovation","role":"coordination","days":2,"deps":["SCOPE"]},
+  {"id":"AI_BASE","label":"Knowledge retrieval prototype evaluation","workstream":"ai","role":"technical","days":3,"deps":["SCOPE"]},
+  {"id":"AI_QA","label":"Review retrieval and unsupported queries","workstream":"ai","role":"governance","days":1,"deps":["AI_BASE"]},
+  {"id":"INCL","label":"Inclusion baseline and evidence gaps","workstream":"inclusion","role":"technical","days":2,"deps":["DATA"]},
+  {"id":"CYBER_E","label":"Control evidence collection design","workstream":"cyber","role":"coordination","days":2,"deps":["SCOPE"]},
+  {"id":"CYBER_P","label":"Cybersecurity delivery scenario planning","workstream":"cyber","role":"technical","days":3,"deps":["CYBER_E"]},
+  {"id":"STAKE_P","label":"Interview and profile review plan","workstream":"innovation","role":"coordination","days":2,"deps":["STAKE"]},
+  {"id":"INNOV","label":"Illustrative investment portfolio evaluation","workstream":"innovation","role":"technical","days":2,"deps":["STAKE"]},
+  {"id":"DRAFT","label":"Compile integrated draft for review","workstream":"shared","role":"coordination","days":2,"deps":["AI_QA","INCL","CYBER_P","INNOV","STAKE_P"]},
+  {"id":"REVIEW","label":"Independent acceptance review slot","workstream":"shared","role":"governance","days":2,"deps":["DRAFT"]},
+  {"id":"REVISE","label":"Address documented review comments","workstream":"shared","role":"technical","days":2,"deps":["REVIEW"]},
+  {"id":"HANDOVER","label":"Conditional handover planning","workstream":"shared","role":"coordination","days":1,"deps":["REVISE"]}
+ ]
+}

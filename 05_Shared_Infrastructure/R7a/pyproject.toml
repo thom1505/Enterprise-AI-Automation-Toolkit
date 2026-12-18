@@ -1,0 +1,11 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="bridgewell-core-research"
+version="0.7.0"
+description="Pinned integrated research execution and local evidence packaging"
+requires-python=">=3.11"
+dependencies=[]
+[tool.setuptools.packages.find]
+include=["bridgewell_core*"]

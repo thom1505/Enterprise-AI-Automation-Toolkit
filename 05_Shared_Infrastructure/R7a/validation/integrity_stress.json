@@ -1,0 +1,43 @@
+{
+  "classification": "SYNTHETIC_SOFTWARE_INTEGRITY_PROBES",
+  "seed": 270118,
+  "blocked": {
+    "file_mutation": 100,
+    "file_missing": 100,
+    "extra_file": 100,
+    "wrong_digest": 100,
+    "stale_review": 100
+  },
+  "total": 500,
+  "additional_mission_replays": [
+    {
+      "case": "jamaica",
+      "country": "JAM",
+      "calendar": "FEASIBLE",
+      "portfolio": "FEASIBLE",
+      "source_parity": true
+    },
+    {
+      "case": "barbados",
+      "country": "BRB",
+      "calendar": "FEASIBLE",
+      "portfolio": "FEASIBLE",
+      "source_parity": true
+    },
+    {
+      "case": "compressed",
+      "country": "TTO",
+      "calendar": "INFEASIBLE",
+      "portfolio": "FEASIBLE",
+      "source_parity": true
+    },
+    {
+      "case": "finance_floor",
+      "country": "TTO",
+      "calendar": "FEASIBLE",
+      "portfolio": "INFEASIBLE",
+      "source_parity": true
+    }
+  ],
+  "limitations": "Detects accidental changed files and stale review hashes against a trusted expected manifest. No authentication, digital signature, penetration test, attacker-resistance or actual institutional effectiveness."
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "AI1",
+    "workstream": "ai",
+    "class": "SYNTHETIC_REPLAY",
+    "metric": "BM25 Recall@3",
+    "value": 86.6667,
+    "unit": "%",
+    "scope": "15 answerable development queries",
+    "source": "06_Research_Programme/run_research.py",
+    "boundary": "Fictional passages and labels; not model generation"
+  },
+  {
+    "id": "AI2",
+    "workstream": "ai",
+    "class": "SYNTHETIC_REPLAY",
+    "metric": "BM25 unsupported abstention",
+    "value": 30.0,
+    "unit": "%",
+    "scope": "10 unsupported development queries",
+    "source": "06_Research_Programme/run_research.py",
+    "boundary": "Empty retrieval, not factual answer validation"
+  },
+  {
+    "id": "AI3",
+    "workstream": "ai",
+    "class": "ARCHIVED_SYNTHETIC",
+    "metric": "MiniLM gated Recall@3",
+    "value": 96.6667,
+    "unit": "%",
+    "scope": "Archived R2c; 15 answerable queries",
+    "source": "06_Research_Programme/results_R2c/summary.json",
+    "boundary": "Historical pretrained-model experiment; not re-executed here"
+  },
+  {
+    "id": "INC1",
+    "workstream": "inclusion",
+    "class": "PUBLISHED_DESCRIPTIVE",
+    "metric": "Internet use",
+    "value": 82,
+    "unit": "%",
+    "scope": "Trinidad and Tobago 2024",
+    "source": "02_Digital_Inclusion/R4a/data/internet_use_snapshot.csv",
+    "boundary": "Rounded display observation; not multidimensional inclusion"
+  },
+  {
+    "id": "INC2",
+    "workstream": "inclusion",
+    "class": "PUBLISHED_DESCRIPTIVE",
+    "metric": "Country mean internet use",
+    "value": 76.231,
+    "unit": "%",
+    "scope": "13/14 selected countries, 2024",
+    "source": "02_Digital_Inclusion/R4a/results/summary.json",
+    "boundary": "Unweighted mean, excludes Suriname 2023"
+  },
+  {
+    "id": "CY1",
+    "workstream": "cyber",
+    "class": "SYNTHETIC_REPLAY",
+    "metric": "Cyber case calendar",
+    "value": "FEASIBLE",
+    "unit": "status",
+    "scope": "R5d scenario A / Lean / Normal",
+    "source": "03_Cybersecurity/R5d/results/summary.json",
+    "boundary": "Fictional institutions and authored tasks"
+  },
+  {
+    "id": "CY2",
+    "workstream": "cyber",
+    "class": "ARCHIVED_SYNTHETIC",
+    "metric": "R5d feasible cases",
+    "value": 468,
+    "unit": "cases",
+    "scope": "1,500 synthetic randomized runs",
+    "source": "03_Cybersecurity/R5d/results/summary.json",
+    "boundary": "Historical aggregate; not re-executed here"
+  },
+  {
+    "id": "IN1",
+    "workstream": "innovation",
+    "class": "PUBLISHED_DESCRIPTIVE",
+    "metric": "WIPO GII overall rank",
+    "value": 107,
+    "unit": "ordinal rank",
+    "scope": "Trinidad and Tobago GII 2026, 139 economies",
+    "source": "04_Innovation_Ecosystems/R6a/data/gii2026.csv",
+    "boundary": "Rank is not performance magnitude or causal effect"
+  },
+  {
+    "id": "IN2",
+    "workstream": "innovation",
+    "class": "PUBLISHED_DESCRIPTIVE",
+    "metric": "WIPO GII input rank",
+    "value": 96,
+    "unit": "ordinal rank",
+    "scope": "Trinidad and Tobago GII 2026",
+    "source": "04_Innovation_Ecosystems/R6a/data/gii2026.csv",
+    "boundary": "No causal inference"
+  },
+  {
+    "id": "IN3",
+    "workstream": "innovation",
+    "class": "PUBLISHED_DESCRIPTIVE",
+    "metric": "WIPO GII output rank",
+    "value": 121,
+    "unit": "ordinal rank",
+    "scope": "Trinidad and Tobago GII 2026",
+    "source": "04_Innovation_Ecosystems/R6a/data/gii2026.csv",
+    "boundary": "No causal inference"
+  },
+  {
+    "id": "IN4",
+    "workstream": "innovation",
+    "class": "PUBLISHED_DESCRIPTIVE",
+    "metric": "Desk candidate groups",
+    "value": 6,
+    "unit": "groups",
+    "scope": "Trinidad and Tobago desk register",
+    "source": "04_Innovation_Ecosystems/R6a/data/stakeholders.csv",
+    "boundary": "No interviews or participation"
+  },
+  {
+    "id": "IN5",
+    "workstream": "innovation",
+    "class": "SYNTHETIC_REPLAY",
+    "metric": "Portfolio feasibility",
+    "value": "FEASIBLE",
+    "unit": "status",
+    "scope": "Fictional cost, days and score assumptions",
+    "source": "04_Innovation_Ecosystems/R6a/data/portfolio.json",
+    "boundary": "Not a country-specific budget"
+  },
+  {
+    "id": "SH1",
+    "workstream": "shared",
+    "class": "PROPOSED_PLAN",
+    "metric": "Delivery requirements",
+    "value": 16,
+    "unit": "requirements",
+    "scope": "Four R3b synthetic template plans",
+    "source": "06_Research_Programme/R3b_Workflows/catalog.json",
+    "boundary": "Proposed, not delivered"
+  },
+  {
+    "id": "SH2",
+    "workstream": "shared",
+    "class": "PROPOSED_PLAN",
+    "metric": "Integrated calendar",
+    "value": "FEASIBLE",
+    "unit": "status",
+    "scope": "25 illustrative business days",
+    "source": "03_Cybersecurity/R5d/scheduler.py",
+    "boundary": "One specialist per role; no holidays or real resource commitments"
+  }
+]

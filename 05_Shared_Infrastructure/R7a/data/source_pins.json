@@ -1,0 +1,24 @@
+{
+  "commit": "3250bab093a4d97bda3cc1c85c355388e11f8cd1",
+  "sha256_lf": {
+    "02_Digital_Inclusion/R4a/data/SOURCES.md": "a8940b0f899d679f55990bdb40d0ba31875b0e444630e4262f368a994aca49ab",
+    "02_Digital_Inclusion/R4a/data/internet_use_snapshot.csv": "18881750740e7bdd302295f9d78b10fe82999dda0da35fcadb75afdcecc68fb5",
+    "02_Digital_Inclusion/R4a/inclusion.py": "26650bca24a1c1baca2d0b6dff5178dd0f2d40d89485d374cddd5f919df088e9",
+    "02_Digital_Inclusion/R4a/results/summary.json": "8078d2cc2b4dc23deaa3c5df3c89fc5bf3b2bb3e616e5ff4dc59117bfe837fd0",
+    "03_Cybersecurity/R5d/results/summary.json": "4240077057c25e41a2ca9a9e8775135a6192f38b996b4d46d4ff2809088f5caf",
+    "03_Cybersecurity/R5d/scheduler.py": "a5e11eec748ef79e2f43957142c98f927d33e5f3bc645f4b0fa05975c4347fd7",
+    "04_Innovation_Ecosystems/R6a/bridgewell_innovation/model.py": "957f8f2d6efb233501209b18cb79255463fff5125162a0076b125e2756506f36",
+    "04_Innovation_Ecosystems/R6a/data/SOURCES.md": "2e3076af095088ca8d20ca1408b0cee4e490485d01ac196668f0761d3756cc0a",
+    "04_Innovation_Ecosystems/R6a/data/gii2026.csv": "cd3b543bdcf91de34592d5813d7cc940b6d9c9b9ac11a2c22a11b6cd57cbaccb",
+    "04_Innovation_Ecosystems/R6a/data/portfolio.json": "5f329fab86dd3b4af0bc7f80ac8399a94f63d402d34e8b9ddc4b5e17c55471cd",
+    "04_Innovation_Ecosystems/R6a/data/stakeholders.csv": "2bac3a8b7c232adb44b9b689da5d091cc24e0e26c5c0d73b0b968aee992f2ea7",
+    "06_Research_Programme/R3b_Workflows/catalog.json": "a4db04f7bd7a73ffd1016ee77110e506d210ea90906ba4a4e26553249585305a",
+    "06_Research_Programme/R3b_Workflows/demo_briefs.json": "b13c41078aee52a5791c2574fd38026f0f6aaae036f03f4052964d089533194e",
+    "06_Research_Programme/R3b_Workflows/workflow.py": "102c92abc913c3a2c04faa4213cf57db5e39e2b033652f7d07a13deb4cd929f8",
+    "06_Research_Programme/corpus.json": "a0c95d8c9508ef9003bbfb235c578b1d3c3a0df0f9877838d08700426afd501f",
+    "06_Research_Programme/questions.json": "aa50dd2a49e228d5b3d62895cc8c9abfac876c903374d0b7e2ddf561b9a8ebb3",
+    "06_Research_Programme/results_R2c/summary.json": "f8d08918edab8da314e735e329cfb5be67869166e673cb576ca1c73672c893f2",
+    "06_Research_Programme/run_research.py": "5bdca000f4f76b24241a70e65ac268da64805d43d7226636a9d19227eecf0e30",
+    "assistant.py": "f1679f3ef8a2d4719d79f417fd24002ee2e0abc49ea62b8bd5f13886b8fe5944"
+  }
+}

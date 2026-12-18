@@ -1,0 +1,459 @@
+{
+  "mission_id": "BW-DEMO-TTO",
+  "requester": "DEMO_REQUESTER",
+  "classification": "PUBLIC_DATA_AND_SYNTHETIC_DEMONSTRATION",
+  "country": {
+    "iso3": "TTO",
+    "country": "Trinidad and Tobago",
+    "year": 2024,
+    "internet_use_pct": 82
+  },
+  "ranking": {
+    "economy": "Trinidad and Tobago",
+    "code": "TTO",
+    "year": 2026,
+    "overall": 107,
+    "input": 96,
+    "output": 121,
+    "region_rank": 15,
+    "denominator": 139,
+    "source": "https://www.wipo.int/edocs/gii-ranking/2026/tt.pdf#page=1",
+    "rank_difference": 25
+  },
+  "source_commit": "3250bab093a4d97bda3cc1c85c355388e11f8cd1",
+  "pinned_files": 19,
+  "replay": {
+    "lexical_evaluations": 75,
+    "reserved_unscored": 15,
+    "bm25": {
+      "method": "BM25",
+      "returned_precision": 0.4333333333333333,
+      "precision_at_3": 0.3555555555555555,
+      "recall_at_3": 0.8666666666666667,
+      "mrr_at_3": 0.8333333333333334,
+      "unsupported_abstention": 0.3,
+      "answerable_abstention": 0.13333333333333333
+    },
+    "r4a_parity": true,
+    "r5d_case_parity": true,
+    "r3b_requirements": 16,
+    "innovation_closed_portfolios": 147,
+    "dense_reexecuted": false,
+    "live_data_acquired": false,
+    "interviews_conducted": 0
+  },
+  "innovation_limits": {
+    "budget": 70,
+    "days": 36,
+    "community_floor": 3,
+    "profile": "balanced"
+  },
+  "innovation_plan": {
+    "ids": [
+      "A",
+      "D",
+      "E",
+      "G"
+    ],
+    "cost": 64,
+    "days": 36,
+    "low": [
+      4,
+      1,
+      5,
+      3,
+      2,
+      5,
+      4
+    ],
+    "central": [
+      7,
+      4,
+      9,
+      6,
+      6,
+      10,
+      9
+    ],
+    "lower_points": 24,
+    "central_points": 51,
+    "items": [
+      {
+        "id": "A",
+        "name": "Ecosystem coordination and baseline"
+      },
+      {
+        "id": "D",
+        "name": "Founder finance-readiness clinic"
+      },
+      {
+        "id": "E",
+        "name": "Accessible digital skills cohorts"
+      },
+      {
+        "id": "G",
+        "name": "Regulatory dialogue and sandbox design"
+      }
+    ]
+  },
+  "mission_tasks": [
+    {
+      "id": "SCOPE",
+      "label": "Agree scope and evidence permissions",
+      "workstream": "shared",
+      "role": "governance",
+      "days": 2,
+      "deps": []
+    },
+    {
+      "id": "DATA",
+      "label": "Public data integrity review",
+      "workstream": "inclusion",
+      "role": "technical",
+      "days": 2,
+      "deps": [
+        "SCOPE"
+      ]
+    },
+    {
+      "id": "STAKE",
+      "label": "Stakeholder recruitment design",
+      "workstream": "innovation",
+      "role": "coordination",
+      "days": 2,
+      "deps": [
+        "SCOPE"
+      ]
+    },
+    {
+      "id": "AI_BASE",
+      "label": "Knowledge retrieval prototype evaluation",
+      "workstream": "ai",
+      "role": "technical",
+      "days": 3,
+      "deps": [
+        "SCOPE"
+      ]
+    },
+    {
+      "id": "AI_QA",
+      "label": "Review retrieval and unsupported queries",
+      "workstream": "ai",
+      "role": "governance",
+      "days": 1,
+      "deps": [
+        "AI_BASE"
+      ]
+    },
+    {
+      "id": "INCL",
+      "label": "Inclusion baseline and evidence gaps",
+      "workstream": "inclusion",
+      "role": "technical",
+      "days": 2,
+      "deps": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "CYBER_E",
+      "label": "Control evidence collection design",
+      "workstream": "cyber",
+      "role": "coordination",
+      "days": 2,
+      "deps": [
+        "SCOPE"
+      ]
+    },
+    {
+      "id": "CYBER_P",
+      "label": "Cybersecurity delivery scenario planning",
+      "workstream": "cyber",
+      "role": "technical",
+      "days": 3,
+      "deps": [
+        "CYBER_E"
+      ]
+    },
+    {
+      "id": "STAKE_P",
+      "label": "Interview and profile review plan",
+      "workstream": "innovation",
+      "role": "coordination",
+      "days": 2,
+      "deps": [
+        "STAKE"
+      ]
+    },
+    {
+      "id": "INNOV",
+      "label": "Illustrative investment portfolio evaluation",
+      "workstream": "innovation",
+      "role": "technical",
+      "days": 2,
+      "deps": [
+        "STAKE"
+      ]
+    },
+    {
+      "id": "DRAFT",
+      "label": "Compile integrated draft for review",
+      "workstream": "shared",
+      "role": "coordination",
+      "days": 2,
+      "deps": [
+        "AI_QA",
+        "INCL",
+        "CYBER_P",
+        "INNOV",
+        "STAKE_P"
+      ]
+    },
+    {
+      "id": "REVIEW",
+      "label": "Independent acceptance review slot",
+      "workstream": "shared",
+      "role": "governance",
+      "days": 2,
+      "deps": [
+        "DRAFT"
+      ]
+    },
+    {
+      "id": "REVISE",
+      "label": "Address documented review comments",
+      "workstream": "shared",
+      "role": "technical",
+      "days": 2,
+      "deps": [
+        "REVIEW"
+      ]
+    },
+    {
+      "id": "HANDOVER",
+      "label": "Conditional handover planning",
+      "workstream": "shared",
+      "role": "coordination",
+      "days": 1,
+      "deps": [
+        "REVISE"
+      ]
+    }
+  ],
+  "mission_calendar_spec": {
+    "start": "2027-01-11",
+    "business_days": 25,
+    "absent": {
+      "governance": [],
+      "technical": [],
+      "coordination": []
+    }
+  },
+  "mission_schedule": {
+    "status": "FEASIBLE",
+    "assignments": [
+      {
+        "id": "SCOPE",
+        "start": 0,
+        "finish": 1
+      },
+      {
+        "id": "AI_BASE",
+        "start": 2,
+        "finish": 4
+      },
+      {
+        "id": "CYBER_E",
+        "start": 2,
+        "finish": 3
+      },
+      {
+        "id": "STAKE",
+        "start": 4,
+        "finish": 5
+      },
+      {
+        "id": "AI_QA",
+        "start": 5,
+        "finish": 5
+      },
+      {
+        "id": "DATA",
+        "start": 5,
+        "finish": 6
+      },
+      {
+        "id": "STAKE_P",
+        "start": 6,
+        "finish": 7
+      },
+      {
+        "id": "CYBER_P",
+        "start": 7,
+        "finish": 9
+      },
+      {
+        "id": "INCL",
+        "start": 10,
+        "finish": 11
+      },
+      {
+        "id": "INNOV",
+        "start": 12,
+        "finish": 13
+      },
+      {
+        "id": "DRAFT",
+        "start": 14,
+        "finish": 15
+      },
+      {
+        "id": "REVIEW",
+        "start": 16,
+        "finish": 17
+      },
+      {
+        "id": "REVISE",
+        "start": 18,
+        "finish": 19
+      },
+      {
+        "id": "HANDOVER",
+        "start": 20,
+        "finish": 20
+      }
+    ],
+    "makespan_business_days": 21,
+    "nodes": 0,
+    "reason": "Verified feasible list schedule; exact search unnecessary",
+    "dates": [
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-02-01",
+      "2027-02-02",
+      "2027-02-03",
+      "2027-02-04",
+      "2027-02-05",
+      "2027-02-08",
+      "2027-02-09",
+      "2027-02-10",
+      "2027-02-11",
+      "2027-02-12"
+    ]
+  },
+  "alternatives": [
+    {
+      "horizon": 12,
+      "technical_absence": 0,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 12,
+      "technical_absence": 3,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 12,
+      "technical_absence": 6,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 16,
+      "technical_absence": 0,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 16,
+      "technical_absence": 3,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 16,
+      "technical_absence": 6,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 20,
+      "technical_absence": 0,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 20,
+      "technical_absence": 3,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 20,
+      "technical_absence": 6,
+      "status": "INFEASIBLE",
+      "nodes": 1
+    },
+    {
+      "horizon": 25,
+      "technical_absence": 0,
+      "status": "FEASIBLE",
+      "nodes": 0
+    },
+    {
+      "horizon": 25,
+      "technical_absence": 3,
+      "status": "FEASIBLE",
+      "nodes": 0
+    },
+    {
+      "horizon": 25,
+      "technical_absence": 6,
+      "status": "FEASIBLE",
+      "nodes": 0
+    },
+    {
+      "horizon": 30,
+      "technical_absence": 0,
+      "status": "FEASIBLE",
+      "nodes": 0
+    },
+    {
+      "horizon": 30,
+      "technical_absence": 3,
+      "status": "FEASIBLE",
+      "nodes": 0
+    },
+    {
+      "horizon": 30,
+      "technical_absence": 6,
+      "status": "FEASIBLE",
+      "nodes": 0
+    }
+  ],
+  "approval_status": "NOT_REVIEWED",
+  "external_actions": 0,
+  "limitations": [
+    "No LLM generation or live pretrained neural replay",
+    "R4b full-precision/live collection outstanding",
+    "Public country ranks and internet use have different years and units",
+    "No composite readiness score, extrapolation or actual client delivery",
+    "Scripted task durations, hypothetical calendar capacity, no public holidays",
+    "No interviews, ethics-approved field research or measured outcomes"
+  ]
+}

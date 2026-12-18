@@ -1,0 +1,12 @@
+{
+  "classification": "PUBLIC_DATA_AND_SYNTHETIC_DEMONSTRATION",
+  "requester": "DEMO_REQUESTER",
+  "mission_id": "BW-DEMO-TTO",
+  "source_commit": "3250bab093a4d97bda3cc1c85c355388e11f8cd1",
+  "files": {
+    "REPORT.md": "334620a571d7b1fe8f77d2e263be5f31049fc94d0a8f18731f8e366a39f1745b",
+    "delivery_matrix.json": "2d4f6827d61ca14df81463eb088cc1f80d825af346c064955e63bc464ab8d30c",
+    "evidence.json": "ee43efa5995d71c0dd7f5ef12ac304384d33ae5d49d697249db4c6e2b7555c53",
+    "summary.json": "c34d2e9ca7fa5f7739a288fd465e8937d66e4a6a4a76bab4674aff6cb0d4752e"
+  }
+}
