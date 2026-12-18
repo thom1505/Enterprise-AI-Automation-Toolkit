@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux",
+  "trials": 10000,
+  "median_ms": 0.346306,
+  "p95_ms": 0.465071,
+  "elapsed_assessment_seconds": 3.662504899
+}
