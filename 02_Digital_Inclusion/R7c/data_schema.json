@@ -1,0 +1,64 @@
+{
+  "observations.csv": {
+    "columns": [
+      "iso3",
+      "year",
+      "value",
+      "status",
+      "obs_status",
+      "footnote"
+    ],
+    "rows": 350,
+    "sha256": "5d21ae60f9e5faaf1af5239b0fd3260a190a4af8b950d14ef836e22ee6e16b83"
+  },
+  "model_panel.csv": {
+    "columns": [
+      "iso3",
+      "target_year",
+      "split",
+      "lag1",
+      "lag2",
+      "lag3",
+      "target"
+    ],
+    "rows": 295,
+    "sha256": "dbd9448ec29a2021b54d172e892c98f3a588c09dad97585c6bf1185c05c45a1a"
+  },
+  "test_predictions.csv": {
+    "columns": [
+      "iso3",
+      "target_year",
+      "split",
+      "method",
+      "actual",
+      "raw_prediction",
+      "prediction"
+    ],
+    "rows": 117,
+    "sha256": "67fb277f0d1501ab38c29b6f7c6f9651af1a8fc6958849583d83bfffcc366516"
+  },
+  "validation_predictions.csv": {
+    "columns": [
+      "iso3",
+      "target_year",
+      "split",
+      "method",
+      "actual",
+      "raw_prediction",
+      "prediction"
+    ],
+    "rows": 148,
+    "sha256": "52885c388a2276c2d6fdf12a72fd9c6321a3190b086f8f32d49895a204c7c619"
+  },
+  "coverage.csv": {
+    "columns": [
+      "iso3",
+      "target_year",
+      "split",
+      "eligible",
+      "missing_years"
+    ],
+    "rows": 308,
+    "sha256": "292e9728705b41eea82d154e664b9db530c994214ddd2260f1af831c6c5716b7"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "all_predictions.csv",
+    "bytes": 131154,
+    "sha256": "7e417d385f069b24687fd3b63deadd09ee0e3a1c6222e1540fc4b5e11d3b1a6d"
+  },
+  {
+    "file": "annual_metrics.csv",
+    "bytes": 9390,
+    "sha256": "c8ce386ffcce53bb6f24035bc4653a0f51fbb61af81d822ec09afc2ac1fa4016"
+  },
+  {
+    "file": "bootstrap_draws.csv",
+    "bytes": 14214143,
+    "sha256": "c00ff4aa47220f286cb4a5b421b7fce0e81aeb33176f287bdc3343b90a7a59cb"
+  },
+  {
+    "file": "bootstrap_intervals.csv",
+    "bytes": 3159,
+    "sha256": "b5096337b38111d6fa4ca4d57e24dac426715edc07f5803d989a189e9a9e341d"
+  },
+  {
+    "file": "country_metrics.csv",
+    "bytes": 14179,
+    "sha256": "60c41f5c375eb30812f6040f2c68edac17ef790777ad564e5b4c20c8d08b8395"
+  },
+  {
+    "file": "execution_protocol.json",
+    "bytes": 1100,
+    "sha256": "f02530a63f9c07187fb5ab4c6428df124991b8301c08920dcaa709b6d1564c8a"
+  },
+  {
+    "file": "figures/01_annual_model_performance.png",
+    "bytes": 188641,
+    "sha256": "f0fa7cbba3f99d58a7bc9df017511b780ebe087d8450d7161f94f27160aceea2"
+  },
+  {
+    "file": "figures/02_geographic_generalisation.png",
+    "bytes": 65971,
+    "sha256": "c089e2180f800880334d69d784504ada095cfb7e98123ab6abedff2befe2b77a"
+  },
+  {
+    "file": "figures/03_clustered_uncertainty.png",
+    "bytes": 61300,
+    "sha256": "e4c8bd775b21e20a76918168852971088c37d4b669d217e3967441fd5f36b861"
+  },
+  {
+    "file": "figures/04_country_year_heatmap.png",
+    "bytes": 63820,
+    "sha256": "726ce956f2647015b6bb4f0348901a9c99d47e20ad608bd16bd2c2e1f78cc2cd"
+  },
+  {
+    "file": "figures/05_country_generalisation.png",
+    "bytes": 61911,
+    "sha256": "905fc6244ddfee46ae66547011d646bd40f8b0697f09a6506ef8b9dd61b3cf8a"
+  },
+  {
+    "file": "figures/06_parameter_stability.png",
+    "bytes": 58595,
+    "sha256": "d2e761020abd67beb07db1c2a4e3be47675660d721d93e694624a8d411df92bd"
+  },
+  {
+    "file": "fold_inventory.csv",
+    "bytes": 4431,
+    "sha256": "35991bc8907d8ea7c45b7070e59bc18d7f1c6a9b8e3f1a976b715f2ad85eb1a6"
+  },
+  {
+    "file": "nested_tuning.csv",
+    "bytes": 27971,
+    "sha256": "99ff2077757b7095c208a9c031b66abb5c9189f929fd00a74c19b0caae8d20bc"
+  },
+  {
+    "file": "overall_metrics.csv",
+    "bytes": 1239,
+    "sha256": "9d30f7afc2e51a3bac3973d65373e6f807cb8a2e9014ce60645a72c5f62cbf98"
+  },
+  {
+    "file": "research_summary.json",
+    "bytes": 2814,
+    "sha256": "94d42228862e7fa20f7891a4f9caedf0a9b0cdd65225bf864fcfc74c693f905f"
+  }
+]

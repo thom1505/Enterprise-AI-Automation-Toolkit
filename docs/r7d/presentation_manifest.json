@@ -1,0 +1,52 @@
+[
+  {
+    "file": "Bridgewell_R7d_Research_Manuscript.md",
+    "bytes": 9895,
+    "sha256": "5fb232b0b251d59ddcb1bd832369efb0ed3ebe373967f68e216a7a0fa277e063"
+  },
+  {
+    "file": "dashboard.html",
+    "bytes": 153848,
+    "sha256": "ad5f6660b87ed4b1f3a0dd0ae2e64b58a309d015a55e5c91a82b08afc8405278"
+  },
+  {
+    "file": "figures/01_annual_model_performance.png",
+    "bytes": 188641,
+    "sha256": "f0fa7cbba3f99d58a7bc9df017511b780ebe087d8450d7161f94f27160aceea2"
+  },
+  {
+    "file": "figures/02_geographic_generalisation.png",
+    "bytes": 65971,
+    "sha256": "c089e2180f800880334d69d784504ada095cfb7e98123ab6abedff2befe2b77a"
+  },
+  {
+    "file": "figures/03_clustered_uncertainty.png",
+    "bytes": 61300,
+    "sha256": "e4c8bd775b21e20a76918168852971088c37d4b669d217e3967441fd5f36b861"
+  },
+  {
+    "file": "figures/04_country_year_heatmap.png",
+    "bytes": 63820,
+    "sha256": "726ce956f2647015b6bb4f0348901a9c99d47e20ad608bd16bd2c2e1f78cc2cd"
+  },
+  {
+    "file": "figures/05_country_generalisation.png",
+    "bytes": 61911,
+    "sha256": "905fc6244ddfee46ae66547011d646bd40f8b0697f09a6506ef8b9dd61b3cf8a"
+  },
+  {
+    "file": "figures/06_parameter_stability.png",
+    "bytes": 58595,
+    "sha256": "d2e761020abd67beb07db1c2a4e3be47675660d721d93e694624a8d411df92bd"
+  },
+  {
+    "file": "presentation_audit.json",
+    "bytes": 500,
+    "sha256": "0934657af386fc9157e435c60ebc7601761d1422990dbe55ea1178aab2893011"
+  },
+  {
+    "file": "research-paper.html",
+    "bytes": 15641,
+    "sha256": "7d3a1ee6eb1d1bca69f38c2c1854dfe3450fe94ec7b4e0e237d223cd507f809a"
+  }
+]

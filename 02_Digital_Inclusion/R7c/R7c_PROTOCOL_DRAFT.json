@@ -1,0 +1,115 @@
+{
+  "release": "R7c",
+  "status": "DRAFT_PROTOCOL_NOT_EXECUTED",
+  "research_title": "Beyond Machine Learning: A Reproducible Assessment of Internet Adoption Estimation in Caribbean Economies",
+  "source_indicator": "IT.NET.USER.ZS",
+  "source_period": [
+    2000,
+    2024
+  ],
+  "countries": [
+    "ATG",
+    "BHS",
+    "BRB",
+    "BLZ",
+    "DMA",
+    "GRD",
+    "GUY",
+    "HTI",
+    "JAM",
+    "KNA",
+    "LCA",
+    "VCT",
+    "SUR",
+    "TTO"
+  ],
+  "evaluation_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "training_design": "expanding_window",
+  "forecast_horizon_years": 1,
+  "primary_metric": "MAE",
+  "primary_contrast": "ridge_minus_linear_drift",
+  "secondary_metrics": [
+    "RMSE",
+    "bias",
+    "macro_country_MAE",
+    "persistence_relative_skill"
+  ],
+  "models": [
+    "persistence",
+    "linear_drift",
+    "ridge_fixed",
+    "random_forest_fixed",
+    "ridge_nested"
+  ],
+  "fixed_ridge_alpha": 1.0,
+  "proposed_nested_ridge_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "random_forest": {
+    "n_estimators": 128,
+    "max_depth": 5,
+    "min_samples_leaf": 3
+  },
+  "minimum_training_rows": 70,
+  "minimum_training_countries": 8,
+  "bootstrap_iterations": 10000,
+  "bootstrap_seed": 271219,
+  "bootstrap_methods": [
+    "paired_country_cluster",
+    "paired_year_cluster",
+    "crossed_country_year"
+  ],
+  "geographic_validation": {
+    "method": "leave_one_country_out",
+    "exclude_held_country_from_training": true,
+    "allow_held_country_historical_lags": true,
+    "preserve_temporal_order": true
+  },
+  "missing_data": "complete_case_no_imputation",
+  "prediction_bounds": [
+    0,
+    100
+  ],
+  "external_comparison": {
+    "authors": "Tenzin, Yangdon, Wangdi and Choden",
+    "year": 2026,
+    "doi": "10.14719/gst.e15",
+    "comparison_type": "published_results_contextual_comparison",
+    "published_mae_persistence": 5.04,
+    "published_mae_ridge": 3.7,
+    "published_rmse_ridge": 5.83,
+    "published_country_cluster_ci": [
+      -2.13,
+      -0.57
+    ],
+    "full_methodology_review_required": true,
+    "direct_replication_completed": false
+  },
+  "limitations": [
+    "Retrospective latest-revised data",
+    "Not historical release-vintage forecasts",
+    "Small number of country and year clusters",
+    "Complete-case selection bias possible",
+    "R7b outcomes already known",
+    "R7c is exploratory robustness research",
+    "No causal interpretation",
+    "Internet use is not full digital inclusion"
+  ],
+  "r7b_preserved": true,
+  "empirical_execution_completed": false,
+  "independent_validation_completed": false
+}

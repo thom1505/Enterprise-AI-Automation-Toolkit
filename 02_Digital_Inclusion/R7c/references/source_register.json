@@ -1,0 +1,14 @@
+[
+  {
+    "source": "World Bank World Development Indicators",
+    "indicator": "IT.NET.USER.ZS",
+    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+    "role": "Empirical data source"
+  },
+  {
+    "source": "Southeast Asian comparative study",
+    "doi_candidate": "10.14719/gst.e15",
+    "verification_status": "PENDING_FULL_TEXT_REVIEW",
+    "publication_citation_authorized": false
+  }
+]

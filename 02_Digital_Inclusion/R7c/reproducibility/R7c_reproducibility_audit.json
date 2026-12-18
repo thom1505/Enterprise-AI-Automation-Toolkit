@@ -1,0 +1,108 @@
+{
+  "release": "R7c",
+  "full_model_replay_completed": true,
+  "frozen_inputs_verified": true,
+  "numerical_outputs_compared": 8,
+  "exact_numerical_reproduction": true,
+  "predictions_reproduced": 1170,
+  "bootstrap_draws_reproduced": 240000,
+  "protocol_reproduced": true,
+  "scientific_summary_reproduced": true,
+  "figures_compared": 6,
+  "all_figure_pixels_identical": true,
+  "original_workspace_preserved": true,
+  "external_independent_validation": false,
+  "external_study_replication": false,
+  "publication_authorized": false,
+  "status": "PASS",
+  "numerical_comparisons": [
+    {
+      "file": "all_predictions.csv",
+      "rows": 1170,
+      "exact_dataframe_match": true,
+      "byte_identical": true,
+      "status": "PASS"
+    },
+    {
+      "file": "overall_metrics.csv",
+      "rows": 10,
+      "exact_dataframe_match": true,
+      "byte_identical": true,
+      "status": "PASS"
+    },
+    {
+      "file": "annual_metrics.csv",
+      "rows": 90,
+      "exact_dataframe_match": true,
+      "byte_identical": true,
+      "status": "PASS"
+    },
+    {
+      "file": "country_metrics.csv",
+      "rows": 140,
+      "exact_dataframe_match": true,
+      "byte_identical": true,
+      "status": "PASS"
+    },
+    {
+      "file": "fold_inventory.csv",
+      "rows": 126,
+      "exact_dataframe_match": true,
+      "byte_identical": true,
+      "status": "PASS"
+    },
+    {
+      "file": "nested_tuning.csv",
+      "rows": 630,
+      "exact_dataframe_match": true,
+      "byte_identical": true,
+      "status": "PASS"
+    },
+    {
+      "file": "bootstrap_intervals.csv",
+      "rows": 24,
+      "exact_dataframe_match": true,
+      "byte_identical": true,
+      "status": "PASS"
+    },
+    {
+      "file": "bootstrap_draws.csv",
+      "rows": 240000,
+      "exact_dataframe_match": true,
+      "byte_identical": true,
+      "status": "PASS"
+    }
+  ],
+  "figure_comparisons": [
+    {
+      "figure": "01_annual_model_performance.png",
+      "pixel_identical": true,
+      "byte_identical": true
+    },
+    {
+      "figure": "02_geographic_generalisation.png",
+      "pixel_identical": true,
+      "byte_identical": true
+    },
+    {
+      "figure": "03_clustered_uncertainty.png",
+      "pixel_identical": true,
+      "byte_identical": true
+    },
+    {
+      "figure": "04_country_year_heatmap.png",
+      "pixel_identical": true,
+      "byte_identical": true
+    },
+    {
+      "figure": "05_country_generalisation.png",
+      "pixel_identical": true,
+      "byte_identical": true
+    },
+    {
+      "figure": "06_parameter_stability.png",
+      "pixel_identical": true,
+      "byte_identical": true
+    }
+  ]
+}

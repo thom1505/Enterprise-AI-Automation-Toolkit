@@ -1,0 +1,248 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Beyond Machine Learning: Temporal Robustness and Geographic Generalisation of Internet Adoption Estimation in Caribbean Economies</title><style>
+:root {
+    --navy:#142b40;
+    --teal:#087f83;
+    --ink:#243649;
+    --muted:#617286;
+    --line:#dce5ed;
+    --paper:#ffffff;
+    --background:#f2f5f8;
+}
+* {box-sizing:border-box}
+body {
+    margin:0;background:var(--background);
+    color:var(--ink);
+    font-family:Inter,"Segoe UI",Arial,sans-serif;
+    line-height:1.65;
+}
+header {
+    background:var(--navy);color:white;
+    padding:44px 6%;
+}
+header h1 {
+    font-size:clamp(25px,4vw,42px);
+    max-width:1050px;line-height:1.2;
+}
+main {max-width:1200px;margin:auto;padding:24px}
+article,.panel {
+    background:white;border:1px solid var(--line);
+    border-radius:12px;padding:26px;margin:18px 0;
+}
+h2 {color:var(--navy);line-height:1.3}
+h3 {color:var(--navy)}
+a {color:var(--teal)}
+header a {color:white}
+small,.muted {color:var(--muted)}
+header small {color:#d7e6ef}
+.grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:16px;
+}
+.kpi {
+    background:white;border:1px solid var(--line);
+    padding:20px;border-radius:10px;
+}
+.kpi strong {font-size:30px;display:block;color:var(--navy)}
+.controls {
+    display:flex;flex-wrap:wrap;gap:15px;
+}
+label {font-size:13px;font-weight:600}
+select {
+    display:block;padding:10px;
+    min-width:150px;border:1px solid #a9bac9;
+    background:white;border-radius:6px;font:inherit;
+}
+.bar-track {
+    background:#e9eef3;height:24px;border-radius:4px;
+    overflow:hidden;margin-bottom:14px;
+}
+.bar-fill {background:#6e8da9;height:100%}
+.bar-fill.best {background:var(--teal)}
+.bar-label {
+    display:flex;justify-content:space-between;
+    font-size:14px;
+}
+table {border-collapse:collapse;width:100%;font-size:14px}
+th,td {
+    padding:10px;text-align:right;
+    border-bottom:1px solid var(--line);
+}
+th:first-child,td:first-child {text-align:left}
+th {background:#edf2f6}
+.table-wrap {overflow:auto}
+figure {margin:25px 0}
+figure img {
+    width:100%;height:auto;
+    border:1px solid var(--line);border-radius:6px;
+}
+figcaption {font-size:14px;color:var(--muted)}
+footer {padding:25px;text-align:center;color:var(--muted)}
+@media print {
+    body {background:white;font-size:10pt}
+    main {max-width:none;padding:0}
+    header {background:white;color:black;padding:0}
+    header small,header a {color:black}
+    article,.panel {border:0;padding:0}
+    figure {break-inside:avoid}
+    .controls,nav {display:none}
+}
+</style></head><body><header><small>BRIDGEWELL ADVISORY | RESEARCH</small><h1>Beyond Machine Learning: Temporal Robustness and Geographic Generalisation of Internet Adoption Estimation in Caribbean Economies</h1><p>R7d manuscript | Draft for scientific review</p><nav><a href='dashboard.html'>Interactive dashboard</a></nav></header><main><article><h2>Abstract</h2><p>This study evaluates whether machine learning improves retrospective one-year-ahead internet adoption estimation across 14 Caribbean economies. World Bank observations cover 2000-2024, with evaluation conducted over 2016-2024.</p><p>Five methods were compared using nine expanding-window experiments and 117 country-year geographic holdouts.</p><p>Linear drift achieved the lowest mean absolute error (1.4048 percentage points), improving upon persistence by 45.84%. Fixed ridge regression achieved the lowest root mean squared error.</p><p>Random forest MAE increased by 32.59% when target countries were excluded from pooled training. Crossed country-year bootstrap intervals included zero for the primary ridge-versus-drift contrast.</p><p>Eight numerical output files and six scientific figures were reproduced exactly within the same software environment.</p><h2>1. Introduction</h2><p>AI adoption is increasingly relevant to public-sector digital transformation and international development. However, technological sophistication alone does not establish analytical value.</p><p>This research examines whether pooled machine learning models improve upon transparent conventional estimation methods. It extends the earlier R7b PyCaret benchmark through temporal validation, geographic holdout testing and paired clustered uncertainty analysis.</p><p>The investigation is exploratory rather than an independent confirmatory experiment.</p><h2>2. Data and research scope</h2><p>The empirical source is World Bank World Development Indicators, indicator IT.NET.USER.ZS, individuals using the Internet as a percentage of population.</p><p>The frozen dataset covers 14 sovereign CARICOM members and 25 annual observation years. It contains 350 country-year grid records and 295 eligible modelling rows after applying the three-lag completeness rule.</p><p>Evaluation uses 117 eligible country-year observations from 2016-2024 under each validation design.</p><p>Internet use is a specific connectivity indicator, not a comprehensive measurement of digital inclusion.</p><h2>3. Estimation methods</h2><p>Persistence uses the previous observed value.</p><p>Linear drift extrapolates the change between the two preceding observations.</p><p>Fixed ridge uses alpha = 1.</p><p>Random forest uses 128 trees, maximum depth 5 and minimum leaf size 3.</p><p>Nested ridge selects alpha from 0.01, 0.1, 1, 10 and 100 using earlier temporal validation windows.</p><p>Machine learning features comprise target year and three historical lags. Predictions are bounded between zero and 100 percent. Country identity is not a predictor.</p><p>R7c uses scikit-learn estimators directly rather than the R7b PyCaret orchestration layer.</p><h2>4. Temporal and geographic validation</h2><p>The expanding-window design fits models using target years preceding each outer evaluation year.</p><p>The geographic design additionally excludes the target country from model fitting and nested parameter selection.</p><p>Historical observations from the target country remain available as prediction features. This is therefore transferability testing, not zero-data forecasting.</p><p>All methods are compared using the same eligible country-year observations.</p><h2>5. Statistical uncertainty</h2><p>The primary contrast is fixed ridge MAE minus linear drift MAE. Positive values favour linear drift.</p><p>Paired percentile bootstrap intervals are calculated using country, year and crossed country-year resampling.</p><p>Each interval uses 10,000 draws. There are 24 intervals across two validation designs and four model contrasts.</p><p>These intervals condition on the saved predictions. They do not fully represent model-training uncertainty. The small number of country and year clusters limits the strength of inferential conclusions.</p><h2>6. Principal empirical findings</h2><p>Linear drift reduced MAE by 45.84% relative to persistence. Fixed ridge reduced MAE by 30.57% relative to persistence.</p><p>Although ridge had higher MAE than drift, its rolling RMSE was 8.55% lower.</p><p>Geographic exclusion increased fixed ridge MAE by 3.19% and random forest MAE by 32.59%.</p><p>Nested ridge did not outperform fixed ridge on aggregate MAE under either validation design.</p><p>The crossed-cluster intervals for ridge minus drift included zero. Consequently, the observed MAE advantage of linear drift should not be described as unconditional statistical superiority.</p><h3>Model performance</h3><div class='table-wrap'><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>design</th>
+      <th>method</th>
+      <th>n</th>
+      <th>mae</th>
+      <th>rmse</th>
+      <th>bias</th>
+      <th>macro_country_mae</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>loco</td>
+      <td>Linear drift</td>
+      <td>117</td>
+      <td>1.4048</td>
+      <td>2.5341</td>
+      <td>0.0665</td>
+      <td>1.3977</td>
+    </tr>
+    <tr>
+      <td>loco</td>
+      <td>Fixed ridge</td>
+      <td>117</td>
+      <td>1.8581</td>
+      <td>2.3665</td>
+      <td>0.4619</td>
+      <td>1.8228</td>
+    </tr>
+    <tr>
+      <td>loco</td>
+      <td>Nested ridge</td>
+      <td>117</td>
+      <td>1.8817</td>
+      <td>2.4009</td>
+      <td>0.4668</td>
+      <td>1.8441</td>
+    </tr>
+    <tr>
+      <td>loco</td>
+      <td>Persistence</td>
+      <td>117</td>
+      <td>2.5936</td>
+      <td>3.6836</td>
+      <td>-2.5257</td>
+      <td>2.6541</td>
+    </tr>
+    <tr>
+      <td>loco</td>
+      <td>Random forest</td>
+      <td>117</td>
+      <td>3.2165</td>
+      <td>4.9532</td>
+      <td>-0.7157</td>
+      <td>3.1165</td>
+    </tr>
+    <tr>
+      <td>rolling</td>
+      <td>Linear drift</td>
+      <td>117</td>
+      <td>1.4048</td>
+      <td>2.5341</td>
+      <td>0.0665</td>
+      <td>1.3977</td>
+    </tr>
+    <tr>
+      <td>rolling</td>
+      <td>Fixed ridge</td>
+      <td>117</td>
+      <td>1.8007</td>
+      <td>2.3175</td>
+      <td>0.3942</td>
+      <td>1.7691</td>
+    </tr>
+    <tr>
+      <td>rolling</td>
+      <td>Nested ridge</td>
+      <td>117</td>
+      <td>1.8227</td>
+      <td>2.3500</td>
+      <td>0.3999</td>
+      <td>1.7883</td>
+    </tr>
+    <tr>
+      <td>rolling</td>
+      <td>Random forest</td>
+      <td>117</td>
+      <td>2.4260</td>
+      <td>3.3667</td>
+      <td>-0.4247</td>
+      <td>2.3730</td>
+    </tr>
+    <tr>
+      <td>rolling</td>
+      <td>Persistence</td>
+      <td>117</td>
+      <td>2.5936</td>
+      <td>3.6836</td>
+      <td>-2.5257</td>
+      <td>2.6541</td>
+    </tr>
+  </tbody>
+</table></div><h3>Primary uncertainty analysis</h3><div class='table-wrap'><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>design</th>
+      <th>cluster</th>
+      <th>point_difference</th>
+      <th>lower_95</th>
+      <th>upper_95</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>rolling</td>
+      <td>country</td>
+      <td>0.3959</td>
+      <td>0.0841</td>
+      <td>0.7567</td>
+    </tr>
+    <tr>
+      <td>rolling</td>
+      <td>year</td>
+      <td>0.3959</td>
+      <td>0.1675</td>
+      <td>0.6292</td>
+    </tr>
+    <tr>
+      <td>rolling</td>
+      <td>crossed</td>
+      <td>0.3959</td>
+      <td>-0.1003</td>
+      <td>0.8569</td>
+    </tr>
+    <tr>
+      <td>loco</td>
+      <td>country</td>
+      <td>0.4533</td>
+      <td>0.0844</td>
+      <td>0.9060</td>
+    </tr>
+    <tr>
+      <td>loco</td>
+      <td>year</td>
+      <td>0.4533</td>
+      <td>0.2194</td>
+      <td>0.6977</td>
+    </tr>
+    <tr>
+      <td>loco</td>
+      <td>crossed</td>
+      <td>0.4533</td>
+      <td>-0.0850</td>
+      <td>0.9924</td>
+    </tr>
+  </tbody>
+</table></div><figure><h3>Annual model performance</h3><a href='figures/01_annual_model_performance.png'><img src='figures/01_annual_model_performance.png' alt='Annual model performance' loading='lazy'></a><figcaption>Compare MAE across the nine outer evaluation years. This figure reveals temporal variability that pooled performance metrics can conceal.</figcaption></figure><figure><h3>Geographic generalisation</h3><a href='figures/02_geographic_generalisation.png'><img src='figures/02_geographic_generalisation.png' alt='Geographic generalisation' loading='lazy'></a><figcaption>Compare pooled temporal evaluation with country holdout evaluation. Random forest MAE increased by 32.59%, while fixed ridge increased by 3.19%.</figcaption></figure><figure><h3>Clustered uncertainty</h3><a href='figures/03_clustered_uncertainty.png'><img src='figures/03_clustered_uncertainty.png' alt='Clustered uncertainty' loading='lazy'></a><figcaption>Positive ridge-minus-drift differences favour drift. Crossed country-year intervals include zero, limiting claims of statistical superiority.</figcaption></figure><figure><h3>Country-year error differences</h3><a href='figures/04_country_year_heatmap.png'><img src='figures/04_country_year_heatmap.png' alt='Country-year error differences' loading='lazy'></a><figcaption>The heatmap displays variation in paired absolute errors across countries and evaluation years. Positive differences favour drift; negative differences favour ridge.</figcaption></figure><figure><h3>Country-specific transferability</h3><a href='figures/05_country_generalisation.png'><img src='figures/05_country_generalisation.png' alt='Country-specific transferability' loading='lazy'></a><figcaption>This figure compares ridge and drift MAE for countries excluded from pooled model training. It helps identify where aggregate rankings may not reflect local accuracy.</figcaption></figure><figure><h3>Nested parameter selection</h3><a href='figures/06_parameter_stability.png'><img src='figures/06_parameter_stability.png' alt='Nested parameter selection' loading='lazy'></a><figcaption>The selected ridge penalty is shown for each outer evaluation year. Nested tuning did not improve pooled MAE relative to fixed ridge in this experiment.</figcaption></figure><h2>7. Implications for international development</h2><p>Governments and development organisations should compare AI systems with transparent conventional alternatives before selecting an analytical solution.</p><p>Model selection should reflect the operational loss function, geographic transferability, available data, maintenance requirements and uncertainty.</p><p>The findings support benchmarking and validation as components of responsible AI investment. They do not establish the financial return of any specific AI investment or demonstrate actual programme outcomes.</p><h2>8. Comparative literature</h2><p>A formal comparison with Southeast Asian research is planned. The original publication and its methodology must be independently verified before comparative statistics are incorporated.</p><p>No external regional replication or novelty claim is made in this manuscript.</p><h2>9. Limitations</h2><p>The study uses latest-revised historical data rather than historical release vintages.</p><p>Evaluation is rolling one-year-ahead retrospective estimation, not fixed-origin multiyear forecasting.</p><p>Complete-case eligibility may introduce selection bias.</p><p>Bootstrap intervals condition on fixed predictions. Country and year cluster counts are limited.</p><p>R7b outcomes were known before R7c was designed.</p><p>The results do not establish causality, universal digital inclusion, or production-system readiness.</p><h2>10. Computational reproducibility</h2><p>A separate output audit reconstructed ten model performance summaries and 24 bootstrap intervals.</p><p>Full same-environment replay reproduced 1,170 prediction records, 240,000 bootstrap draws and eight numerical CSV files byte for byte.</p><p>All six scientific figures were reproduced with identical pixels and file bytes.</p><p>Independent external replication and cross-platform validation remain outstanding.</p><h2>11. Conclusion</h2><p>Linear drift provides the strongest observed average absolute accuracy in this dataset, while fixed ridge provides the strongest root mean squared accuracy.</p><p>The results demonstrate the importance of conventional benchmarks, explicit loss functions, temporal validation, geographic testing and uncertainty assessment.</p><p>The research supports evidence-based selection of analytical methods rather than automatic preference for machine learning.</p><h2>References and evidence</h2><p>World Bank World Development Indicators: <a href='https://data.worldbank.org/indicator/IT.NET.USER.ZS'>IT.NET.USER.ZS</a>.</p><p>Bridgewell frozen R7b and R7c research outputs and computational audit reports.</p></article></main><footer>Exploratory research | Publication approval pending</footer></body></html>

@@ -1,0 +1,9 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "pycaret": "3.3.2",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4",
+  "scikit_learn": "1.4.2",
+  "source_commit": "16d06aba593e82fcb3671e636eef0bd017fb6a4d",
+  "raw_data_sha256": "bdb516c37bed7739b2c80e810bc8bdd897dc732fe74d5f9ca2f25fdc25dbc0dc"
+}

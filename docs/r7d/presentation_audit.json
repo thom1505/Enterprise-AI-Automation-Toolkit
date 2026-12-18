@@ -1,0 +1,16 @@
+{
+  "release": "R7d",
+  "source_package_files_verified": 56,
+  "manuscript_generated": true,
+  "html_manuscript_generated": true,
+  "dashboard_generated": true,
+  "dashboard_prediction_records": 1170,
+  "dashboard_metrics_reconciled": 10,
+  "scientific_figures_verified": 6,
+  "local_resource_validation": "PASS",
+  "source_package_preserved": true,
+  "browser_interaction_tested": false,
+  "visual_review_completed": false,
+  "literature_review_completed": false,
+  "publication_authorized": false
+}

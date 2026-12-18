@@ -1,0 +1,50 @@
+{
+  "release": "R7c",
+  "classification": "EXPLORATORY_ROBUSTNESS_EXTENSION",
+  "evaluation_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "features": [
+    "target_year",
+    "lag1",
+    "lag2",
+    "lag3"
+  ],
+  "minimum_training_rows": 70,
+  "minimum_training_countries": 8,
+  "fixed_ridge_alpha": 1.0,
+  "nested_alpha_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "nested_validation_years": 3,
+  "minimum_inner_windows": 2,
+  "random_forest": {
+    "n_estimators": 128,
+    "max_depth": 5,
+    "min_samples_leaf": 3
+  },
+  "model_seed": 271218,
+  "bootstrap_seed": 271219,
+  "bootstrap_iterations": 10000,
+  "primary_contrast": "ridge_minus_drift_MAE",
+  "bootstrap_type": "paired_percentile_fixed_predictions",
+  "engine": "scikit-learn_direct",
+  "prediction_bounds": [
+    0,
+    100
+  ],
+  "geographic_design": "Exclude held country from fitting and nested parameter selection",
+  "source_sha256": "bdb516c37bed7739b2c80e810bc8bdd897dc732fe74d5f9ca2f25fdc25dbc0dc"
+}

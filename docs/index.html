@@ -198,4 +198,24 @@ let templateConfig=null;
 $('template-form').addEventListener('submit',e=>{e.preventDefault();const chosen=[...$('template-options').querySelectorAll('input:checked')].map(x=>x.value);templateConfig={type:'Proposed portal configuration — not a deployed system',name:$('template-name').value.trim(),sector:$('template-sector').value,modules:chosen};const c=el('article',undefined,'card result'),banner=el('div',undefined,'template-preview');banner.append(el('h3',templateConfig.name),el('p',templateConfig.sector+' · proposed digital portal','small'));c.append(banner,el('h3','Selected modules','subhead'),list(modules.filter(([id])=>chosen.includes(id)).map(([,name])=>name)),el('p','Configuration preview only. No company data is created or uploaded.','small'));$('template-result').replaceChildren(c);$('template-download').disabled=false});
 $('template-download').addEventListener('click',()=>{if(templateConfig)downloadJSON('company-portal-configuration.json',templateConfig)});
 openTab('home');
-</script></body></html>
+</script>
+<!-- BRIDGEWELL-R7D-RESEARCH -->
+<section style="max-width:1100px;margin:30px auto;
+padding:24px;border:1px solid #a9bac9;border-radius:10px;">
+<h2>Digital Inclusion Research Observatory</h2>
+<p>Temporal robustness and geographic generalisation
+of internet adoption estimation across 14 Caribbean
+economies.</p>
+<p>Includes five estimation methods, nine evaluation
+years, 117 geographic holdouts and 240,000 bootstrap
+draws.</p>
+<p><strong>Research status:</strong> Computational
+replay passed. Working paper for external review.</p>
+<p>
+<a href="r7d/research-paper.html">Read scientific manuscript</a>
+&nbsp; | &nbsp;
+<a href="r7d/dashboard.html">Interactive research dashboard</a>
+</p>
+</section>
+
+</body></html>

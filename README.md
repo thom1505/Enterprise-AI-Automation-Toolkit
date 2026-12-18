@@ -405,3 +405,23 @@ PyCaret historical evaluation is proposed and has not been executed. Findings re
 - [Protocol, data and reproducibility](02_Digital_Inclusion/R7b/)
 
 Retrospective one-step estimates using latest-revised historical observations; not future forecasts or measured policy impacts. The original R7a manuscript is preserved as a dated working paper.
+
+
+## R7c/R7d - Caribbean Digital Inclusion Research
+
+**Status:** Working paper for external scientific review.
+
+The research compares conventional estimation and machine
+learning through rolling-origin validation, geographic
+holdouts and clustered uncertainty analysis.
+
+- [Research manuscript](docs/r7d/research-paper.html)
+- [Interactive dashboard](docs/r7d/dashboard.html)
+- [Research and reproducibility package](02_Digital_Inclusion/R7c/)
+- [Computational replay audit](02_Digital_Inclusion/R7c/reproducibility/R7c_reproducibility_audit.json)
+
+All eight numerical output files and six scientific
+figures were reproduced exactly in the same environment.
+
+External independent replication and formal comparative
+literature review remain outstanding.

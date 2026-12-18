@@ -1,0 +1,142 @@
+[
+  {
+    "file": ".gitattributes",
+    "bytes": 192,
+    "sha256": "4b6e924a3c4af668a6c026767cc0e5b39959934c3304adb648e8f7dcb8eee87c"
+  },
+  {
+    "file": ".gitignore",
+    "bytes": 28,
+    "sha256": "84edddbc0367afbffbe1cf4459f61546c59e134ec7e865faa28ab17b98c401c9"
+  },
+  {
+    "file": "bridgewell_ml/__init__.py",
+    "bytes": 90,
+    "sha256": "97c08ec00dd0492ad717179fa250df44b6d75dc4daecdf68ed293a45319e8101"
+  },
+  {
+    "file": "bridgewell_ml/data.py",
+    "bytes": 5725,
+    "sha256": "8dc223e43a4055c588f8c02776ba005fbc323b47a4af0320ac478a53cb5e62da"
+  },
+  {
+    "file": "bridgewell_ml/model.py",
+    "bytes": 4945,
+    "sha256": "b43b9d298bb8660716298e8e257a35a9a164beb6b885ef97641868c224defbe6"
+  },
+  {
+    "file": "bridgewell_ml/report.py",
+    "bytes": 16631,
+    "sha256": "f4ae062cbce802384955d6c07810f4156ad1dbcfea0f227119fe74a36b2b5c86"
+  },
+  {
+    "file": "bridgewell_ml/study.py",
+    "bytes": 6302,
+    "sha256": "086a745a9490b7a2aa74a9b76b09b9f4e9197a8f5379f1b9bab5d223bccf8bdf"
+  },
+  {
+    "file": "PROTOCOL.md",
+    "bytes": 2810,
+    "sha256": "f3afddfda7d2d02601b1882d0b5ddf6e2e197bd7e85d55b90ea7597fe032cc29"
+  },
+  {
+    "file": "README.md",
+    "bytes": 1549,
+    "sha256": "79f32697a19917ff31966dfa908d5c9ed38cffcb17d14565c159840792b69f0c"
+  },
+  {
+    "file": "requirements.txt",
+    "bytes": 251,
+    "sha256": "3a251b157e05be624c6e66ec582b4507ea7ed0e9b91d9d190a3c78e84c20ab05"
+  },
+  {
+    "file": "results/coverage.csv",
+    "bytes": 6792,
+    "sha256": "292e9728705b41eea82d154e664b9db530c994214ddd2260f1af831c6c5716b7"
+  },
+  {
+    "file": "results/environment.json",
+    "bytes": 2847,
+    "sha256": "d4d6b701e8a23612929b0d4c37f7d392e25010fe1af77a2ecf36c31a4342d6c7"
+  },
+  {
+    "file": "results/figures/01_model_mae.png",
+    "bytes": 56587,
+    "sha256": "72f9985753dc6d5e56c460e22fb662498c07b987ab23dc6856682cce557b6f06"
+  },
+  {
+    "file": "results/figures/02_observed_estimated.png",
+    "bytes": 69675,
+    "sha256": "5f69bf91fe7dafcff04e0731d03c11422bfae2fd9b3c7e45eda43194b5175fbc"
+  },
+  {
+    "file": "results/figures/03_country_errors.png",
+    "bytes": 41122,
+    "sha256": "0c3de6a1bcf58ce57d9c92a7685281f196035b808532c355ddd640cfb64d5755"
+  },
+  {
+    "file": "results/figures/04_availability.png",
+    "bytes": 39354,
+    "sha256": "9da4bf2f1460a4a11f58a9d14a45661a0fc1c06a4b2c8bce630c37efdf390b6c"
+  },
+  {
+    "file": "results/figures/05_year_bias.png",
+    "bytes": 31623,
+    "sha256": "38432e8030c54decd2b30f1fdc76eca4c162f719f406887f92dfd8b4ba63f4b5"
+  },
+  {
+    "file": "results/model_panel.csv",
+    "bytes": 16030,
+    "sha256": "dbd9448ec29a2021b54d172e892c98f3a588c09dad97585c6bf1185c05c45a1a"
+  },
+  {
+    "file": "results/observations.csv",
+    "bytes": 23154,
+    "sha256": "5d21ae60f9e5faaf1af5239b0fd3260a190a4af8b950d14ef836e22ee6e16b83"
+  },
+  {
+    "file": "results/R7b_Research_Appendix.pdf",
+    "bytes": 279924,
+    "sha256": "878d1bca5d506685408563802c5c21ef9cbca49dce151a8a04f3b7bf0e549281"
+  },
+  {
+    "file": "results/raw_wdi.json",
+    "bytes": 99453,
+    "sha256": "bdb516c37bed7739b2c80e810bc8bdd897dc732fe74d5f9ca2f25fdc25dbc0dc"
+  },
+  {
+    "file": "results/REPORT.md",
+    "bytes": 4701,
+    "sha256": "81cc73583da543afb64bdca06477b5b0f36d023f58bbba49d88fb99997852b4c"
+  },
+  {
+    "file": "results/run_verification.json",
+    "bytes": 283,
+    "sha256": "82a742cba55c688a73fea7459e588d280cc6a0b2061f9be63d8db829efe8c002"
+  },
+  {
+    "file": "results/source_receipt.json",
+    "bytes": 549,
+    "sha256": "96e8587c37d8e7ce50a9e744417e647f2ed6814f441fe9bcbe540ae1a031dfeb"
+  },
+  {
+    "file": "results/summary.json",
+    "bytes": 15094,
+    "sha256": "06959842e0c81407b517e2cdf95add1444062c42916a73bc0a513f3b7ec37264"
+  },
+  {
+    "file": "results/test_predictions.csv",
+    "bytes": 7455,
+    "sha256": "67fb277f0d1501ab38c29b6f7c6f9651af1a8fc6958849583d83bfffcc366516"
+  },
+  {
+    "file": "results/validation_predictions.csv",
+    "bytes": 10450,
+    "sha256": "52885c388a2276c2d6fdf12a72fd9c6321a3190b086f8f32d49895a204c7c619"
+  },
+  {
+    "file": "test_study.py",
+    "bytes": 2921,
+    "sha256": "0798743a710e597a9c789467d0a88090f901f9cdc6c257930cb242eff0c2d814"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "release": "R7c",
+  "output_integrity": "PASS",
+  "prediction_integrity": "PASS",
+  "metrics_reconstructed": 10,
+  "bootstrap_intervals_reconstructed": 24,
+  "bootstrap_draws_checked": 240000,
+  "recorded_temporal_controls": "PASS",
+  "figures_verified": 6,
+  "full_model_replay_completed": false,
+  "external_independent_validation": false,
+  "publication_authorized": false
+}

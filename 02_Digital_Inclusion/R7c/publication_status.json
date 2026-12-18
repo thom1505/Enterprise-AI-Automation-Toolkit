@@ -1,0 +1,14 @@
+{
+  "release": "R7d_publication_candidate",
+  "r7c_execution": "PASS",
+  "output_audit": "PASS",
+  "full_computational_replay": "PASS",
+  "numerical_files_reproduced": 8,
+  "figures_reproduced": 6,
+  "predictions_reproduced": 1170,
+  "bootstrap_draws_reproduced": 240000,
+  "manuscript_completed": false,
+  "dashboard_completed": false,
+  "literature_review_completed": false,
+  "publication_authorized": false
+}
