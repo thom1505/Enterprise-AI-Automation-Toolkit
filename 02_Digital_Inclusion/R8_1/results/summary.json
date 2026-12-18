@@ -1,0 +1,27 @@
+{
+  "research_status": "EXPLORATORY_CARIBBEAN_PLUS_EXTERNAL_GEOGRAPHIC_TEST",
+  "external_status": "EXECUTED_WITH_WDI_GEOGRAPHIC_HOLDOUT_NOT_INDEPENDENT_PROVIDER",
+  "caribbean_grid": 350,
+  "caribbean_eligible_panel": 295,
+  "caribbean_eval_unique": 117,
+  "prediction_records": 3344,
+  "folds": 135,
+  "r7c_fixed_prediction_max_abs_difference_pp": 2.8421709430404007e-13,
+  "external_requested_grid": 325,
+  "external_grid": 325,
+  "external_eval_unique": 70,
+  "external_raw_sha256": "f5dee7fe1d59f508fdd7ce0fce8e599c1451d123a8c0bb9e6f97fd9177362781",
+  "external_last_updated": "2026-12-16",
+  "caribbean_raw_sha256": "bdb516c37bed7739b2c80e810bc8bdd897dc732fe74d5f9ca2f25fdc25dbc0dc",
+  "caribbean_last_updated": "2026-12-16",
+  "protocol_sha256": "5e60adedaaef392801bc0d28aadd97e3693e97adca640117e2a264455f17ba09",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "independent_human_review": false,
+  "prospective_vintages": false
+}

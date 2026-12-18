@@ -1,0 +1,59 @@
+{
+  "raw_target_reconstruction": "PASS",
+  "raw_fixed_baselines": "PASS",
+  "fold_membership_reconstruction": "PASS",
+  "coverage_reconstruction": "PASS",
+  "aggregate_metric_reconstruction": "PASS",
+  "prediction_records": 3344,
+  "folds": 135,
+  "caribbean_target_rows": 117,
+  "pacific_target_rows": 70,
+  "max_drift_reconstruction_difference_pp": 1.4210854715202004e-14,
+  "published_caribbean_parity": {
+    "rows": 2574,
+    "max_prediction_difference_pp": 8.313350008393172e-13
+  },
+  "replay_comparison": {
+    "country_metrics.csv": {
+      "rows": 418,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "coverage.csv": {
+      "rows": 243,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "folds.csv": {
+      "rows": 135,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "metrics.csv": {
+      "rows": 33,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "nested_tuning.csv": {
+      "rows": 1638,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "predictions.csv": {
+      "rows": 3344,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "training_refit.csv": {
+      "rows": 28,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "uncertainty.csv": {
+      "rows": 9,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "year_metrics.csv": {
+      "rows": 297,
+      "max_absolute_numeric_difference": 0.0
+    }
+  },
+  "archive_output_manifest_sha256": "111b9d6959524750c412c412855c51819b41c955fde540eae3b1074278bce998",
+  "raw_sha256": "f5dee7fe1d59f508fdd7ce0fce8e599c1451d123a8c0bb9e6f97fd9177362781",
+  "protocol_sha256": "5e60adedaaef392801bc0d28aadd97e3693e97adca640117e2a264455f17ba09",
+  "same_provider_external_holdout": true,
+  "independent_human_review": false
+}

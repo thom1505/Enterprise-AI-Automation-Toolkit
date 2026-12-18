@@ -1,0 +1,16 @@
+{
+  "status": "EXPLORATORY_POST_HOC_POLICY_DIAGNOSTICS",
+  "source_manifest_sha256": "111b9d6959524750c412c412855c51819b41c955fde540eae3b1074278bce998",
+  "prediction_records": 3344,
+  "designs": [
+    "caribbean_loco",
+    "caribbean_rolling",
+    "pacific_transfer"
+  ],
+  "asymmetric_rows": 165,
+  "exceedance_rows": 132,
+  "threshold_rows": 99,
+  "omission_rows": 65,
+  "validation": "PASS",
+  "independent_human_review": false
+}

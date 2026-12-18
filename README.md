@@ -437,3 +437,18 @@ Eleven methods, 126 folds and 2,574 matched prediction records over 117 distinct
 - [Reviewer response matrix](02_Digital_Inclusion/R8/REVISION_MATRIX.md)
 
 External Pacific validation is pre-specified but not yet executed. Independent human review is outstanding. No conference acceptance or ITU endorsement is claimed.
+
+## R9 - Audited cross-regional research
+
+The R8.1 computational replay added 70 eligible Pacific country-years (10 of 13 requested countries) to the 117 eligible Caribbean country-years in each of two validation designs. All nine archived CSV tables reproduced exactly in the local replay: 3,344 prediction records, 135 folds, eleven methods. R9 adds 396 exploratory policy comparisons and 65 cluster omissions. R9.2 reports separate Caribbean-only country-risk sensitivities. The Pacific evidence is an external geographic test from the same WDI/ITU provider, not independent-source replication. No conference acceptance, deployment effectiveness or ITU endorsement is claimed.
+
+- [Combined forecast dashboard](docs/r8-1/dashboard.html)
+- [Research review manuscript](docs/r8-1/research-paper.html)
+- [PDF review manuscript](docs/r8-1/Bridgewell_R8_Conference_Manuscript.pdf)
+- [R8.1 source and numerical audit](02_Digital_Inclusion/R8_1/)
+- [Policy decision dashboard](docs/r9/dashboard.html)
+- [Combined policy results](02_Digital_Inclusion/R9/)
+- [Caribbean country-risk dashboard](docs/r9-2/dashboard.html)
+- [Country-risk evidence](02_Digital_Inclusion/R9_2/)
+
+Local dashboard data parity passed; Node was unavailable for the R8.1 interaction test. Independent human review and conference formatting remain outstanding.

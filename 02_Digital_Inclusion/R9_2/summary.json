@@ -1,0 +1,12 @@
+{
+  "status": "EXPLORATORY_CARIBBEAN_ONLY",
+  "prediction_records": 2574,
+  "eligible_country_years_per_design": 117,
+  "scheduled_country_years_per_design": 126,
+  "coverage": 0.9285714285714286,
+  "country_comparisons": 22,
+  "weight_scenarios": 110,
+  "band_comparisons": 66,
+  "source_manifest_sha256": "b910ef9507e92d2a31e0c9b4575630e840eb5a9d0f01ff9bfbafb9ec4c2cbe6a",
+  "limitations": "Existing matched retrospective errors, post-hoc scenarios, no population weighting, no household or subgroup equity measure, no independent Pacific evidence."
+}

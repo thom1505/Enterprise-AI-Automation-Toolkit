@@ -1,0 +1,11 @@
+{
+  "metric_reconstruction": "PASS",
+  "coverage_and_fold_accounting": "PASS",
+  "manifest": "PASS",
+  "embedded_prediction_parity": "PASS",
+  "dashboard_filter_combinations": null,
+  "dashboard_missing_combinations": null,
+  "dashboard_mode": "NOT_EXECUTED (Node unavailable)",
+  "external_status": "EXECUTED_WITH_WDI_GEOGRAPHIC_HOLDOUT_NOT_INDEPENDENT_PROVIDER",
+  "pdf_header_and_figure_links": "PASS"
+}

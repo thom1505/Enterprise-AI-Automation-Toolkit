@@ -1,0 +1,5 @@
+design,weight_from,weight_to,interior_minimizer
+caribbean_loco,0.0,0.5699663402342812,local_drift
+caribbean_loco,0.5699663402342812,1.0,fixed_ridge
+caribbean_rolling,0.0,0.5708687962026711,local_drift
+caribbean_rolling,0.5708687962026711,1.0,fixed_ridge

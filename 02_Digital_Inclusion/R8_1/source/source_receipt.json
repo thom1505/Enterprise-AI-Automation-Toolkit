@@ -1,0 +1,11 @@
+{
+  "url": "https://api.worldbank.org/v2/country/FJI;FSM;KIR;MHL;NRU;PLW;PNG;SLB;TLS;TON;TUV;VUT;WSM/indicator/IT.NET.USER.ZS?source=2&date=2000:2024&format=json&per_page=1000&footnote=y",
+  "retrieved_utc": "2026-12-18T17:39:36.590669+00:00",
+  "sha256": "f5dee7fe1d59f508fdd7ce0fce8e599c1451d123a8c0bb9e6f97fd9177362781",
+  "protocol_sha256": "5e60adedaaef392801bc0d28aadd97e3693e97adca640117e2a264455f17ba09",
+  "lastupdated": "2026-12-16",
+  "grid": 325,
+  "nonmissing": 256,
+  "provider": "ITU via World Bank WDI",
+  "license": "CC BY 4.0 per WDI indicator metadata; cite ITU"
+}
