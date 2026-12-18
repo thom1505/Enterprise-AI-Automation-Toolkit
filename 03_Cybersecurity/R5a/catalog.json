@@ -1,0 +1,200 @@
+[
+  {
+    "id": "GV1",
+    "function": "Govern",
+    "title": "Approved cyber policy and named accountable owner",
+    "pillar": "Legal",
+    "owner": "Board or programme director",
+    "impact": 4,
+    "person_days": 4,
+    "target": 3,
+    "action": "Approve scope, authority and policy; retain dated approval."
+  },
+  {
+    "id": "GV2",
+    "function": "Govern",
+    "title": "Risk oversight and supplier accountability",
+    "pillar": "Organizational",
+    "owner": "Risk lead",
+    "impact": 5,
+    "person_days": 5,
+    "target": 3,
+    "action": "Establish a risk register and supplier review with accountable owners."
+  },
+  {
+    "id": "GV3",
+    "function": "Govern",
+    "title": "Legal obligations and escalation register",
+    "pillar": "Legal",
+    "owner": "Legal / compliance lead",
+    "impact": 4,
+    "person_days": 3,
+    "target": 3,
+    "action": "Validate applicable obligations with authorized legal counsel."
+  },
+  {
+    "id": "ID1",
+    "function": "Identify",
+    "title": "Inventory of critical services and data",
+    "pillar": "Technical",
+    "owner": "IT operations lead",
+    "impact": 5,
+    "person_days": 5,
+    "target": 3,
+    "action": "Inventory in-scope services, data assets, owners and dependencies."
+  },
+  {
+    "id": "ID2",
+    "function": "Identify",
+    "title": "Risk and dependency assessment",
+    "pillar": "Organizational",
+    "owner": "Risk lead",
+    "impact": 5,
+    "person_days": 5,
+    "target": 3,
+    "action": "Review service impacts and dependencies with service owners."
+  },
+  {
+    "id": "ID3",
+    "function": "Identify",
+    "title": "Improvement tracking",
+    "pillar": "Organizational",
+    "owner": "Programme manager",
+    "impact": 3,
+    "person_days": 3,
+    "target": 3,
+    "action": "Maintain improvement records with owners, due dates and evidence."
+  },
+  {
+    "id": "PR1",
+    "function": "Protect",
+    "title": "Access lifecycle and MFA coverage evidence",
+    "pillar": "Technical",
+    "owner": "Identity administrator",
+    "impact": 5,
+    "person_days": 6,
+    "target": 3,
+    "action": "Review access and verify approved MFA coverage on in-scope accounts."
+  },
+  {
+    "id": "PR2",
+    "function": "Protect",
+    "title": "Role-based awareness and training",
+    "pillar": "Capacity development",
+    "owner": "Training lead",
+    "impact": 3,
+    "person_days": 4,
+    "target": 3,
+    "action": "Pilot training and measure completion and knowledge checks."
+  },
+  {
+    "id": "PR3",
+    "function": "Protect",
+    "title": "Controlled backup and configuration practices",
+    "pillar": "Technical",
+    "owner": "IT operations lead",
+    "impact": 5,
+    "person_days": 6,
+    "target": 3,
+    "action": "Document backup scope and verify controlled configuration procedures."
+  },
+  {
+    "id": "DE1",
+    "function": "Detect",
+    "title": "Monitoring scope and alert ownership",
+    "pillar": "Technical",
+    "owner": "Security operations lead",
+    "impact": 5,
+    "person_days": 5,
+    "target": 3,
+    "action": "Define monitored systems and alert ownership; test approved alerts."
+  },
+  {
+    "id": "DE2",
+    "function": "Detect",
+    "title": "Triage and escalation records",
+    "pillar": "Technical",
+    "owner": "Security operations lead",
+    "impact": 4,
+    "person_days": 4,
+    "target": 3,
+    "action": "Exercise alert triage and confirm escalation records."
+  },
+  {
+    "id": "DE3",
+    "function": "Detect",
+    "title": "Information-sharing arrangements",
+    "pillar": "Cooperation",
+    "owner": "Security coordinator",
+    "impact": 3,
+    "person_days": 3,
+    "target": 3,
+    "action": "Agree approved information-sharing contacts and boundaries."
+  },
+  {
+    "id": "RS1",
+    "function": "Respond",
+    "title": "Incident roles and response plan",
+    "pillar": "Organizational",
+    "owner": "Incident coordinator",
+    "impact": 5,
+    "person_days": 5,
+    "target": 3,
+    "action": "Approve response plan and exercise role assignments."
+  },
+  {
+    "id": "RS2",
+    "function": "Respond",
+    "title": "Internal and external communication plan",
+    "pillar": "Cooperation",
+    "owner": "Communications lead",
+    "impact": 4,
+    "person_days": 3,
+    "target": 3,
+    "action": "Validate contact lists and authorized communication channels."
+  },
+  {
+    "id": "RS3",
+    "function": "Respond",
+    "title": "Response exercises and lessons",
+    "pillar": "Capacity development",
+    "owner": "Incident coordinator",
+    "impact": 4,
+    "person_days": 5,
+    "target": 3,
+    "action": "Facilitate a tabletop exercise and track corrective actions."
+  },
+  {
+    "id": "RC1",
+    "function": "Recover",
+    "title": "Recovery objectives and restore test evidence",
+    "pillar": "Technical",
+    "owner": "Continuity lead",
+    "impact": 5,
+    "person_days": 6,
+    "target": 3,
+    "action": "Agree recovery objectives and run an authorized non-production restore test."
+  },
+  {
+    "id": "RC2",
+    "function": "Recover",
+    "title": "Continuity coordination and service communications",
+    "pillar": "Cooperation",
+    "owner": "Continuity lead",
+    "impact": 4,
+    "person_days": 4,
+    "target": 3,
+    "action": "Confirm recovery handoffs and approved communications."
+  },
+  {
+    "id": "RC3",
+    "function": "Recover",
+    "title": "Post-recovery review and follow-up",
+    "pillar": "Organizational",
+    "owner": "Programme manager",
+    "impact": 3,
+    "person_days": 3,
+    "target": 3,
+    "action": "Review recovery outcomes and assign corrective actions."
+  }
+]

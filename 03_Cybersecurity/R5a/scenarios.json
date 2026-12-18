@@ -1,0 +1,347 @@
+[
+  {
+    "id": "A",
+    "name": "Illustrative public-service office",
+    "classification": "SYNTHETIC",
+    "observations": [
+      {
+        "control_id": "GV1",
+        "level": 2,
+        "evidence_ref": "FIXTURE-A-GV1",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "GV2",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-GV2",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "GV3",
+        "level": null,
+        "evidence_ref": null,
+        "evidence_note": "Fictional placeholder; no supporting records supplied."
+      },
+      {
+        "control_id": "ID1",
+        "level": 2,
+        "evidence_ref": "FIXTURE-A-ID1",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "ID2",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-ID2",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "ID3",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-ID3",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "PR1",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-PR1",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "PR2",
+        "level": 2,
+        "evidence_ref": "FIXTURE-A-PR2",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "PR3",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-PR3",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "DE1",
+        "level": null,
+        "evidence_ref": null,
+        "evidence_note": "Fictional placeholder; no supporting records supplied."
+      },
+      {
+        "control_id": "DE2",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-DE2",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "DE3",
+        "level": 0,
+        "evidence_ref": "FIXTURE-A-DE3",
+        "evidence_note": "Authored software fixture at ordinal level 0; no real institutional evidence."
+      },
+      {
+        "control_id": "RS1",
+        "level": 2,
+        "evidence_ref": "FIXTURE-A-RS1",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "RS2",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-RS2",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "RS3",
+        "level": 0,
+        "evidence_ref": "FIXTURE-A-RS3",
+        "evidence_note": "Authored software fixture at ordinal level 0; no real institutional evidence."
+      },
+      {
+        "control_id": "RC1",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-RC1",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "RC2",
+        "level": null,
+        "evidence_ref": null,
+        "evidence_note": "Fictional placeholder; no supporting records supplied."
+      },
+      {
+        "control_id": "RC3",
+        "level": 1,
+        "evidence_ref": "FIXTURE-A-RC3",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "name": "Illustrative regional nonprofit",
+    "classification": "SYNTHETIC",
+    "observations": [
+      {
+        "control_id": "GV1",
+        "level": 1,
+        "evidence_ref": "FIXTURE-B-GV1",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "GV2",
+        "level": 0,
+        "evidence_ref": "FIXTURE-B-GV2",
+        "evidence_note": "Authored software fixture at ordinal level 0; no real institutional evidence."
+      },
+      {
+        "control_id": "GV3",
+        "level": null,
+        "evidence_ref": null,
+        "evidence_note": "Fictional placeholder; no supporting records supplied."
+      },
+      {
+        "control_id": "ID1",
+        "level": 1,
+        "evidence_ref": "FIXTURE-B-ID1",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "ID2",
+        "level": 0,
+        "evidence_ref": "FIXTURE-B-ID2",
+        "evidence_note": "Authored software fixture at ordinal level 0; no real institutional evidence."
+      },
+      {
+        "control_id": "ID3",
+        "level": 1,
+        "evidence_ref": "FIXTURE-B-ID3",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "PR1",
+        "level": 2,
+        "evidence_ref": "FIXTURE-B-PR1",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "PR2",
+        "level": 2,
+        "evidence_ref": "FIXTURE-B-PR2",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "PR3",
+        "level": null,
+        "evidence_ref": null,
+        "evidence_note": "Fictional placeholder; no supporting records supplied."
+      },
+      {
+        "control_id": "DE1",
+        "level": 0,
+        "evidence_ref": "FIXTURE-B-DE1",
+        "evidence_note": "Authored software fixture at ordinal level 0; no real institutional evidence."
+      },
+      {
+        "control_id": "DE2",
+        "level": null,
+        "evidence_ref": null,
+        "evidence_note": "Fictional placeholder; no supporting records supplied."
+      },
+      {
+        "control_id": "DE3",
+        "level": 1,
+        "evidence_ref": "FIXTURE-B-DE3",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "RS1",
+        "level": 1,
+        "evidence_ref": "FIXTURE-B-RS1",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "RS2",
+        "level": 1,
+        "evidence_ref": "FIXTURE-B-RS2",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "RS3",
+        "level": 0,
+        "evidence_ref": "FIXTURE-B-RS3",
+        "evidence_note": "Authored software fixture at ordinal level 0; no real institutional evidence."
+      },
+      {
+        "control_id": "RC1",
+        "level": 0,
+        "evidence_ref": "FIXTURE-B-RC1",
+        "evidence_note": "Authored software fixture at ordinal level 0; no real institutional evidence."
+      },
+      {
+        "control_id": "RC2",
+        "level": 1,
+        "evidence_ref": "FIXTURE-B-RC2",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "RC3",
+        "level": null,
+        "evidence_ref": null,
+        "evidence_note": "Fictional placeholder; no supporting records supplied."
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "name": "Illustrative digital service provider",
+    "classification": "SYNTHETIC",
+    "observations": [
+      {
+        "control_id": "GV1",
+        "level": 3,
+        "evidence_ref": "FIXTURE-C-GV1",
+        "evidence_note": "Authored software fixture at ordinal level 3; no real institutional evidence."
+      },
+      {
+        "control_id": "GV2",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-GV2",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "GV3",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-GV3",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "ID1",
+        "level": 3,
+        "evidence_ref": "FIXTURE-C-ID1",
+        "evidence_note": "Authored software fixture at ordinal level 3; no real institutional evidence."
+      },
+      {
+        "control_id": "ID2",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-ID2",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "ID3",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-ID3",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "PR1",
+        "level": 3,
+        "evidence_ref": "FIXTURE-C-PR1",
+        "evidence_note": "Authored software fixture at ordinal level 3; no real institutional evidence."
+      },
+      {
+        "control_id": "PR2",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-PR2",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "PR3",
+        "level": 3,
+        "evidence_ref": "FIXTURE-C-PR3",
+        "evidence_note": "Authored software fixture at ordinal level 3; no real institutional evidence."
+      },
+      {
+        "control_id": "DE1",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-DE1",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "DE2",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-DE2",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "DE3",
+        "level": 1,
+        "evidence_ref": "FIXTURE-C-DE3",
+        "evidence_note": "Authored software fixture at ordinal level 1; no real institutional evidence."
+      },
+      {
+        "control_id": "RS1",
+        "level": 3,
+        "evidence_ref": "FIXTURE-C-RS1",
+        "evidence_note": "Authored software fixture at ordinal level 3; no real institutional evidence."
+      },
+      {
+        "control_id": "RS2",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-RS2",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "RS3",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-RS3",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "RC1",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-RC1",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "RC2",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-RC2",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      },
+      {
+        "control_id": "RC3",
+        "level": 2,
+        "evidence_ref": "FIXTURE-C-RC3",
+        "evidence_note": "Authored software fixture at ordinal level 2; no real institutional evidence."
+      }
+    ]
+  }
+]

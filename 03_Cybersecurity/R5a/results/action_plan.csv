@@ -1,0 +1,21 @@
+scenario,id,kind,person_days,owner,action
+A,DE1,Evidence collection,1,Security operations lead,Obtain and review authorized evidence; do not infer absence.
+A,GV3,Evidence collection,1,Legal / compliance lead,Obtain and review authorized evidence; do not infer absence.
+A,RC2,Evidence collection,1,Continuity lead,Obtain and review authorized evidence; do not infer absence.
+A,RS3,Gap remediation,5,Incident coordinator,Facilitate a tabletop exercise and track corrective actions.
+A,GV2,Gap remediation,5,Risk lead,Establish a risk register and supplier review with accountable owners.
+A,ID2,Gap remediation,5,Risk lead,Review service impacts and dependencies with service owners.
+A,PR1,Gap remediation,6,Identity administrator,Review access and verify approved MFA coverage on in-scope accounts.
+B,PR3,Evidence collection,1,IT operations lead,Obtain and review authorized evidence; do not infer absence.
+B,DE2,Evidence collection,1,Security operations lead,Obtain and review authorized evidence; do not infer absence.
+B,GV3,Evidence collection,1,Legal / compliance lead,Obtain and review authorized evidence; do not infer absence.
+B,RC3,Evidence collection,1,Programme manager,Obtain and review authorized evidence; do not infer absence.
+B,DE1,Gap remediation,5,Security operations lead,Define monitored systems and alert ownership; test approved alerts.
+B,GV2,Gap remediation,5,Risk lead,Establish a risk register and supplier review with accountable owners.
+B,ID2,Gap remediation,5,Risk lead,Review service impacts and dependencies with service owners.
+B,RS3,Gap remediation,5,Incident coordinator,Facilitate a tabletop exercise and track corrective actions.
+C,DE3,Gap remediation,3,Security coordinator,Agree approved information-sharing contacts and boundaries.
+C,DE1,Gap remediation,5,Security operations lead,Define monitored systems and alert ownership; test approved alerts.
+C,GV2,Gap remediation,5,Risk lead,Establish a risk register and supplier review with accountable owners.
+C,ID2,Gap remediation,5,Risk lead,Review service impacts and dependencies with service owners.
+C,RC1,Gap remediation,6,Continuity lead,Agree recovery objectives and run an authorized non-production restore test.

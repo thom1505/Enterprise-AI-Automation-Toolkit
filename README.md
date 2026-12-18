@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R4a-blue)
+![Research release](https://img.shields.io/badge/research_release-R5a-blue)
 ![Baseline tests](https://img.shields.io/badge/baseline_tests-4%2F4_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -73,6 +73,7 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 | R2c | [Neural retrieval](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/neural-study.html) | [Neural report](06_Research_Programme/results_R2c/REPORT.md) |
 | R3b | [Supervised workflows](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/workflow-lab.html) | [Workflow evidence](06_Research_Programme/R3b_Workflows/) |
 | R4a | [Caribbean inclusion](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/digital-inclusion.html) | [Baseline and toolkit](02_Digital_Inclusion/R4a/) |
+| R5a | [Cybersecurity programme](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/cybersecurity.html) | [Synthetic diagnostic and toolkit](03_Cybersecurity/R5a/) |
 
 The experiments differ in scope and evidence. R2c is a synthetic development benchmark, R3b is a scripted workflow demonstration, and R4a is descriptive public-data research using rounded observations. R3a grounded generation and R4b live acquisition remain outstanding.
 
