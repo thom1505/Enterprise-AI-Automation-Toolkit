@@ -1,0 +1,8 @@
+# Bridgewell review tooling (code-only branch)
+This branch provides a local, read-only review pipeline for the R8 base commit. It is not a new main-branch research release. It includes no new Pacific observations, results, private manuscript or dashboard output. The current project's earlier public research remains unchanged.
+
+The operator must have the original archived R8 Pacific evidence folder, a clean Windows checkout of R8 (0c0c26652629a1ba8c93019ad6484a7c27dc343e), and its existing review Python environment. No dependency or model download is performed by the wrapper. The user can pass -Repo, -Evidence and -Python explicitly. Automatic evidence discovery requires an exact known raw SHA-256 and exactly one matching archive.
+
+The pipeline executes the full R8.1 raw-data audit and computational replay, builds local R8.1 review documents, computes the combined exploratory R9 policy diagnostics, and recomputes the R9.2 Caribbean-only country-risk analysis. It writes only to a fresh research archive folder, never to the Git repository. Node DOM tests run if Node is available. The same-provider geographic holdout does not establish independent measurement, prospective validity or peer review. R9 policy scenarios and R9.2 country-risk analysis are exploratory and not adopted institutional loss functions.
+
+All Python components were tested on the verified Caribbean benchmark, or isolated unit/smoke fixtures where a real Pacific run is necessary. The full Windows workflow with the original Pacific archive remains unexecuted in the review environment. Upload the generated evidence ZIP for independent review before submitting or publishing amended results.
