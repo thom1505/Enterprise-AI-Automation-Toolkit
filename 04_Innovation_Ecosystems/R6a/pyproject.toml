@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "bridgewell-innovation"
+version = "0.6.0"
+description = "Evidence-aware innovation ecosystem research and synthetic decision support"
+requires-python = ">=3.11"
+dependencies = []
+[tool.setuptools.packages.find]
+include = ["bridgewell_innovation*"]

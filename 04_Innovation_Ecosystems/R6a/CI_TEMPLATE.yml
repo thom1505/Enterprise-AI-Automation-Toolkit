@@ -1,0 +1,31 @@
+# Optional future root .github/workflows/bridgewell-r6a.yml after owner review.
+name: Bridgewell R6a tests
+on:
+  push:
+    paths: ['04_Innovation_Ecosystems/R6a/**', 'docs/innovation-ecosystem.html']
+  pull_request:
+    paths: ['04_Innovation_Ecosystems/R6a/**', 'docs/innovation-ecosystem.html']
+jobs:
+  regression:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce model and verify tracked artifacts
+        working-directory: 04_Innovation_Ecosystems/R6a
+        shell: bash
+        run: |
+          python -B -m unittest discover -s tests -v
+          python -B run_study.py
+          python -B build_dashboard.py --output ../../docs/innovation-ecosystem.html
+          node test_dashboard.js ../../docs/innovation-ecosystem.html
+          node test_dashboard_ui.js ../../docs/innovation-ecosystem.html
+          git diff --exit-code

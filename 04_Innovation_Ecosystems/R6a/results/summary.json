@@ -1,0 +1,8585 @@
+{
+  "status": "PUBLIC_DESK_RESEARCH_PLUS_SYNTHETIC_EXERCISE",
+  "seed": 260618,
+  "rankings": [
+    {
+      "economy": "Jamaica",
+      "code": "JAM",
+      "year": 2026,
+      "overall": 87,
+      "input": 91,
+      "output": 88,
+      "region_rank": 9,
+      "denominator": 139,
+      "source": "https://www.wipo.int/edocs/gii-ranking/2026/jm.pdf#page=1",
+      "rank_difference": -3
+    },
+    {
+      "economy": "Barbados",
+      "code": "BRB",
+      "year": 2026,
+      "overall": 91,
+      "input": 85,
+      "output": 98,
+      "region_rank": 11,
+      "denominator": 139,
+      "source": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2026-en-global-innovation-index-2026.pdf#page=148",
+      "rank_difference": 13
+    },
+    {
+      "economy": "Dominican Republic",
+      "code": "DOM",
+      "year": 2026,
+      "overall": 99,
+      "input": 87,
+      "output": 110,
+      "region_rank": 12,
+      "denominator": 139,
+      "source": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2026-en-global-innovation-index-2026.pdf#page=176",
+      "rank_difference": 23
+    },
+    {
+      "economy": "Trinidad and Tobago",
+      "code": "TTO",
+      "year": 2026,
+      "overall": 107,
+      "input": 96,
+      "output": 121,
+      "region_rank": 15,
+      "denominator": 139,
+      "source": "https://www.wipo.int/edocs/gii-ranking/2026/tt.pdf#page=1",
+      "rank_difference": 25
+    }
+  ],
+  "stakeholders": [
+    {
+      "id": "PUB",
+      "group": "Public sector",
+      "name": "iGovTT",
+      "desk_evidence": "Government ICT implementation and support",
+      "source": "https://igovtt.tt/company-profile/",
+      "interview_focus": "Interoperability and digital service procurement",
+      "interview_status": "NOT_CONTACTED"
+    },
+    {
+      "id": "PRI",
+      "group": "Private sector",
+      "name": "Trinidad and Tobago Manufacturers' Association",
+      "desk_evidence": "Manufacturing representation and market development",
+      "source": "https://ttma.com/about-us",
+      "interview_focus": "Technology adoption and buyer demand",
+      "interview_status": "NOT_CONTACTED"
+    },
+    {
+      "id": "ACA",
+      "group": "Academia",
+      "name": "UWI St Augustine STACIE",
+      "desk_evidence": "Research commercialization and entrepreneurship support",
+      "source": "https://sta.uwi.edu/stacie/",
+      "interview_focus": "Research translation and industry partnerships",
+      "interview_status": "NOT_CONTACTED"
+    },
+    {
+      "id": "FIN",
+      "group": "Finance",
+      "name": "NEDCO",
+      "desk_evidence": "Business financing services for small enterprises",
+      "source": "https://nedco.gov.tt/web/nedco/apply-for-financing",
+      "interview_focus": "Financing barriers and referrals",
+      "interview_status": "NOT_CONTACTED"
+    },
+    {
+      "id": "ENT",
+      "group": "Entrepreneurs",
+      "name": "WiPay",
+      "desk_evidence": "Caribbean payment technology business founded in Trinidad and Tobago",
+      "source": "https://wipaycaribbean.com/company/about",
+      "interview_focus": "Scaling and merchant adoption",
+      "interview_status": "NOT_CONTACTED"
+    },
+    {
+      "id": "SUP",
+      "group": "Entrepreneurial support network",
+      "name": "CARIRI Centre for Enterprise Development",
+      "desk_evidence": "Innovation and enterprise development support",
+      "source": "https://www.cariri.com/our-history/",
+      "interview_focus": "Incubation and prototype support",
+      "interview_status": "NOT_CONTACTED"
+    }
+  ],
+  "profiles": {
+    "balanced": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "commercialisation": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      1
+    ],
+    "inclusive_delivery": [
+      1,
+      2,
+      2,
+      1,
+      1,
+      3,
+      1
+    ]
+  },
+  "dimensions": [
+    "strategy",
+    "infrastructure",
+    "talent",
+    "capital",
+    "markets",
+    "community",
+    "policy"
+  ],
+  "items": [
+    {
+      "id": "A",
+      "name": "Ecosystem coordination and baseline",
+      "cost": 12,
+      "days": 8,
+      "low": [
+        3,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "central": [
+        4,
+        1,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "requires": []
+    },
+    {
+      "id": "B",
+      "name": "Prototype and testing vouchers",
+      "cost": 30,
+      "days": 14,
+      "low": [
+        0,
+        3,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "central": [
+        0,
+        5,
+        3,
+        1,
+        2,
+        1,
+        0
+      ],
+      "requires": [
+        "A"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Industry research matching",
+      "cost": 20,
+      "days": 10,
+      "low": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        0,
+        0
+      ],
+      "central": [
+        1,
+        2,
+        3,
+        1,
+        5,
+        1,
+        0
+      ],
+      "requires": [
+        "A"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Founder finance-readiness clinic",
+      "cost": 16,
+      "days": 8,
+      "low": [
+        0,
+        0,
+        1,
+        3,
+        1,
+        1,
+        0
+      ],
+      "central": [
+        0,
+        0,
+        2,
+        5,
+        2,
+        2,
+        1
+      ],
+      "requires": [
+        "A"
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Accessible digital skills cohorts",
+      "cost": 22,
+      "days": 12,
+      "low": [
+        0,
+        1,
+        3,
+        0,
+        0,
+        3,
+        0
+      ],
+      "central": [
+        1,
+        2,
+        5,
+        0,
+        1,
+        5,
+        1
+      ],
+      "requires": []
+    },
+    {
+      "id": "F",
+      "name": "Regional buyer discovery",
+      "cost": 18,
+      "days": 9,
+      "low": [
+        0,
+        0,
+        1,
+        0,
+        3,
+        1,
+        0
+      ],
+      "central": [
+        1,
+        0,
+        2,
+        1,
+        5,
+        2,
+        0
+      ],
+      "requires": [
+        "C"
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Regulatory dialogue and sandbox design",
+      "cost": 14,
+      "days": 8,
+      "low": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3
+      ],
+      "central": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        1,
+        5
+      ],
+      "requires": [
+        "A"
+      ]
+    },
+    {
+      "id": "H",
+      "name": "Rural and Tobago outreach",
+      "cost": 15,
+      "days": 9,
+      "low": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        4,
+        0
+      ],
+      "central": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        5,
+        1
+      ],
+      "requires": [
+        "E"
+      ]
+    },
+    {
+      "id": "I",
+      "name": "Investment showcase",
+      "cost": 24,
+      "days": 10,
+      "low": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        0
+      ],
+      "central": [
+        1,
+        1,
+        1,
+        4,
+        5,
+        3,
+        0
+      ],
+      "requires": [
+        "D",
+        "C"
+      ]
+    },
+    {
+      "id": "J",
+      "name": "Technology adoption demonstrations",
+      "cost": 25,
+      "days": 12,
+      "low": [
+        0,
+        3,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "central": [
+        1,
+        5,
+        2,
+        1,
+        4,
+        2,
+        0
+      ],
+      "requires": [
+        "B"
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "ids": [],
+      "cost": 0,
+      "days": 0,
+      "low": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "central": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "ids": [
+        "A"
+      ],
+      "cost": 12,
+      "days": 8,
+      "low": [
+        3,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "central": [
+        4,
+        1,
+        2,
+        0,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "cost": 42,
+      "days": 22,
+      "low": [
+        3,
+        3,
+        3,
+        0,
+        1,
+        1,
+        1
+      ],
+      "central": [
+        4,
+        6,
+        5,
+        1,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C"
+      ],
+      "cost": 32,
+      "days": 18,
+      "low": [
+        3,
+        1,
+        3,
+        0,
+        3,
+        1,
+        1
+      ],
+      "central": [
+        5,
+        3,
+        5,
+        1,
+        6,
+        3,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "cost": 62,
+      "days": 32,
+      "low": [
+        3,
+        4,
+        5,
+        0,
+        4,
+        1,
+        1
+      ],
+      "central": [
+        5,
+        8,
+        8,
+        2,
+        8,
+        4,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "D"
+      ],
+      "cost": 28,
+      "days": 16,
+      "low": [
+        3,
+        0,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "central": [
+        4,
+        1,
+        4,
+        5,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D"
+      ],
+      "cost": 58,
+      "days": 30,
+      "low": [
+        3,
+        3,
+        4,
+        3,
+        2,
+        2,
+        1
+      ],
+      "central": [
+        4,
+        6,
+        7,
+        6,
+        5,
+        5,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D"
+      ],
+      "cost": 48,
+      "days": 26,
+      "low": [
+        3,
+        1,
+        4,
+        3,
+        4,
+        2,
+        1
+      ],
+      "central": [
+        5,
+        3,
+        7,
+        6,
+        8,
+        5,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "cost": 78,
+      "days": 40,
+      "low": [
+        3,
+        4,
+        6,
+        3,
+        5,
+        2,
+        1
+      ],
+      "central": [
+        5,
+        8,
+        10,
+        7,
+        10,
+        6,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "E"
+      ],
+      "cost": 22,
+      "days": 12,
+      "low": [
+        0,
+        1,
+        3,
+        0,
+        0,
+        3,
+        0
+      ],
+      "central": [
+        1,
+        2,
+        5,
+        0,
+        1,
+        5,
+        1
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "E"
+      ],
+      "cost": 34,
+      "days": 20,
+      "low": [
+        3,
+        1,
+        4,
+        0,
+        0,
+        4,
+        1
+      ],
+      "central": [
+        5,
+        3,
+        7,
+        0,
+        2,
+        7,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "E"
+      ],
+      "cost": 64,
+      "days": 34,
+      "low": [
+        3,
+        4,
+        6,
+        0,
+        1,
+        4,
+        1
+      ],
+      "central": [
+        5,
+        8,
+        10,
+        1,
+        4,
+        8,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "E"
+      ],
+      "cost": 54,
+      "days": 30,
+      "low": [
+        3,
+        2,
+        6,
+        0,
+        3,
+        4,
+        1
+      ],
+      "central": [
+        6,
+        5,
+        10,
+        1,
+        7,
+        8,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "cost": 84,
+      "days": 44,
+      "low": [
+        3,
+        5,
+        8,
+        0,
+        4,
+        4,
+        1
+      ],
+      "central": [
+        6,
+        10,
+        13,
+        2,
+        9,
+        9,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "D",
+        "E"
+      ],
+      "cost": 50,
+      "days": 28,
+      "low": [
+        3,
+        1,
+        5,
+        3,
+        1,
+        5,
+        1
+      ],
+      "central": [
+        5,
+        3,
+        9,
+        5,
+        4,
+        9,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "cost": 80,
+      "days": 42,
+      "low": [
+        3,
+        4,
+        7,
+        3,
+        2,
+        5,
+        1
+      ],
+      "central": [
+        5,
+        8,
+        12,
+        6,
+        6,
+        10,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "cost": 70,
+      "days": 38,
+      "low": [
+        3,
+        2,
+        7,
+        3,
+        4,
+        5,
+        1
+      ],
+      "central": [
+        6,
+        5,
+        12,
+        6,
+        9,
+        10,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "cost": 100,
+      "days": 52,
+      "low": [
+        3,
+        5,
+        9,
+        3,
+        5,
+        5,
+        1
+      ],
+      "central": [
+        6,
+        10,
+        15,
+        7,
+        11,
+        11,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "F"
+      ],
+      "cost": 50,
+      "days": 27,
+      "low": [
+        3,
+        1,
+        4,
+        0,
+        6,
+        2,
+        1
+      ],
+      "central": [
+        6,
+        3,
+        7,
+        2,
+        11,
+        5,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "F"
+      ],
+      "cost": 80,
+      "days": 41,
+      "low": [
+        3,
+        4,
+        6,
+        0,
+        7,
+        2,
+        1
+      ],
+      "central": [
+        6,
+        8,
+        10,
+        3,
+        13,
+        6,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ],
+      "cost": 66,
+      "days": 35,
+      "low": [
+        3,
+        1,
+        5,
+        3,
+        7,
+        3,
+        1
+      ],
+      "central": [
+        6,
+        3,
+        9,
+        7,
+        13,
+        7,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "cost": 96,
+      "days": 49,
+      "low": [
+        3,
+        4,
+        7,
+        3,
+        8,
+        3,
+        1
+      ],
+      "central": [
+        6,
+        8,
+        12,
+        8,
+        15,
+        8,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "cost": 72,
+      "days": 39,
+      "low": [
+        3,
+        2,
+        7,
+        0,
+        6,
+        5,
+        1
+      ],
+      "central": [
+        7,
+        5,
+        12,
+        2,
+        12,
+        10,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "cost": 102,
+      "days": 53,
+      "low": [
+        3,
+        5,
+        9,
+        0,
+        7,
+        5,
+        1
+      ],
+      "central": [
+        7,
+        10,
+        15,
+        3,
+        14,
+        11,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "cost": 88,
+      "days": 47,
+      "low": [
+        3,
+        2,
+        8,
+        3,
+        7,
+        6,
+        1
+      ],
+      "central": [
+        7,
+        5,
+        14,
+        7,
+        14,
+        12,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "cost": 118,
+      "days": 61,
+      "low": [
+        3,
+        5,
+        10,
+        3,
+        8,
+        6,
+        1
+      ],
+      "central": [
+        7,
+        10,
+        17,
+        8,
+        16,
+        13,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "G"
+      ],
+      "cost": 26,
+      "days": 16,
+      "low": [
+        4,
+        0,
+        1,
+        0,
+        1,
+        1,
+        4
+      ],
+      "central": [
+        6,
+        2,
+        2,
+        1,
+        3,
+        3,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "G"
+      ],
+      "cost": 56,
+      "days": 30,
+      "low": [
+        4,
+        3,
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      "central": [
+        6,
+        7,
+        5,
+        2,
+        5,
+        4,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "G"
+      ],
+      "cost": 46,
+      "days": 26,
+      "low": [
+        4,
+        1,
+        3,
+        0,
+        4,
+        1,
+        4
+      ],
+      "central": [
+        7,
+        4,
+        5,
+        2,
+        8,
+        4,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "G"
+      ],
+      "cost": 76,
+      "days": 40,
+      "low": [
+        4,
+        4,
+        5,
+        0,
+        5,
+        1,
+        4
+      ],
+      "central": [
+        7,
+        9,
+        8,
+        3,
+        10,
+        5,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ],
+      "cost": 42,
+      "days": 24,
+      "low": [
+        4,
+        0,
+        2,
+        3,
+        2,
+        2,
+        4
+      ],
+      "central": [
+        6,
+        2,
+        4,
+        6,
+        5,
+        5,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "G"
+      ],
+      "cost": 72,
+      "days": 38,
+      "low": [
+        4,
+        3,
+        4,
+        3,
+        3,
+        2,
+        4
+      ],
+      "central": [
+        6,
+        7,
+        7,
+        7,
+        7,
+        6,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "G"
+      ],
+      "cost": 62,
+      "days": 34,
+      "low": [
+        4,
+        1,
+        4,
+        3,
+        5,
+        2,
+        4
+      ],
+      "central": [
+        7,
+        4,
+        7,
+        7,
+        10,
+        6,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G"
+      ],
+      "cost": 92,
+      "days": 48,
+      "low": [
+        4,
+        4,
+        6,
+        3,
+        6,
+        2,
+        4
+      ],
+      "central": [
+        7,
+        9,
+        10,
+        8,
+        12,
+        7,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "E",
+        "G"
+      ],
+      "cost": 48,
+      "days": 28,
+      "low": [
+        4,
+        1,
+        4,
+        0,
+        1,
+        4,
+        4
+      ],
+      "central": [
+        7,
+        4,
+        7,
+        1,
+        4,
+        8,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "E",
+        "G"
+      ],
+      "cost": 78,
+      "days": 42,
+      "low": [
+        4,
+        4,
+        6,
+        0,
+        2,
+        4,
+        4
+      ],
+      "central": [
+        7,
+        9,
+        10,
+        2,
+        6,
+        9,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "G"
+      ],
+      "cost": 68,
+      "days": 38,
+      "low": [
+        4,
+        2,
+        6,
+        0,
+        4,
+        4,
+        4
+      ],
+      "central": [
+        8,
+        6,
+        10,
+        2,
+        9,
+        9,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "G"
+      ],
+      "cost": 98,
+      "days": 52,
+      "low": [
+        4,
+        5,
+        8,
+        0,
+        5,
+        4,
+        4
+      ],
+      "central": [
+        8,
+        11,
+        13,
+        3,
+        11,
+        10,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ],
+      "cost": 64,
+      "days": 36,
+      "low": [
+        4,
+        1,
+        5,
+        3,
+        2,
+        5,
+        4
+      ],
+      "central": [
+        7,
+        4,
+        9,
+        6,
+        6,
+        10,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "G"
+      ],
+      "cost": 94,
+      "days": 50,
+      "low": [
+        4,
+        4,
+        7,
+        3,
+        3,
+        5,
+        4
+      ],
+      "central": [
+        7,
+        9,
+        12,
+        7,
+        8,
+        11,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G"
+      ],
+      "cost": 84,
+      "days": 46,
+      "low": [
+        4,
+        2,
+        7,
+        3,
+        5,
+        5,
+        4
+      ],
+      "central": [
+        8,
+        6,
+        12,
+        7,
+        11,
+        11,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G"
+      ],
+      "cost": 114,
+      "days": 60,
+      "low": [
+        4,
+        5,
+        9,
+        3,
+        6,
+        5,
+        4
+      ],
+      "central": [
+        8,
+        11,
+        15,
+        8,
+        13,
+        12,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "F",
+        "G"
+      ],
+      "cost": 64,
+      "days": 35,
+      "low": [
+        4,
+        1,
+        4,
+        0,
+        7,
+        2,
+        4
+      ],
+      "central": [
+        8,
+        4,
+        7,
+        3,
+        13,
+        6,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "F",
+        "G"
+      ],
+      "cost": 94,
+      "days": 49,
+      "low": [
+        4,
+        4,
+        6,
+        0,
+        8,
+        2,
+        4
+      ],
+      "central": [
+        8,
+        9,
+        10,
+        4,
+        15,
+        7,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "cost": 80,
+      "days": 43,
+      "low": [
+        4,
+        1,
+        5,
+        3,
+        8,
+        3,
+        4
+      ],
+      "central": [
+        8,
+        4,
+        9,
+        8,
+        15,
+        8,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "cost": 110,
+      "days": 57,
+      "low": [
+        4,
+        4,
+        7,
+        3,
+        9,
+        3,
+        4
+      ],
+      "central": [
+        8,
+        9,
+        12,
+        9,
+        17,
+        9,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "F",
+        "G"
+      ],
+      "cost": 86,
+      "days": 47,
+      "low": [
+        4,
+        2,
+        7,
+        0,
+        7,
+        5,
+        4
+      ],
+      "central": [
+        9,
+        6,
+        12,
+        3,
+        14,
+        11,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "G"
+      ],
+      "cost": 116,
+      "days": 61,
+      "low": [
+        4,
+        5,
+        9,
+        0,
+        8,
+        5,
+        4
+      ],
+      "central": [
+        9,
+        11,
+        15,
+        4,
+        16,
+        12,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "cost": 102,
+      "days": 55,
+      "low": [
+        4,
+        2,
+        8,
+        3,
+        8,
+        6,
+        4
+      ],
+      "central": [
+        9,
+        6,
+        14,
+        8,
+        16,
+        13,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "cost": 132,
+      "days": 69,
+      "low": [
+        4,
+        5,
+        10,
+        3,
+        9,
+        6,
+        4
+      ],
+      "central": [
+        9,
+        11,
+        17,
+        9,
+        18,
+        14,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "E",
+        "H"
+      ],
+      "cost": 37,
+      "days": 21,
+      "low": [
+        0,
+        2,
+        4,
+        0,
+        0,
+        7,
+        0
+      ],
+      "central": [
+        2,
+        4,
+        7,
+        1,
+        2,
+        10,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ],
+      "cost": 49,
+      "days": 29,
+      "low": [
+        3,
+        2,
+        5,
+        0,
+        0,
+        8,
+        1
+      ],
+      "central": [
+        6,
+        5,
+        9,
+        1,
+        3,
+        12,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "E",
+        "H"
+      ],
+      "cost": 79,
+      "days": 43,
+      "low": [
+        3,
+        5,
+        7,
+        0,
+        1,
+        8,
+        1
+      ],
+      "central": [
+        6,
+        10,
+        12,
+        2,
+        5,
+        13,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ],
+      "cost": 69,
+      "days": 39,
+      "low": [
+        3,
+        3,
+        7,
+        0,
+        3,
+        8,
+        1
+      ],
+      "central": [
+        7,
+        7,
+        12,
+        2,
+        8,
+        13,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "H"
+      ],
+      "cost": 99,
+      "days": 53,
+      "low": [
+        3,
+        6,
+        9,
+        0,
+        4,
+        8,
+        1
+      ],
+      "central": [
+        7,
+        12,
+        15,
+        3,
+        10,
+        14,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "H"
+      ],
+      "cost": 65,
+      "days": 37,
+      "low": [
+        3,
+        2,
+        6,
+        3,
+        1,
+        9,
+        1
+      ],
+      "central": [
+        6,
+        5,
+        11,
+        6,
+        5,
+        14,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "H"
+      ],
+      "cost": 95,
+      "days": 51,
+      "low": [
+        3,
+        5,
+        8,
+        3,
+        2,
+        9,
+        1
+      ],
+      "central": [
+        6,
+        10,
+        14,
+        7,
+        7,
+        15,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "H"
+      ],
+      "cost": 85,
+      "days": 47,
+      "low": [
+        3,
+        3,
+        8,
+        3,
+        4,
+        9,
+        1
+      ],
+      "central": [
+        7,
+        7,
+        14,
+        7,
+        10,
+        15,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "H"
+      ],
+      "cost": 115,
+      "days": 61,
+      "low": [
+        3,
+        6,
+        10,
+        3,
+        5,
+        9,
+        1
+      ],
+      "central": [
+        7,
+        12,
+        17,
+        8,
+        12,
+        16,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "F",
+        "H"
+      ],
+      "cost": 87,
+      "days": 48,
+      "low": [
+        3,
+        3,
+        8,
+        0,
+        6,
+        9,
+        1
+      ],
+      "central": [
+        8,
+        7,
+        14,
+        3,
+        13,
+        15,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "H"
+      ],
+      "cost": 117,
+      "days": 62,
+      "low": [
+        3,
+        6,
+        10,
+        0,
+        7,
+        9,
+        1
+      ],
+      "central": [
+        8,
+        12,
+        17,
+        4,
+        15,
+        16,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H"
+      ],
+      "cost": 103,
+      "days": 56,
+      "low": [
+        3,
+        3,
+        9,
+        3,
+        7,
+        10,
+        1
+      ],
+      "central": [
+        8,
+        7,
+        16,
+        8,
+        15,
+        17,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H"
+      ],
+      "cost": 133,
+      "days": 70,
+      "low": [
+        3,
+        6,
+        11,
+        3,
+        8,
+        10,
+        1
+      ],
+      "central": [
+        8,
+        12,
+        19,
+        9,
+        17,
+        18,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "E",
+        "G",
+        "H"
+      ],
+      "cost": 63,
+      "days": 37,
+      "low": [
+        4,
+        2,
+        5,
+        0,
+        1,
+        8,
+        4
+      ],
+      "central": [
+        8,
+        6,
+        9,
+        2,
+        5,
+        13,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "E",
+        "G",
+        "H"
+      ],
+      "cost": 93,
+      "days": 51,
+      "low": [
+        4,
+        5,
+        7,
+        0,
+        2,
+        8,
+        4
+      ],
+      "central": [
+        8,
+        11,
+        12,
+        3,
+        7,
+        14,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "G",
+        "H"
+      ],
+      "cost": 83,
+      "days": 47,
+      "low": [
+        4,
+        3,
+        7,
+        0,
+        4,
+        8,
+        4
+      ],
+      "central": [
+        9,
+        8,
+        12,
+        3,
+        10,
+        14,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "G",
+        "H"
+      ],
+      "cost": 113,
+      "days": 61,
+      "low": [
+        4,
+        6,
+        9,
+        0,
+        5,
+        8,
+        4
+      ],
+      "central": [
+        9,
+        13,
+        15,
+        4,
+        12,
+        15,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G",
+        "H"
+      ],
+      "cost": 79,
+      "days": 45,
+      "low": [
+        4,
+        2,
+        6,
+        3,
+        2,
+        9,
+        4
+      ],
+      "central": [
+        8,
+        6,
+        11,
+        7,
+        7,
+        15,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "G",
+        "H"
+      ],
+      "cost": 109,
+      "days": 59,
+      "low": [
+        4,
+        5,
+        8,
+        3,
+        3,
+        9,
+        4
+      ],
+      "central": [
+        8,
+        11,
+        14,
+        8,
+        9,
+        16,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ],
+      "cost": 99,
+      "days": 55,
+      "low": [
+        4,
+        3,
+        8,
+        3,
+        5,
+        9,
+        4
+      ],
+      "central": [
+        9,
+        8,
+        14,
+        8,
+        12,
+        16,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ],
+      "cost": 129,
+      "days": 69,
+      "low": [
+        4,
+        6,
+        10,
+        3,
+        6,
+        9,
+        4
+      ],
+      "central": [
+        9,
+        13,
+        17,
+        9,
+        14,
+        17,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "cost": 101,
+      "days": 56,
+      "low": [
+        4,
+        3,
+        8,
+        0,
+        7,
+        9,
+        4
+      ],
+      "central": [
+        10,
+        8,
+        14,
+        4,
+        15,
+        16,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "cost": 131,
+      "days": 70,
+      "low": [
+        4,
+        6,
+        10,
+        0,
+        8,
+        9,
+        4
+      ],
+      "central": [
+        10,
+        13,
+        17,
+        5,
+        17,
+        17,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "cost": 117,
+      "days": 64,
+      "low": [
+        4,
+        3,
+        9,
+        3,
+        8,
+        10,
+        4
+      ],
+      "central": [
+        10,
+        8,
+        16,
+        9,
+        17,
+        18,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "cost": 147,
+      "days": 78,
+      "low": [
+        4,
+        6,
+        11,
+        3,
+        9,
+        10,
+        4
+      ],
+      "central": [
+        10,
+        13,
+        19,
+        10,
+        19,
+        19,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ],
+      "cost": 72,
+      "days": 36,
+      "low": [
+        3,
+        1,
+        4,
+        5,
+        6,
+        3,
+        1
+      ],
+      "central": [
+        6,
+        4,
+        8,
+        10,
+        13,
+        8,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "I"
+      ],
+      "cost": 102,
+      "days": 50,
+      "low": [
+        3,
+        4,
+        6,
+        5,
+        7,
+        3,
+        1
+      ],
+      "central": [
+        6,
+        9,
+        11,
+        11,
+        15,
+        9,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "I"
+      ],
+      "cost": 94,
+      "days": 48,
+      "low": [
+        3,
+        2,
+        7,
+        5,
+        6,
+        6,
+        1
+      ],
+      "central": [
+        7,
+        6,
+        13,
+        10,
+        14,
+        13,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "I"
+      ],
+      "cost": 124,
+      "days": 62,
+      "low": [
+        3,
+        5,
+        9,
+        5,
+        7,
+        6,
+        1
+      ],
+      "central": [
+        7,
+        11,
+        16,
+        11,
+        16,
+        14,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "I"
+      ],
+      "cost": 90,
+      "days": 45,
+      "low": [
+        3,
+        1,
+        5,
+        5,
+        9,
+        4,
+        1
+      ],
+      "central": [
+        7,
+        4,
+        10,
+        11,
+        18,
+        10,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "I"
+      ],
+      "cost": 120,
+      "days": 59,
+      "low": [
+        3,
+        4,
+        7,
+        5,
+        10,
+        4,
+        1
+      ],
+      "central": [
+        7,
+        9,
+        13,
+        12,
+        20,
+        11,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "I"
+      ],
+      "cost": 112,
+      "days": 57,
+      "low": [
+        3,
+        2,
+        8,
+        5,
+        9,
+        7,
+        1
+      ],
+      "central": [
+        8,
+        6,
+        15,
+        11,
+        19,
+        15,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "I"
+      ],
+      "cost": 142,
+      "days": 71,
+      "low": [
+        3,
+        5,
+        10,
+        5,
+        10,
+        7,
+        1
+      ],
+      "central": [
+        8,
+        11,
+        18,
+        12,
+        21,
+        16,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "G",
+        "I"
+      ],
+      "cost": 86,
+      "days": 44,
+      "low": [
+        4,
+        1,
+        4,
+        5,
+        7,
+        3,
+        4
+      ],
+      "central": [
+        8,
+        5,
+        8,
+        11,
+        15,
+        9,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "I"
+      ],
+      "cost": 116,
+      "days": 58,
+      "low": [
+        4,
+        4,
+        6,
+        5,
+        8,
+        3,
+        4
+      ],
+      "central": [
+        8,
+        10,
+        11,
+        12,
+        17,
+        10,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "I"
+      ],
+      "cost": 108,
+      "days": 56,
+      "low": [
+        4,
+        2,
+        7,
+        5,
+        7,
+        6,
+        4
+      ],
+      "central": [
+        9,
+        7,
+        13,
+        11,
+        16,
+        14,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G",
+        "I"
+      ],
+      "cost": 138,
+      "days": 70,
+      "low": [
+        4,
+        5,
+        9,
+        5,
+        8,
+        6,
+        4
+      ],
+      "central": [
+        9,
+        12,
+        16,
+        12,
+        18,
+        15,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "G",
+        "I"
+      ],
+      "cost": 104,
+      "days": 53,
+      "low": [
+        4,
+        1,
+        5,
+        5,
+        10,
+        4,
+        4
+      ],
+      "central": [
+        9,
+        5,
+        10,
+        12,
+        20,
+        11,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "I"
+      ],
+      "cost": 134,
+      "days": 67,
+      "low": [
+        4,
+        4,
+        7,
+        5,
+        11,
+        4,
+        4
+      ],
+      "central": [
+        9,
+        10,
+        13,
+        13,
+        22,
+        12,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "I"
+      ],
+      "cost": 126,
+      "days": 65,
+      "low": [
+        4,
+        2,
+        8,
+        5,
+        10,
+        7,
+        4
+      ],
+      "central": [
+        10,
+        7,
+        15,
+        12,
+        21,
+        16,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "I"
+      ],
+      "cost": 156,
+      "days": 79,
+      "low": [
+        4,
+        5,
+        10,
+        5,
+        11,
+        7,
+        4
+      ],
+      "central": [
+        10,
+        12,
+        18,
+        13,
+        23,
+        17,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I"
+      ],
+      "cost": 109,
+      "days": 57,
+      "low": [
+        3,
+        3,
+        8,
+        5,
+        6,
+        10,
+        1
+      ],
+      "central": [
+        8,
+        8,
+        15,
+        11,
+        15,
+        18,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I"
+      ],
+      "cost": 139,
+      "days": 71,
+      "low": [
+        3,
+        6,
+        10,
+        5,
+        7,
+        10,
+        1
+      ],
+      "central": [
+        8,
+        13,
+        18,
+        12,
+        17,
+        19,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H",
+        "I"
+      ],
+      "cost": 127,
+      "days": 66,
+      "low": [
+        3,
+        3,
+        9,
+        5,
+        9,
+        11,
+        1
+      ],
+      "central": [
+        9,
+        8,
+        17,
+        12,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H",
+        "I"
+      ],
+      "cost": 157,
+      "days": 80,
+      "low": [
+        3,
+        6,
+        11,
+        5,
+        10,
+        11,
+        1
+      ],
+      "central": [
+        9,
+        13,
+        20,
+        13,
+        22,
+        21,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H",
+        "I"
+      ],
+      "cost": 123,
+      "days": 65,
+      "low": [
+        4,
+        3,
+        8,
+        5,
+        7,
+        10,
+        4
+      ],
+      "central": [
+        10,
+        9,
+        15,
+        12,
+        17,
+        19,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H",
+        "I"
+      ],
+      "cost": 153,
+      "days": 79,
+      "low": [
+        4,
+        6,
+        10,
+        5,
+        8,
+        10,
+        4
+      ],
+      "central": [
+        10,
+        14,
+        18,
+        13,
+        19,
+        20,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "cost": 141,
+      "days": 74,
+      "low": [
+        4,
+        3,
+        9,
+        5,
+        10,
+        11,
+        4
+      ],
+      "central": [
+        11,
+        9,
+        17,
+        13,
+        22,
+        21,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "cost": 171,
+      "days": 88,
+      "low": [
+        4,
+        6,
+        11,
+        5,
+        11,
+        11,
+        4
+      ],
+      "central": [
+        11,
+        14,
+        20,
+        14,
+        24,
+        22,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "J"
+      ],
+      "cost": 67,
+      "days": 34,
+      "low": [
+        3,
+        6,
+        4,
+        0,
+        3,
+        2,
+        1
+      ],
+      "central": [
+        5,
+        11,
+        7,
+        2,
+        7,
+        5,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "J"
+      ],
+      "cost": 87,
+      "days": 44,
+      "low": [
+        3,
+        7,
+        6,
+        0,
+        6,
+        2,
+        1
+      ],
+      "central": [
+        6,
+        13,
+        10,
+        3,
+        12,
+        6,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "J"
+      ],
+      "cost": 83,
+      "days": 42,
+      "low": [
+        3,
+        6,
+        5,
+        3,
+        4,
+        3,
+        1
+      ],
+      "central": [
+        5,
+        11,
+        9,
+        7,
+        9,
+        7,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "J"
+      ],
+      "cost": 103,
+      "days": 52,
+      "low": [
+        3,
+        7,
+        7,
+        3,
+        7,
+        3,
+        1
+      ],
+      "central": [
+        6,
+        13,
+        12,
+        8,
+        14,
+        8,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "E",
+        "J"
+      ],
+      "cost": 89,
+      "days": 46,
+      "low": [
+        3,
+        7,
+        7,
+        0,
+        3,
+        5,
+        1
+      ],
+      "central": [
+        6,
+        13,
+        12,
+        2,
+        8,
+        10,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "J"
+      ],
+      "cost": 109,
+      "days": 56,
+      "low": [
+        3,
+        8,
+        9,
+        0,
+        6,
+        5,
+        1
+      ],
+      "central": [
+        7,
+        15,
+        15,
+        3,
+        13,
+        11,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "J"
+      ],
+      "cost": 105,
+      "days": 54,
+      "low": [
+        3,
+        7,
+        8,
+        3,
+        4,
+        6,
+        1
+      ],
+      "central": [
+        6,
+        13,
+        14,
+        7,
+        10,
+        12,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "J"
+      ],
+      "cost": 125,
+      "days": 64,
+      "low": [
+        3,
+        8,
+        10,
+        3,
+        7,
+        6,
+        1
+      ],
+      "central": [
+        7,
+        15,
+        17,
+        8,
+        15,
+        13,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "F",
+        "J"
+      ],
+      "cost": 105,
+      "days": 53,
+      "low": [
+        3,
+        7,
+        7,
+        0,
+        9,
+        3,
+        1
+      ],
+      "central": [
+        7,
+        13,
+        12,
+        4,
+        17,
+        8,
+        2
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "J"
+      ],
+      "cost": 121,
+      "days": 61,
+      "low": [
+        3,
+        7,
+        8,
+        3,
+        10,
+        4,
+        1
+      ],
+      "central": [
+        7,
+        13,
+        14,
+        9,
+        19,
+        10,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "J"
+      ],
+      "cost": 127,
+      "days": 65,
+      "low": [
+        3,
+        8,
+        10,
+        0,
+        9,
+        6,
+        1
+      ],
+      "central": [
+        8,
+        15,
+        17,
+        4,
+        18,
+        13,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "J"
+      ],
+      "cost": 143,
+      "days": 73,
+      "low": [
+        3,
+        8,
+        11,
+        3,
+        10,
+        7,
+        1
+      ],
+      "central": [
+        8,
+        15,
+        19,
+        9,
+        20,
+        15,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "G",
+        "J"
+      ],
+      "cost": 81,
+      "days": 42,
+      "low": [
+        4,
+        6,
+        4,
+        0,
+        4,
+        2,
+        4
+      ],
+      "central": [
+        7,
+        12,
+        7,
+        3,
+        9,
+        6,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "G",
+        "J"
+      ],
+      "cost": 101,
+      "days": 52,
+      "low": [
+        4,
+        7,
+        6,
+        0,
+        7,
+        2,
+        4
+      ],
+      "central": [
+        8,
+        14,
+        10,
+        4,
+        14,
+        7,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "G",
+        "J"
+      ],
+      "cost": 97,
+      "days": 50,
+      "low": [
+        4,
+        6,
+        5,
+        3,
+        5,
+        3,
+        4
+      ],
+      "central": [
+        7,
+        12,
+        9,
+        8,
+        11,
+        8,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "J"
+      ],
+      "cost": 117,
+      "days": 60,
+      "low": [
+        4,
+        7,
+        7,
+        3,
+        8,
+        3,
+        4
+      ],
+      "central": [
+        8,
+        14,
+        12,
+        9,
+        16,
+        9,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "E",
+        "G",
+        "J"
+      ],
+      "cost": 103,
+      "days": 54,
+      "low": [
+        4,
+        7,
+        7,
+        0,
+        4,
+        5,
+        4
+      ],
+      "central": [
+        8,
+        14,
+        12,
+        3,
+        10,
+        11,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "G",
+        "J"
+      ],
+      "cost": 123,
+      "days": 64,
+      "low": [
+        4,
+        8,
+        9,
+        0,
+        7,
+        5,
+        4
+      ],
+      "central": [
+        9,
+        16,
+        15,
+        4,
+        15,
+        12,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "G",
+        "J"
+      ],
+      "cost": 119,
+      "days": 62,
+      "low": [
+        4,
+        7,
+        8,
+        3,
+        5,
+        6,
+        4
+      ],
+      "central": [
+        8,
+        14,
+        14,
+        8,
+        12,
+        13,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G",
+        "J"
+      ],
+      "cost": 139,
+      "days": 72,
+      "low": [
+        4,
+        8,
+        10,
+        3,
+        8,
+        6,
+        4
+      ],
+      "central": [
+        9,
+        16,
+        17,
+        9,
+        17,
+        14,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "F",
+        "G",
+        "J"
+      ],
+      "cost": 119,
+      "days": 61,
+      "low": [
+        4,
+        7,
+        7,
+        0,
+        10,
+        3,
+        4
+      ],
+      "central": [
+        9,
+        14,
+        12,
+        5,
+        19,
+        9,
+        7
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "J"
+      ],
+      "cost": 135,
+      "days": 69,
+      "low": [
+        4,
+        7,
+        8,
+        3,
+        11,
+        4,
+        4
+      ],
+      "central": [
+        9,
+        14,
+        14,
+        10,
+        21,
+        11,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "G",
+        "J"
+      ],
+      "cost": 141,
+      "days": 73,
+      "low": [
+        4,
+        8,
+        10,
+        0,
+        10,
+        6,
+        4
+      ],
+      "central": [
+        10,
+        16,
+        17,
+        5,
+        20,
+        14,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "J"
+      ],
+      "cost": 157,
+      "days": 81,
+      "low": [
+        4,
+        8,
+        11,
+        3,
+        11,
+        7,
+        4
+      ],
+      "central": [
+        10,
+        16,
+        19,
+        10,
+        22,
+        16,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "E",
+        "H",
+        "J"
+      ],
+      "cost": 104,
+      "days": 55,
+      "low": [
+        3,
+        8,
+        8,
+        0,
+        3,
+        9,
+        1
+      ],
+      "central": [
+        7,
+        15,
+        14,
+        3,
+        9,
+        15,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "H",
+        "J"
+      ],
+      "cost": 124,
+      "days": 65,
+      "low": [
+        3,
+        9,
+        10,
+        0,
+        6,
+        9,
+        1
+      ],
+      "central": [
+        8,
+        17,
+        17,
+        4,
+        14,
+        16,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "H",
+        "J"
+      ],
+      "cost": 120,
+      "days": 63,
+      "low": [
+        3,
+        8,
+        9,
+        3,
+        4,
+        10,
+        1
+      ],
+      "central": [
+        7,
+        15,
+        16,
+        8,
+        11,
+        17,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "H",
+        "J"
+      ],
+      "cost": 140,
+      "days": 73,
+      "low": [
+        3,
+        9,
+        11,
+        3,
+        7,
+        10,
+        1
+      ],
+      "central": [
+        8,
+        17,
+        19,
+        9,
+        16,
+        18,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "H",
+        "J"
+      ],
+      "cost": 142,
+      "days": 74,
+      "low": [
+        3,
+        9,
+        11,
+        0,
+        9,
+        10,
+        1
+      ],
+      "central": [
+        9,
+        17,
+        19,
+        5,
+        19,
+        18,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H",
+        "J"
+      ],
+      "cost": 158,
+      "days": 82,
+      "low": [
+        3,
+        9,
+        12,
+        3,
+        10,
+        11,
+        1
+      ],
+      "central": [
+        9,
+        17,
+        21,
+        10,
+        21,
+        20,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "E",
+        "G",
+        "H",
+        "J"
+      ],
+      "cost": 118,
+      "days": 63,
+      "low": [
+        4,
+        8,
+        8,
+        0,
+        4,
+        9,
+        4
+      ],
+      "central": [
+        9,
+        16,
+        14,
+        4,
+        11,
+        16,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "G",
+        "H",
+        "J"
+      ],
+      "cost": 138,
+      "days": 73,
+      "low": [
+        4,
+        9,
+        10,
+        0,
+        7,
+        9,
+        4
+      ],
+      "central": [
+        10,
+        18,
+        17,
+        5,
+        16,
+        17,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "G",
+        "H",
+        "J"
+      ],
+      "cost": 134,
+      "days": 71,
+      "low": [
+        4,
+        8,
+        9,
+        3,
+        5,
+        10,
+        4
+      ],
+      "central": [
+        9,
+        16,
+        16,
+        9,
+        13,
+        18,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H",
+        "J"
+      ],
+      "cost": 154,
+      "days": 81,
+      "low": [
+        4,
+        9,
+        11,
+        3,
+        8,
+        10,
+        4
+      ],
+      "central": [
+        10,
+        18,
+        19,
+        10,
+        18,
+        19,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "G",
+        "H",
+        "J"
+      ],
+      "cost": 156,
+      "days": 82,
+      "low": [
+        4,
+        9,
+        11,
+        0,
+        10,
+        10,
+        4
+      ],
+      "central": [
+        11,
+        18,
+        19,
+        6,
+        21,
+        19,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "J"
+      ],
+      "cost": 172,
+      "days": 90,
+      "low": [
+        4,
+        9,
+        12,
+        3,
+        11,
+        11,
+        4
+      ],
+      "central": [
+        11,
+        18,
+        21,
+        11,
+        23,
+        21,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "I",
+        "J"
+      ],
+      "cost": 127,
+      "days": 62,
+      "low": [
+        3,
+        7,
+        7,
+        5,
+        9,
+        4,
+        1
+      ],
+      "central": [
+        7,
+        14,
+        13,
+        12,
+        19,
+        11,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "I",
+        "J"
+      ],
+      "cost": 149,
+      "days": 74,
+      "low": [
+        3,
+        8,
+        10,
+        5,
+        9,
+        7,
+        1
+      ],
+      "central": [
+        8,
+        16,
+        18,
+        12,
+        20,
+        16,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "I",
+        "J"
+      ],
+      "cost": 145,
+      "days": 71,
+      "low": [
+        3,
+        7,
+        8,
+        5,
+        12,
+        5,
+        1
+      ],
+      "central": [
+        8,
+        14,
+        15,
+        13,
+        24,
+        13,
+        3
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "I",
+        "J"
+      ],
+      "cost": 167,
+      "days": 83,
+      "low": [
+        3,
+        8,
+        11,
+        5,
+        12,
+        8,
+        1
+      ],
+      "central": [
+        9,
+        16,
+        20,
+        13,
+        25,
+        18,
+        4
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "I",
+        "J"
+      ],
+      "cost": 141,
+      "days": 70,
+      "low": [
+        4,
+        7,
+        7,
+        5,
+        10,
+        4,
+        4
+      ],
+      "central": [
+        9,
+        15,
+        13,
+        13,
+        21,
+        12,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G",
+        "I",
+        "J"
+      ],
+      "cost": 163,
+      "days": 82,
+      "low": [
+        4,
+        8,
+        10,
+        5,
+        10,
+        7,
+        4
+      ],
+      "central": [
+        10,
+        17,
+        18,
+        13,
+        22,
+        17,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "I",
+        "J"
+      ],
+      "cost": 159,
+      "days": 79,
+      "low": [
+        4,
+        7,
+        8,
+        5,
+        13,
+        5,
+        4
+      ],
+      "central": [
+        10,
+        15,
+        15,
+        14,
+        26,
+        14,
+        8
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "I",
+        "J"
+      ],
+      "cost": 181,
+      "days": 91,
+      "low": [
+        4,
+        8,
+        11,
+        5,
+        13,
+        8,
+        4
+      ],
+      "central": [
+        11,
+        17,
+        20,
+        14,
+        27,
+        19,
+        9
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I",
+        "J"
+      ],
+      "cost": 164,
+      "days": 83,
+      "low": [
+        3,
+        9,
+        11,
+        5,
+        9,
+        11,
+        1
+      ],
+      "central": [
+        9,
+        18,
+        20,
+        13,
+        21,
+        21,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H",
+        "I",
+        "J"
+      ],
+      "cost": 182,
+      "days": 92,
+      "low": [
+        3,
+        9,
+        12,
+        5,
+        12,
+        12,
+        1
+      ],
+      "central": [
+        10,
+        18,
+        22,
+        14,
+        26,
+        23,
+        5
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "cost": 178,
+      "days": 91,
+      "low": [
+        4,
+        9,
+        11,
+        5,
+        10,
+        11,
+        4
+      ],
+      "central": [
+        11,
+        19,
+        20,
+        14,
+        23,
+        22,
+        10
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "cost": 196,
+      "days": 100,
+      "low": [
+        4,
+        9,
+        12,
+        5,
+        13,
+        12,
+        4
+      ],
+      "central": [
+        12,
+        19,
+        22,
+        15,
+        28,
+        24,
+        10
+      ]
+    }
+  ],
+  "statistics": {
+    "trials": 1000,
+    "exact_feasible": 907,
+    "exact_infeasible": 93,
+    "greedy_feasible": 755,
+    "recovered_by_exact": 152,
+    "both_improved": 339,
+    "both_tied": 416,
+    "both_lower": 0,
+    "mean_gain_both": 1.9947,
+    "max_gain_both": 29,
+    "robust_strict_gain_vs_central": 349,
+    "oracle_checks": 100
+  },
+  "default": {
+    "ids": [
+      "A",
+      "D",
+      "E",
+      "G"
+    ],
+    "cost": 64,
+    "days": 36,
+    "low": [
+      4,
+      1,
+      5,
+      3,
+      2,
+      5,
+      4
+    ],
+    "central": [
+      7,
+      4,
+      9,
+      6,
+      6,
+      10,
+      9
+    ]
+  },
+  "parity_vectors": [
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 0,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 40,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 70,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 100,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "balanced",
+      "budget": 140,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 0,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 40,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 70,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 100,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "G",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "F",
+        "G",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "I"
+      ]
+    },
+    {
+      "profile": "commercialisation",
+      "budget": 140,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "I"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 0,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 40,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 70,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 100,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 0,
+      "floor": 0,
+      "objective": "low",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 0,
+      "floor": 0,
+      "objective": "central",
+      "ids": []
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 0,
+      "floor": 3,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 0,
+      "floor": 3,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 0,
+      "floor": 6,
+      "objective": "low",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 0,
+      "floor": 6,
+      "objective": "central",
+      "ids": null
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 24,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 24,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 24,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 24,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 24,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 24,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 36,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 36,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 36,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 36,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "D",
+        "E",
+        "G"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 36,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 36,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "E",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 60,
+      "floor": 0,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 60,
+      "floor": 0,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 60,
+      "floor": 3,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 60,
+      "floor": 3,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 60,
+      "floor": 6,
+      "objective": "low",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H"
+      ]
+    },
+    {
+      "profile": "inclusive_delivery",
+      "budget": 140,
+      "days": 60,
+      "floor": 6,
+      "objective": "central",
+      "ids": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "H",
+        "I"
+      ]
+    }
+  ]
+}

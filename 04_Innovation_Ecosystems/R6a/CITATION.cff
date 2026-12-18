@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If using this exploratory software, cite this version and the source data. Confirm individual authorship before manuscript submission."
+title: "Bridgewell Innovation: Evidence-aware ecosystem research and synthetic portfolio planning"
+type: software
+authors:
+  - name: "Bridgewell Advisory Ltd."
+version: "0.6.0"
+date-released: "2026-12-18"
+repository-code: "https://github.com/thom1505/Enterprise-AI-Automation-Toolkit"

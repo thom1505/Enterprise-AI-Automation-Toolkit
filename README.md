@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R5d-blue)
+![Research release](https://img.shields.io/badge/research_release-R6a-blue)
 ![Baseline tests](https://img.shields.io/badge/baseline_tests-4%2F4_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -77,6 +77,7 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 | R5b | [Stress-tested cybersecurity planner](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/cybersecurity-stress.html) | [Stress test and optimization](03_Cybersecurity/R5b/results/REPORT.md) |
 | R5c | [Constraint-aware delivery planner](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/cybersecurity-delivery.html) | [Robust planning stress test](03_Cybersecurity/R5c/results/REPORT.md) |
 | R5d | [Calendar-based programme scheduling](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/cybersecurity-schedule.html) | [Scheduling and stress-test evidence](03_Cybersecurity/R5d/results/REPORT.md) |
+| R6a | [Innovation ecosystem intelligence](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/innovation-ecosystem.html) | [Evidence, source and working manuscript](04_Innovation_Ecosystems/R6a/) |
 
 The experiments differ in scope and evidence. R2c is a synthetic development benchmark, R3b is a scripted workflow demonstration, and R4a is descriptive public-data research using rounded observations. R3a grounded generation and R4b live acquisition remain outstanding.
 
@@ -209,7 +210,7 @@ flowchart TD
 | [A. Enterprise AI](01_Enterprise_AI/) | Generative AI, agents, knowledge retrieval and workflow automation | R2c neural retrieval and R3b deterministic supervised workflow published; grounded generation pending |
 | [B. Digital Inclusion](02_Digital_Inclusion/) | Digital accessibility, connectivity, skills and spatial analytics | R4a descriptive national baseline and proposed toolkit published; full-precision acquisition pending |
 | [C. Cybersecurity](03_Cybersecurity/) | Defensive security, governance and capacity development | Synthetic capacity calculator and workflow demo; real programme validation pending |
-| [D. Innovation Ecosystems](04_Innovation_Ecosystems/) | Stakeholder networks, innovation indicators and policy analysis | Synthetic network calculator and workflow demo; real ecosystem validation pending |
+| [D. Innovation Ecosystems](04_Innovation_Ecosystems/) | Stakeholder networks, innovation indicators and policy analysis | R6a public-data profile, stakeholder register and synthetic portfolio model; field validation pending |
 | [Shared Infrastructure](05_Shared_Infrastructure/) | APIs, databases, auditability, governance and evaluation | Planned expansion |
 
 ## Research Objectives
@@ -233,7 +234,7 @@ flowchart TD
 | v0.4 | Agentic AI and institutional automation | R3b deterministic supervised workflows published; model-based planning pending |
 | v0.5 | Digital inclusion analytics | R4a baseline and consultancy toolkit published; R4b data acquisition pending |
 | v0.6 | Cybersecurity capacity development | Planned |
-| v0.7 | Innovation ecosystem analytics | Planned |
+| R6a | Innovation ecosystem analytics | Exploratory prototype; independent field validation pending |
 | v0.8 | Integrated API and dashboard | Planned |
 | v0.9 | Security and accessibility evaluation | Planned |
 | v1.0 | Integrated evaluated research demonstrator | Planned |
@@ -375,3 +376,9 @@ Independent assessment using rounded public World Bank WDI observations sourced 
 [Digital inclusion laboratory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/digital-inclusion.html) | [Research methods and results](02_Digital_Inclusion/R4a/) | [Proposed consultancy toolkit](02_Digital_Inclusion/R4a/CONSULTANCY_TOOLKIT.md)
 
 The frozen dataset is a rounded public-table transcription. Full-precision API execution, independent review, field consultation, accessibility testing with users and impact evaluation remain outstanding.
+
+### Research software and manuscript
+
+- [R6a Python API and reproducibility guide](04_Innovation_Ecosystems/R6a/README.md)
+- [R6a working paper draft](04_Innovation_Ecosystems/R6a/PAPER_DRAFT.md) — not peer reviewed
+- [R6a consultancy delivery toolkit](04_Innovation_Ecosystems/R6a/CONSULTANCY_TOOLKIT.md)
