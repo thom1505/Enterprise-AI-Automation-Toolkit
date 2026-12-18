@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "mode": "Node VM; simulated DOM (no real browser or accessibility certification)",
+  "risk_weight_scenarios": 202,
+  "risk_score_rows": 2222,
+  "method_band_filter_combinations": 22,
+  "stable_label_markup": true,
+  "dynamic_aria_valuetext": true
+}

@@ -1,0 +1,21 @@
+test_bad_value (test_audit_r10.R10Tests.test_bad_value) ... ok
+test_baseline_shift (test_audit_r10.R10Tests.test_baseline_shift) ... ok
+test_changed_actual (test_audit_r10.R10Tests.test_changed_actual) ... ok
+test_changed_error (test_audit_r10.R10Tests.test_changed_error) ... ok
+test_duplicate_policy_keys (test_audit_r10.R10Tests.test_duplicate_policy_keys) ... ok
+test_duplicate_prediction (test_audit_r10.R10Tests.test_duplicate_prediction) ... ok
+test_full_audit (test_audit_r10.R10Tests.test_full_audit) ... ok
+test_missing_lag_excludes (test_audit_r10.R10Tests.test_missing_lag_excludes) ... ok
+test_missing_prediction (test_audit_r10.R10Tests.test_missing_prediction) ... ok
+test_nonfinite_comparison_fails (test_audit_r10.R10Tests.test_nonfinite_comparison_fails) ... ok
+test_regret_endpoint_theorem (test_audit_r10.R10Tests.test_regret_endpoint_theorem) ... ok
+test_tampered_file (test_audit_r10.R10Tests.test_tampered_file) ... ok
+test_tampered_manifest (test_audit_r10.R10Tests.test_tampered_manifest) ... ok
+test_threshold_equality (test_audit_r10.R10Tests.test_threshold_equality) ... ok
+test_threshold_undefined_denominator (test_audit_r10.R10Tests.test_threshold_undefined_denominator) ... ok
+test_zero_is_observation (test_audit_r10.R10Tests.test_zero_is_observation) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.290s
+
+OK

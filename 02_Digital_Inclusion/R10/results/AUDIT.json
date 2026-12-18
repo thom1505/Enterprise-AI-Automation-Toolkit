@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "source_commit": "3a86bbcb593dd27b56d5fcfff112bfbbb0a3d607",
+  "scope": "Saved prediction, raw target, selected baseline and policy-table reconstruction; no model refit or human review.",
+  "manifest_files_verified": 10,
+  "raw_cells": {
+    "caribbean": 350,
+    "pacific": 325
+  },
+  "prediction_records": 3344,
+  "eligible_country_years": {
+    "caribbean": 117,
+    "pacific": 70
+  },
+  "metrics_rows": 33,
+  "coverage_rows": 243,
+  "asymmetric_rows": 165,
+  "exceedance_rows": 132,
+  "threshold_rows": 99,
+  "cluster_omission_rows": 65,
+  "country_weight_rows": 22,
+  "prior_band_rows": 66,
+  "country_scenario_rows": 110,
+  "regret_rows": 22,
+  "absolute_tolerance": 1e-08,
+  "independent_human_review": false,
+  "prospective_validation": false
+}

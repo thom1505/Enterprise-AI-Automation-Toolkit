@@ -21,8 +21,8 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R7a-blue)
-![Baseline tests](https://img.shields.io/badge/baseline_tests-4%2F4_passed-green)
+![Research release](https://img.shields.io/badge/research_release-R10-blue)
+![R10 audit tests](https://img.shields.io/badge/R10_audit_tests-16%2F16_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
 
@@ -63,6 +63,15 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 - [WNTR hydraulic design-verification extension](https://github.com/USEPA/WNTR/pull/578) — externally reviewed contribution merged 11 November 2026.
 - [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
 - [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
+
+### R10 — Integrated conference review and decision robustness
+
+- [Integrated R10 research manuscript](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r10/research-paper.html) — consolidates the forecasting, policy-loss and Caribbean country-risk evidence.
+- [R10 reproducibility audit](02_Digital_Inclusion/R10/results/AUDIT.json) — verifies the ten original output-file hashes and both frozen source hashes; reconstructs saved forecasts' target/error arithmetic and the core diagnostic tables. Sixteen regression tests passed.
+- [Decision regret scenario explorer](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r9-2/dashboard.html) — updated keyboard-accessible slider label and current value, descriptive maximum-regret comparison, and responsive table regions; Node simulation checked 202 weight/design scenarios.
+- [Independent review protocol](02_Digital_Inclusion/R10/REVIEW_PROTOCOL.md) and [proposed prospective plan](02_Digital_Inclusion/R10/PROSPECTIVE_PLAN.md).
+
+All results remain exploratory. The R10 audit is a separate implementation by the same project, not independent peer review or validated field deployment. The R8.1 PDF remains an archived revision; the integrated R10 manuscript is HTML.
 
 ### Published research laboratories
 
