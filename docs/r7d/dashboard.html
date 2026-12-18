@@ -421,4 +421,90 @@ function render(){
 
 render();
 </script>
+
+<!-- BRIDGEWELL-COUNTRY-LABELS-V1 -->
+
+<style>
+select.bridgewell-country-select {
+    min-width: 230px;
+    max-width: 100%;
+    width: 100%;
+    font-size: 0.95rem;
+    padding-right: 30px;
+}
+
+@media (max-width: 600px) {
+    select.bridgewell-country-select {
+        min-width: 0;
+        width: 100%;
+    }
+}
+</style>
+
+<script>
+(function () {
+    "use strict";
+
+    const countryNames = {"ATG": "Antigua and Barbuda", "BHS": "The Bahamas", "BRB": "Barbados", "BLZ": "Belize", "DMA": "Dominica", "GRD": "Grenada", "GUY": "Guyana", "HTI": "Haiti", "JAM": "Jamaica", "KNA": "Saint Kitts and Nevis", "LCA": "Saint Lucia", "VCT": "Saint Vincent and the Grenadines", "SUR": "Suriname", "TTO": "Trinidad and Tobago"};
+
+    function updateCountryLabels() {
+
+        document.querySelectorAll("select").forEach(select => {
+
+            let matched = false;
+
+            Array.from(select.options).forEach(option => {
+
+                const code = option.value;
+
+                if (Object.prototype.hasOwnProperty.call(
+                    countryNames, code
+                )) {
+
+                    const label =
+                        countryNames[code] + " (" + code + ")";
+
+                    if (option.textContent !== label) {
+                        option.textContent = label;
+                    }
+
+                    matched = true;
+                }
+            });
+
+            if (matched) {
+                select.classList.add(
+                    "bridgewell-country-select"
+                );
+            }
+        });
+    }
+
+    function initialise() {
+
+        updateCountryLabels();
+
+        const observer = new MutationObserver(
+            updateCountryLabels
+        );
+
+        document.querySelectorAll("select").forEach(select => {
+            observer.observe(select, {
+                childList: true,
+                subtree: true
+            });
+        });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener(
+            "DOMContentLoaded", initialise
+        );
+    } else {
+        initialise();
+    }
+
+})();
+</script>
+
 </body></html>
