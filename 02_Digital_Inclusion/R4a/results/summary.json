@@ -1,0 +1,56 @@
+{
+  "phase": "R4a",
+  "year": 2024,
+  "cohort_size": 14,
+  "included": 13,
+  "coverage_pct": 92.857,
+  "excluded": [
+    {
+      "iso3": "SUR",
+      "country": "Suriname",
+      "year": 2023,
+      "internet_use_pct": 87
+    }
+  ],
+  "mean_pct": 76.231,
+  "median_pct": 77,
+  "minimum_pct": 48,
+  "maximum_pct": 92,
+  "range_pp": 44,
+  "targets": [
+    {
+      "target_pct": 70,
+      "below": 2,
+      "at_or_above": 11,
+      "mean_shortfall_pp": 1.846
+    },
+    {
+      "target_pct": 80,
+      "below": 7,
+      "at_or_above": 6,
+      "mean_shortfall_pp": 6
+    },
+    {
+      "target_pct": 90,
+      "below": 11,
+      "at_or_above": 2,
+      "mean_shortfall_pp": 13.923
+    },
+    {
+      "target_pct": 95,
+      "below": 13,
+      "at_or_above": 0,
+      "mean_shortfall_pp": 18.769
+    }
+  ],
+  "weighting": "unweighted country-level descriptive summary",
+  "data_precision": "whole percentage points as displayed; no uncertainty bounds",
+  "limitations": [
+    "Not population-weighted",
+    "No subgroup or UMC multidimensional measurements",
+    "No causal inference or policy effectiveness claims",
+    "No missing value imputation",
+    "Selected geography excludes Montserrat and associate members"
+  ],
+  "snapshot_sha256_normalized_lf": "18881750740e7bdd302295f9d78b10fe82999dda0da35fcadb75afdcecc68fb5"
+}

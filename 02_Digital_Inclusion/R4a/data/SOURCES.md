@@ -1,0 +1,11 @@
+# Data provenance
+Snapshot retrieved/recorded 17 December 2026 (Trinidad and Tobago date); NOT a contemporaneous measurement of 2026 conditions.
+
+- World Bank, World Development Indicators, IT.NET.USER.ZS, [Individuals using the Internet (% of population), Latin America & Caribbean](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ZJ). Primary data provider: ITU World Telecommunication/ICT Indicators Database. Licence displayed: CC BY 4.0. The 14 rows were manually transcribed from the page's latest available year and rounded whole-percent values, not extracted from the full-precision API. Country names normalized; ISO3 keys added. No interpolations or invented observations.
+- [CARICOM member/associate member listing](https://caricom.org/member-states-and-associate-members/). Scope: fourteen sovereign full members, excluding Montserrat (a non-sovereign full member) and associate members; not all Caribbean economies.
+- [ITU Universal and Meaningful Connectivity (UMC)](https://www.itu.int/itu-d/sites/projectumc/aboutumc/). Six dimensions: connection quality, availability, affordability, devices, skills and security. Internet use is an uptake indicator, not a valid substitute for the six dimensions or their disaggregation.
+- [ITU Digital Inclusion Consultant roster, vacancy 2360](https://jobs.itu.int/job/Home-Based-Roster-Digital-Inclusion-Consultant/1356218155/). Used to align deliverables; no ITU affiliation or endorsement.
+- [World Bank API documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures).
+- Optional refresh indicators: [female internet use](https://data.worldbank.org/indicator/IT.NET.USER.FE.ZS), [male internet use](https://data.worldbank.org/indicator/IT.NET.USER.MA.ZS), [fixed broadband subscriptions per 100](https://data.worldbank.org/indicator/IT.NET.BBND.P2). ITU provider, CC BY 4.0 as displayed. These indicators are not populated in the offline snapshot; collect_wdi.py is an optional live acquisition utility.
+
+The regional display was consulted via a web retrieval tool; no raw API response was accessible in this execution environment. R4a must therefore be described as a rounded public-table transcription, not a full WDI extraction. A future exact API acquisition may revise both years and values. The snapshot never gets silently overwritten.

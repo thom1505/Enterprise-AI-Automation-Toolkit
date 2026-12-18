@@ -1,0 +1,11 @@
+# R4a research protocol and R4b gate
+
+**Exploratory research question:** How does observed national internet-use variation and sensitivity to illustrative uptake thresholds inform evidence collection for inclusive digital transformation in selected Caribbean countries?
+
+Unit: sovereign CARICOM full member, not persons. Selection justified by governance context and scope; Montserrat and associate members excluded. Reference year 2024 was chosen because thirteen observed latest rows are from 2024; this is retrospective, not a pre-registered confirmatory experiment. Suriname retained in raw table with 2023 year, excluded from common-year summaries. Use equal country weights, clear precision and no imputation. Primary descriptive measures: coverage, median, arithmetic mean, extrema and range. Scenario thresholds 70/80/90/95 are illustrative, not derived from ITU targets or optimized after results. No inferential significance tests or causal/regression claims in R4a.
+
+Definition: mean shortfall is average of max(0,target – observed) over all common-year observed countries. Below target uses strict inequality. Threshold sensitivity reflects a planning assumption, not measured uncertainty. The rounded source means a country near a target may be sensitive to underlying precision.
+
+R4b: record exact WDI API outputs and update dates for all planned country/indicator/year cells; verify country scope, units, source codes, missingness, discrepancies with snapshot, same-year subgroup pairs and revisions; evaluate whether external denominators/coverage support weighting. No imputation for primary analyses. Where data are available and authorized, expand to affordability, quality, devices, safety, skills, disability, geography, age and relevant intersections.
+
+Publication gate: independently sourced and checked observations; reproducible full-precision inputs; defensible question and comparison design; relevant peer-reviewed literature; robust data coverage and appropriate statistical uncertainty; documented ethical and accessibility limitations; independent critical review. R4a supplies a descriptive baseline and deliverable demonstration, not a standalone peer-reviewed paper.

@@ -346,3 +346,16 @@ Deterministic, approval-controlled consultancy workflow pilot.
 
 No language-model task planning, authenticated approval or external
 actions are implemented. Independent validation remains outstanding.
+
+## R4a Digital Inclusion: Caribbean internet-use baseline
+
+Independent assessment using rounded public World Bank WDI observations sourced from ITU (2024 comparison).
+
+- 13 of 14 selected sovereign CARICOM members observed in 2024 (92.9% coverage).
+- Unweighted country mean 76.2%; median 77%; range 44 percentage points.
+- Suriname's 2023 observation is retained but excluded from common-year calculations.
+- Illustrative threshold sensitivity; no population-weighted estimate, subgroup inference or full UMC index.
+
+[Digital inclusion laboratory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/digital-inclusion.html) | [Research methods and results](02_Digital_Inclusion/R4a/) | [Proposed consultancy toolkit](02_Digital_Inclusion/R4a/CONSULTANCY_TOOLKIT.md)
+
+The frozen dataset is a rounded public-table transcription. Full-precision API execution, independent review, field consultation, accessibility testing with users and impact evaluation remain outstanding.
