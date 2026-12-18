@@ -22,8 +22,12 @@ $Payload = Join-Path $Temp 'payload'
 Write-Host 'VERIFYING ORIGINAL REVIEW EVIDENCE AND RECOMPUTING DIAGNOSTICS' -ForegroundColor Cyan
 & $Python -B (Join-Path $PSScriptRoot 'prepare_publication.py') --repo $Repo --stage $Stage --out $Payload
 if ($LASTEXITCODE -ne 0) { throw 'Publication preflight failed. Git working tree unchanged.' }
-$Manifest = @(Get-Content -LiteralPath (Join-Path $Temp 'publish_manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json)
-if ($Manifest.Count -lt 35) { throw 'Unexpected release inventory.' }
+$ManifestJson = [IO.File]::ReadAllText((Join-Path $Temp 'publish_manifest.json'))
+$DecodedManifest = ConvertFrom-Json -InputObject $ManifestJson
+# Windows PowerShell 5.1 may emit a JSON array as one pipeline object.
+$Manifest = @(foreach ($Item in $DecodedManifest) { $Item })
+if ($Manifest.Count -ne 76) { throw "Unexpected release inventory: $($Manifest.Count), expected 76." }
+Write-Host "PUBLICATION INVENTORY VERIFIED: $($Manifest.Count) files" -ForegroundColor Green
 $Targets = @('02_Digital_Inclusion/R8_1','02_Digital_Inclusion/R9','02_Digital_Inclusion/R9_2','docs/r8-1','docs/r9','docs/r9-2','review_tools/bridgewell_r9')
 foreach ($Target in $Targets) {
   if (Test-Path -LiteralPath (Join-Path $Repo $Target)) { throw "Target exists: $Target" }
@@ -50,7 +54,7 @@ foreach ($Entry in $Manifest) {
 $Expected = @($Manifest | ForEach-Object { $_.path } | Sort-Object)
 $Actual = @(G diff --cached --name-only | Sort-Object)
 if (Compare-Object $Expected $Actual) { G status --short; throw 'Unexpected staged file inventory.' }
-G -c core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol diff --cached --check -- README.md docs/index.html
+G -c 'core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol' diff --cached --check -- README.md docs/index.html
 G diff --cached --stat
 Write-Host 'PUBLISHING VERIFIED R8.1, R9 AND R9.2 TO MAIN' -ForegroundColor Cyan
 G commit -m 'Bridgewell R9: audited Pacific transfer, policy and country-risk research observatories'
