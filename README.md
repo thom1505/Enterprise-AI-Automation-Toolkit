@@ -389,3 +389,11 @@ The frozen dataset is a rounded public-table transcription. Full-precision API e
 - [Python API and reproducibility guide](05_Shared_Infrastructure/R7a/README.md)
 - [Evidence packet and proposed calendar](05_Shared_Infrastructure/R7a/results/REPORT.md)
 - [Working manuscript outline](05_Shared_Infrastructure/R7a/PAPER_OUTLINE.md) — not peer reviewed
+
+### Integrated research manuscript (illustrated working paper)
+
+- [Read the illustrated manuscript online](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/research-paper.html)
+- [Manuscript, figures and source register](06_Research_Programme/R7a_Manuscript/)
+- [PDF manuscript](06_Research_Programme/R7a_Manuscript/Bridgewell_Integrated_Research_Manuscript.pdf)
+
+PyCaret historical evaluation is proposed and has not been executed. Findings remain exploratory; no peer review or field validation is claimed.
