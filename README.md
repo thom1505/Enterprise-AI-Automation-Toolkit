@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Version](https://img.shields.io/badge/version-0.2-blue)
+![Research release](https://img.shields.io/badge/research_release-R4a-blue)
 ![Baseline tests](https://img.shields.io/badge/baseline_tests-4%2F4_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -64,7 +64,19 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 - [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
 - [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
 
-The following research roadmap and Python validation evidence are retained as the technical foundation of the platform.
+### Published research laboratories
+
+| Release | Interactive laboratory | Research evidence |
+| --- | --- | --- |
+| R2a | [Four-workstream lab](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/research-lab.html) | [Threshold study](06_Research_Programme/results_R2a/REPORT.md) |
+| R2b | [Retrieval methods](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/retrieval-study.html) | [Comparative report](06_Research_Programme/results_R2b/REPORT.md) |
+| R2c | [Neural retrieval](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/neural-study.html) | [Neural report](06_Research_Programme/results_R2c/REPORT.md) |
+| R3b | [Supervised workflows](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/workflow-lab.html) | [Workflow evidence](06_Research_Programme/R3b_Workflows/) |
+| R4a | [Caribbean inclusion](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/digital-inclusion.html) | [Baseline and toolkit](02_Digital_Inclusion/R4a/) |
+
+The experiments differ in scope and evidence. R2c is a synthetic development benchmark, R3b is a scripted workflow demonstration, and R4a is descriptive public-data research using rounded observations. R3a grounded generation and R4b live acquisition remain outstanding.
+
+Historical research roadmap and Python validation evidence follow.
 
 [Public dashboard validation](docs/PUBLIC_DEMO_VALIDATION.md)
 
@@ -72,7 +84,7 @@ The following research roadmap and Python validation evidence are retained as th
 
 [**Explore the interactive method comparison**](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/retrieval-study.html)
 
-Eight retrieval methods were compared on the same 25 development questions (200 repeated evaluations). Character TF-IDF and BM25/character rank fusion reached 90.0% recall@3 but abstained on none of the ten unsupported queries. BM25 achieved 86.7% recall and 30.0% unsupported abstention. Corpus-derived LSA did not improve recall. No method has been adopted. Pretrained neural embeddings and generative AI have not yet been evaluated.
+Eight retrieval methods were compared on the same 25 development questions (200 repeated evaluations). Character TF-IDF and BM25/character rank fusion reached 90.0% recall@3 but abstained on none of the ten unsupported queries. BM25 achieved 86.7% recall and 30.0% unsupported abstention. Corpus-derived LSA did not improve recall. No method has been adopted. This R2b run did not execute pretrained embeddings or generative AI; R2c subsequently evaluated pretrained neural retrieval, while grounded generation remains outstanding.
 
 [Results](06_Research_Programme/results_R2b/REPORT.md) | [Protocol](06_Research_Programme/R2B_PROTOCOL.md) | [Independent review guide](06_Research_Programme/INDEPENDENT_REVIEW_GUIDE.md) | [Validation](06_Research_Programme/R2B_VALIDATION.md)
 
@@ -190,10 +202,10 @@ flowchart TD
 
 | Workstream | Research Focus | Status |
 | --- | --- | --- |
-| [A. Enterprise AI](01_Enterprise_AI/) | Generative AI, agents, knowledge retrieval and workflow automation | Prototype implemented |
-| [B. Digital Inclusion](02_Digital_Inclusion/) | Digital accessibility, connectivity, skills and spatial analytics | Planned |
-| [C. Cybersecurity](03_Cybersecurity/) | Defensive security, governance and capacity development | Planned |
-| [D. Innovation Ecosystems](04_Innovation_Ecosystems/) | Stakeholder networks, innovation indicators and policy analysis | Planned |
+| [A. Enterprise AI](01_Enterprise_AI/) | Generative AI, agents, knowledge retrieval and workflow automation | R2c neural retrieval and R3b deterministic supervised workflow published; grounded generation pending |
+| [B. Digital Inclusion](02_Digital_Inclusion/) | Digital accessibility, connectivity, skills and spatial analytics | R4a descriptive national baseline and proposed toolkit published; full-precision acquisition pending |
+| [C. Cybersecurity](03_Cybersecurity/) | Defensive security, governance and capacity development | Synthetic capacity calculator and workflow demo; real programme validation pending |
+| [D. Innovation Ecosystems](04_Innovation_Ecosystems/) | Stakeholder networks, innovation indicators and policy analysis | Synthetic network calculator and workflow demo; real ecosystem validation pending |
 | [Shared Infrastructure](05_Shared_Infrastructure/) | APIs, databases, auditability, governance and evaluation | Planned expansion |
 
 ## Research Objectives
@@ -214,8 +226,8 @@ flowchart TD
 | v0.1 | Institutional knowledge retrieval and human review | Implemented |
 | v0.2 | Quantitative retrieval benchmarking and interactive dashboard | Initial validation completed |
 | v0.3 | Generative AI and grounded responses | Planned |
-| v0.4 | Agentic AI and institutional automation | Planned |
-| v0.5 | Digital inclusion analytics | Planned |
+| v0.4 | Agentic AI and institutional automation | R3b deterministic supervised workflows published; model-based planning pending |
+| v0.5 | Digital inclusion analytics | R4a baseline and consultancy toolkit published; R4b data acquisition pending |
 | v0.6 | Cybersecurity capacity development | Planned |
 | v0.7 | Innovation ecosystem analytics | Planned |
 | v0.8 | Integrated API and dashboard | Planned |
