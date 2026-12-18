@@ -1,0 +1,52 @@
+[
+  {
+    "file": "country_metrics.csv",
+    "sha256": "e0cd5591e1c4f5490edaa0ef3e5db2df70ebea2231b7f65dd4bbd4ef980905b2",
+    "bytes": 22347
+  },
+  {
+    "file": "coverage.csv",
+    "sha256": "703a8f02c9017b752c07cb410297481ed2a2d77d564801e647a3747fcd6a1ebb",
+    "bytes": 3270
+  },
+  {
+    "file": "folds.csv",
+    "sha256": "d5cc312369778f404bfe7c3d1ca42deaa1ed8b1b59ad1ba4b8ba5740a5012763",
+    "bytes": 4880
+  },
+  {
+    "file": "metrics.csv",
+    "sha256": "384acfbc7493e48b01243f07542f7357d8c474b52101563710dd54a29bcc9e57",
+    "bytes": 3318
+  },
+  {
+    "file": "nested_tuning.csv",
+    "sha256": "da01466bc40e6ffa2fffea5e7d80b7b03f044c2e05fa8e15839e8d8a54ebe50e",
+    "bytes": 94521
+  },
+  {
+    "file": "predictions.csv",
+    "sha256": "0cd853a6d42f22b298c75aa56aafd251a30c14ebb79fec295eedbfc5d911e3ba",
+    "bytes": 270260
+  },
+  {
+    "file": "summary.json",
+    "sha256": "2702e272ab94c1d14beb0861e664b6063ffddda1cb1e2f136323f1b79d8c03c9",
+    "bytes": 902
+  },
+  {
+    "file": "training_refit.csv",
+    "sha256": "efaed1694240d2d866208816f2ad979047565176e8edfae329eb5721fe19444f",
+    "bytes": 1527
+  },
+  {
+    "file": "uncertainty.csv",
+    "sha256": "3e1fd43748c53745b388d076d9be299aa69e882bb52d11e3a277168829f0c4db",
+    "bytes": 960
+  },
+  {
+    "file": "year_metrics.csv",
+    "sha256": "4ff761c280b72dab4857c18ef941aab9029bfaefbe461a70c04dfec057c37080",
+    "bytes": 11198
+  }
+]

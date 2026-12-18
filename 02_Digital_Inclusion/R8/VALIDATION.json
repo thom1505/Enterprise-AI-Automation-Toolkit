@@ -1,0 +1,11 @@
+{
+  "metric_reconstruction": "PASS",
+  "coverage_and_fold_accounting": "PASS",
+  "manifest": "PASS",
+  "embedded_prediction_parity": "PASS",
+  "dashboard_filter_combinations": 600,
+  "dashboard_missing_combinations": 36,
+  "dashboard_mode": "Node simulated DOM, not real-browser or accessibility certification",
+  "external_status": "NOT_EXECUTED",
+  "pdf_header_and_figure_links": "PASS"
+}

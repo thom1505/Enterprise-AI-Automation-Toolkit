@@ -1,0 +1,43 @@
+caribbean_rolling 2016 14
+caribbean_rolling 2017 14
+caribbean_rolling 2018 13
+caribbean_rolling 2019 13
+caribbean_rolling 2020 12
+caribbean_rolling 2021 12
+caribbean_rolling 2022 13
+caribbean_rolling 2023 13
+caribbean_rolling 2024 13
+caribbean_loco 2016 14
+caribbean_loco 2017 14
+caribbean_loco 2018 13
+caribbean_loco 2019 13
+caribbean_loco 2020 12
+caribbean_loco 2021 12
+caribbean_loco 2022 13
+caribbean_loco 2023 13
+caribbean_loco 2024 13
+R7c fixed-method parity by method: {'drift': 1.4210854715202004e-14, 'persistence': 0.0, 'rf': 1.4210854715202004e-14, 'ridge': 9.876544027065393e-13}
+           design              method   n  countries      mae     rmse      bias  p90_abs   max_abs  macro_country_mae
+   caribbean_loco         local_drift 117         14 1.404774 2.534106  0.066533 4.254558 10.515950           1.397657
+   caribbean_loco nested_damped_drift 117         14 1.512256 2.616164 -0.242345 4.355559 10.515950           1.510757
+   caribbean_loco      gompertz_trend 117         14 1.656446 2.656939 -0.056420 3.619395 10.201201           1.663762
+   caribbean_loco         mean_change 117         14 1.685322 2.723282  0.231318 4.851413 10.051870           1.688217
+   caribbean_loco        damped_drift 117         14 1.688443 2.586037 -1.229575 3.889661  9.716669           1.718836
+   caribbean_loco         logit_trend 117         14 1.710000 2.756035  0.101684 4.022293 10.518105           1.714240
+   caribbean_loco         fixed_ridge 117         14 1.858068 2.366534  0.461934 3.423506  8.094584           1.822787
+   caribbean_loco nested_scaled_ridge 117         14 1.883014 2.392253  0.485261 3.681557  8.092029           1.841799
+   caribbean_loco         persistence 117         14 2.593635 3.683570 -2.525683 6.181261 13.142450           2.654064
+   caribbean_loco           nested_rf 117         14 3.205502 4.969589 -0.740409 6.438937 20.461122           3.106236
+   caribbean_loco            fixed_rf 117         14 3.216506 4.953213 -0.715703 6.438937 20.461122           3.116455
+caribbean_rolling         local_drift 117         14 1.404774 2.534106  0.066533 4.254558 10.515950           1.397657
+caribbean_rolling nested_damped_drift 117         14 1.458785 2.565710 -0.112025 4.254558 10.515950           1.451023
+caribbean_rolling      gompertz_trend 117         14 1.656446 2.656939 -0.056420 3.619395 10.201201           1.663762
+caribbean_rolling         mean_change 117         14 1.685322 2.723282  0.231318 4.851413 10.051870           1.688217
+caribbean_rolling        damped_drift 117         14 1.688443 2.586037 -1.229575 3.889661  9.716669           1.718836
+caribbean_rolling         logit_trend 117         14 1.710000 2.756035  0.101684 4.022293 10.518105           1.714240
+caribbean_rolling         fixed_ridge 117         14 1.800704 2.317458  0.394234 3.167628  8.059861           1.769088
+caribbean_rolling nested_scaled_ridge 117         14 1.831995 2.347312  0.418639 3.224621  8.057548           1.794235
+caribbean_rolling            fixed_rf 117         14 2.425978 3.366742 -0.424695 5.328807 12.136339           2.373046
+caribbean_rolling           nested_rf 117         14 2.425978 3.366742 -0.424695 5.328807 12.136339           2.373046
+caribbean_rolling         persistence 117         14 2.593635 3.683570 -2.525683 6.181261 13.142450           2.654064
+R8 EXECUTION PASS {"research_status": "EXPLORATORY_CARIBBEAN_EXTERNAL_PENDING", "external_status": "NOT_EXECUTED", "caribbean_grid": 350, "caribbean_eligible_panel": 295, "caribbean_eval_unique": 117, "prediction_records": 2574, "folds": 126, "r7c_fixed_prediction_max_abs_difference_pp": 9.876544027065393e-13, "external_requested_grid": 325, "external_grid": null, "external_eval_unique": null, "external_raw_sha256": null, "external_last_updated": null, "caribbean_raw_sha256": "bdb516c37bed7739b2c80e810bc8bdd897dc732fe74d5f9ca2f25fdc25dbc0dc", "caribbean_last_updated": "2026-12-16", "protocol_sha256": "5e60adedaaef392801bc0d28aadd97e3693e97adca640117e2a264455f17ba09", "environment": {"python": "3.12.16", "numpy": "2.3.5", "pandas": "2.2.3", "scipy": "1.17.0", "sklearn": "1.8.0"}, "independent_human_review": false, "prospective_vintages": false}

@@ -1,0 +1,7 @@
+design,contrast,mode,block_length,point,lower_95,upper_95,valid_draws,empty_draws,countries,years,margin_pp
+caribbean_loco,fixed_ridge minus local_drift,crossed_iid,1,0.4532938046223215,-0.08998297483459579,0.9830634313074041,10000,0,14,9,0.25
+caribbean_loco,fixed_ridge minus local_drift,crossed_year_block,2,0.4532938046223215,-0.05520053078844854,0.9750159055416903,10000,0,14,9,0.25
+caribbean_loco,fixed_ridge minus local_drift,crossed_year_block,3,0.4532938046223215,0.007774284542240746,0.9599939953219508,10000,0,14,9,0.25
+caribbean_rolling,fixed_ridge minus local_drift,crossed_iid,1,0.3959295740137262,-0.09351533173887447,0.8544288777300852,10000,0,14,9,0.25
+caribbean_rolling,fixed_ridge minus local_drift,crossed_year_block,2,0.3959295740137262,-0.05814127757165152,0.8542981333582517,10000,0,14,9,0.25
+caribbean_rolling,fixed_ridge minus local_drift,crossed_year_block,3,0.3959295740137262,0.004812441335057749,0.820417342687757,10000,0,14,9,0.25

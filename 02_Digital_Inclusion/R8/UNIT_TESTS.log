@@ -1,0 +1,15 @@
+test_bad_grid (test_r8.Tests.test_bad_grid) ... ok
+test_bad_indicator (test_r8.Tests.test_bad_indicator) ... ok
+test_bad_value (test_r8.Tests.test_bad_value) ... ok
+test_complete_grid (test_r8.Tests.test_complete_grid) ... ok
+test_duplicate (test_r8.Tests.test_duplicate) ... ok
+test_known_linear (test_r8.Tests.test_known_linear) ... ok
+test_null_not_zero (test_r8.Tests.test_null_not_zero) ... ok
+test_saturation (test_r8.Tests.test_saturation) ... ok
+test_scope_training_cutoff (test_r8.Tests.test_scope_training_cutoff) ... ok
+test_uncertainty_constant (test_r8.Tests.test_uncertainty_constant) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.018s
+
+OK

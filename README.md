@@ -425,3 +425,15 @@ figures were reproduced exactly in the same environment.
 
 External independent replication and formal comparative
 literature review remain outstanding.
+
+## R8 - Conference review revision
+
+Eleven methods, 126 folds and 2,574 matched prediction records over 117 distinct Caribbean evaluation country-years. Expanded forecasting baselines, temporal dependence sensitivity, training-country refits and an illustrated research manuscript.
+
+- [R8 research observatory](docs/r8/dashboard.html)
+- [Conference review manuscript](docs/r8/research-paper.html)
+- [PDF manuscript](docs/r8/Bridgewell_R8_Conference_Manuscript.pdf)
+- [Research protocol and reproducibility evidence](02_Digital_Inclusion/R8/)
+- [Reviewer response matrix](02_Digital_Inclusion/R8/REVISION_MATRIX.md)
+
+External Pacific validation is pre-specified but not yet executed. Independent human review is outstanding. No conference acceptance or ITU endorsement is claimed.
