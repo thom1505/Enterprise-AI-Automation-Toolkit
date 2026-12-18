@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "cases": 2000,
+  "median_ms": 0.8835385,
+  "p95_ms": 1.629906,
+  "total_measured_ms": 1990.884166
+}

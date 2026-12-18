@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Programme schedule | Bridgewell Advisory</title>
+<style>
+:root{color-scheme:light;--ink:#142b40;--muted:#536779;--line:#dce4ea;--bg:#f5f7f9;--teal:#17665e;--amber:#91561d;--blue:#345b89;--plum:#7d668e}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}header{background:#10283d;color:#fff;padding:24px max(20px,calc((100% - 1160px)/2)) 36px}header a{color:#cbe9e4}a{color:var(--teal);text-underline-offset:4px}nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem}h1{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.15;letter-spacing:-.035em;margin:22px 0 8px}h2{font-size:1.17rem;margin:0 0 14px;letter-spacing:-.02em}.sub{color:#bcd0dd;max-width:760px}p{margin:8px 0}main{max-width:1160px;margin:auto;padding:24px 20px 40px}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:18px}.controls{display:flex;gap:16px;flex-wrap:wrap;align-items:end}.controls label{font-size:.87rem;font-weight:650;display:grid;gap:5px;flex:1;min-width:170px}select,button{font:inherit;min-height:44px;border:1px solid #aebfcb;border-radius:8px;padding:8px 12px;background:white;color:var(--ink);max-width:100%}button{background:var(--teal);color:white;border-color:var(--teal);cursor:pointer;font-weight:650}button.secondary{color:var(--teal);background:white}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c48e36;outline-offset:3px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}.stat{background:white;border:1px solid var(--line);border-radius:10px;padding:15px}.stat strong{display:block;font-size:clamp(1.35rem,2.5vw,1.8rem);letter-spacing:-.035em}.muted{font-size:.86rem;color:var(--muted)}.notice{border-left:3px solid #c48e36;padding-left:12px;font-size:.91rem;color:var(--muted);margin-bottom:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.scroll{overflow:auto}.gantt{min-width:max-content;border:1px solid var(--line);border-radius:8px;overflow:hidden}.g-row{display:grid;min-height:36px;align-items:stretch}.g-label{padding:7px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.83rem;position:sticky;left:0;z-index:1;background:white;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.g-date{font-size:.69rem;background:#edf2f5;text-align:center;padding:8px 2px;border-right:1px solid var(--line)}.g-cell{border-right:1px solid #e6ebee;border-bottom:1px solid #e6ebee;grid-row:1}.g-bar{grid-row:1;align-self:center;margin:4px 2px;z-index:1;height:22px;border-radius:4px;color:#fff;font-size:.7rem;font-weight:650;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}.governance{background:var(--teal)}.technical{background:var(--blue)}.coordination{background:var(--plum)}.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin:10px 0}.legend i{display:inline-block;width:11px;height:11px;margin-right:5px;border-radius:2px}.warning{color:var(--amber);font-weight:650}.good{color:var(--teal);font-weight:650}table{border-collapse:collapse;width:100%;text-align:left;font-size:.89rem}th,td{padding:10px 9px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#edf2f5;white-space:nowrap;font-size:.8rem}summary{cursor:pointer;font-weight:650}footer{max-width:1160px;margin:auto;padding:0 20px 30px;font-size:.85rem;color:var(--muted)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.panel{padding:15px}.controls label{min-width:100%}.g-label{max-width:170px}}
+</style></head>
+<body><header><nav><a href="index.html">Bridgewell Advisory</a><a href="cybersecurity-delivery.html">Resource planner</a><a href="research-lab.html">Research laboratory</a></nav><h1>Programme delivery schedule</h1><p class="sub">R5d · Calendar feasibility, prerequisite order and specialist availability.</p></header>
+<main><p class="notice"><strong>Synthetic scheduling demonstration.</strong> The dates, deadlines, work durations and specialist absences are authored assumptions. There are 27 precomputed scenarios. No live client records, confirmed availability or actual holiday calendar is used.</p>
+<section class="panel controls" aria-label="Schedule scenario"><label>Institutional scenario<select id="scenario"></select></label><label>Resource capacity<select id="preset"></select></label><label>Calendar condition<select id="variant"></select></label></section>
+<section class="stats" id="stats" aria-live="polite"></section>
+<section class="panel"><h2>Schedule and delivery options</h2><p id="status" aria-live="polite"></p><p id="extensionNote" class="muted"></p><div class="actions"><button class="secondary" id="extend" type="button" hidden>Show five-day extension</button><button id="export" type="button">Export schedule CSV</button></div><div class="legend"><span><i class="governance"></i>Governance</span><span><i class="technical"></i>Technical</span><span><i class="coordination"></i>Coordination</span></div><div class="scroll" tabindex="0" aria-label="Gantt timeline"><div class="gantt" id="gantt"></div></div><p class="muted">Scroll to review the full business-day timeline. Tasks use consecutive business-day blocks; weekends are omitted.</p></section>
+<div class="grid"><section class="panel"><h2>Specialist capacity</h2><div id="roleLoad"></div></section><section class="panel"><h2>Feasibility checks</h2><div id="checks"></div></section></div>
+<section class="panel"><h2>Work and milestone register</h2><div class="scroll" tabindex="0" aria-label="Task schedule register"><table><thead><tr><th>Control and activity</th><th>Role</th><th>Start</th><th>Finish</th><th>Predecessors</th><th>Days</th></tr></thead><tbody id="register"></tbody></table></div></section>
+<section class="panel"><details><summary>Research evidence and scheduling assumptions</summary><p id="research"></p><p>R5c's selected portfolio is fixed: no task is silently dropped to meet a deadline. The bounded exact search distinguishes verified feasible schedules, proved infeasibility and unresolved searches. It does not claim the shortest possible schedule. The optional five-day extension preserves the original evidence-review deadlines and recorded absences.</p><p><a href="https://github.com/thom1505/Enterprise-AI-Automation-Toolkit/tree/main/03_Cybersecurity/R5d">Research report, code and reproducibility evidence</a></p></details></section>
+</main><footer>Bridgewell Advisory Ltd. · Independent research and consultancy development</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("data").textContent),$=id=>document.getElementById(id);
+const esc=v=>String(v??"—").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const names=new Map(data.fixed_cases.map(p=>[p.scenario,p.name]));
+for(const [id,name] of names)$("scenario").add(new Option(name,id));
+for(const id of ["Lean","Standard","Expanded"]) $("preset").add(new Option(id,id));
+$("preset").value="Standard";
+for(const id of ["Normal","Compressed deadline","Technical absence"]) $("variant").add(new Option(id,id));
+let current=null,extended=false,active=null;
+const shortDate=s=>s.slice(5).replace("-","/");
+function render(){
+ current=data.fixed_cases.find(p=>p.scenario===$("scenario").value&&p.preset===$("preset").value&&p.variant===$("variant").value);
+ if(!current){$("export").disabled=true;return;}
+ if(!current.extension)extended=false;
+ const p=current;
+ active=extended?{result:p.extension,spec:p.extension.calendar,dates:p.extension.dates,tasks:p.extension.tasks}:{result:p.r5d,spec:p.spec,dates:p.dates,tasks:p.tasks};
+ const {result:r,spec,dates,tasks}=active,ok=r.status==="FEASIBLE",rows=r.assignments;
+ const labels={FEASIBLE:"Feasible",INFEASIBLE:"Infeasible",SEARCH_LIMIT:"Unresolved"};
+ $("stats").innerHTML=[["Calendar status",labels[r.status]],["Business-day horizon",dates.length],["Completion",ok?r.makespan_business_days+" days":"Not scheduled"],["Portfolio effort",p.portfolio_days+" person-days"]].map(([k,v])=>'<div class="stat"><span class="muted">'+esc(k)+'</span><strong>'+esc(v)+'</strong></div>').join("");
+ $("status").innerHTML='<strong class="'+(ok?"good":"warning")+'">'+esc(labels[r.status])+'</strong> · '+esc(r.reason)+(extended?" · Five-day extension option":" · Original calendar");
+ $("extend").hidden=!p.extension;$("extend").textContent=extended?"Return to original calendar":"Show five-day extension";
+ $("extensionNote").textContent=p.extension?("Five-business-day extension: "+labels[p.extension.status]+". Original deadlines for evidence reviews remain unchanged."):"No extension calculation needed for this feasible original calendar.";
+ $("export").disabled=!ok;
+ const detail=new Map(p.details.map(t=>[t.id,t])),taskMap=new Map(tasks.map(t=>[t.id,t]));
+ const n=dates.length,cols='grid-template-columns:180px repeat('+n+',36px)';
+ const header='<div class="g-row" style="'+cols+'"><div class="g-label">Control / date</div>'+dates.map(d=>'<div class="g-date">'+esc(shortDate(d))+'</div>').join("")+'</div>';
+ $("gantt").innerHTML=ok?header+rows.map(a=>{
+   const t=taskMap.get(a.id),cells=dates.map((_,i)=>'<div class="g-cell" style="grid-column:'+(i+2)+'"></div>').join("");
+   return '<div class="g-row" style="'+cols+'"><div class="g-label" style="grid-column:1;grid-row:1" title="'+esc(detail.get(a.id).action)+'">'+esc(a.id)+' · '+esc(t.role)+'</div>'+cells+'<div class="g-bar '+esc(t.role)+'" style="grid-column:'+(a.start+2)+' / '+(a.finish+3)+'" title="'+esc(dates[a.start]+' to '+dates[a.finish])+'">'+esc(a.id)+'</div></div>';
+ }).join(""):'<p style="padding:12px">No complete feasible schedule to display. No tasks were dropped.</p>';
+ $("register").innerHTML=ok?rows.map(a=>{const t=taskMap.get(a.id),d=detail.get(a.id);return '<tr><td><strong>'+esc(a.id)+'</strong> '+esc(d.action)+'</td><td>'+esc(t.role)+'</td><td>'+esc(dates[a.start])+'</td><td>'+esc(dates[a.finish])+'</td><td>'+esc(t.deps.join(", ")||"None")+'</td><td>'+t.days+'</td></tr>';}).join(""):'<tr><td colspan="6">Schedule unavailable under this calendar option.</td></tr>';
+ $("roleLoad").innerHTML=["governance","technical","coordination"].map(role=>{
+  const load=tasks.filter(t=>t.role===role).reduce((sum,t)=>sum+t.days,0),avail=dates.length-spec.absent[role].length;
+  return '<p><strong>'+esc(role)+'</strong> · '+load+' required / '+avail+' available days'+(load>avail?' <span class="warning">Capacity exceeded</span>':'')+'</p>';
+ }).join("");
+ $("checks").innerHTML='<p>'+ (ok?'<span class="good">All task windows, resource overlaps, absences and dependencies verified.</span>':'<span class="warning">'+(r.status==="INFEASIBLE"?"Exhaustive bounded search proved no full assignment.":"Search cap reached; feasibility remains unknown.")+'</span>')+'</p><p class="muted">Search nodes: '+r.nodes+' · Initial list heuristic: '+esc(p.list.status)+'</p>';
+}
+for(const id of ["scenario","preset","variant"])$(id).addEventListener("change",()=>{extended=false;render();});
+$("extend").addEventListener("click",()=>{if(current&&current.extension){extended=!extended;render();}});
+function safeCSV(v){const s=String(v);return /^[\s]*[=+@-]/.test(s)||/^[\t\r\n]/.test(s)?"'"+s:s;}
+$("export").addEventListener("click",()=>{
+ if(!current||active.result.status!=="FEASIBLE")return;
+ const taskMap=new Map(active.tasks.map(t=>[t.id,t]));
+ const rows=[["classification","scenario","preset","calendar","option","control","role","start_date","finish_date","business_days","prerequisites"],...active.result.assignments.map(a=>{const t=taskMap.get(a.id);return ["SYNTHETIC",current.scenario,current.preset,current.variant,extended?"Extension":"Original",a.id,t.role,active.dates[a.start],active.dates[a.finish],t.days,t.deps.join(";")];})];
+ const csv=rows.map(row=>row.map(v=>'"'+safeCSV(v).replace(/"/g,'""')+'"').join(",")).join("\r\n")+"\r\n";
+ const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"})),a=document.createElement("a");a.href=url;a.download="Bridgewell_R5d_synthetic_schedule.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+$("research").textContent=data.cases.toLocaleString("en-US")+" seeded calendars; "+data.outcomes.FEASIBLE+" verified feasible schedules, "+data.rescued+" recovered list failures, "+data.independent_oracle_cases+" independent exhaustive oracle checks, and "+data.malformed_probes+" malformed input probes rejected. This is software validation only.";
+render();
+</script></body></html>

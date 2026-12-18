@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cybersecurity delivery planner | Bridgewell Advisory</title>
+<style>
+:root{color-scheme:light;--ink:#142b40;--muted:#536779;--line:#dce4ea;--bg:#f5f7f9;--teal:#17665e;--amber:#90561b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--teal);text-underline-offset:4px}header{background:#10283d;color:#fff;padding:24px max(20px,calc((100% - 1150px)/2)) 36px}header a{color:#cce8e4}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:.88rem}h1{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.15;letter-spacing:-.035em;margin:22px 0 8px}h2{font-size:1.16rem;letter-spacing:-.015em;margin:0 0 16px}p{margin:8px 0}main{max-width:1150px;margin:auto;padding:24px 20px 40px}.sub{color:#bcd0dd;max-width:760px}.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:18px}.controls{display:flex;gap:16px;flex-wrap:wrap;align-items:end}.controls label{font-weight:650;font-size:.85rem;display:grid;gap:5px;flex:1;min-width:170px}select,button{font:inherit;min-height:44px;border:1px solid #aebfcb;border-radius:7px;padding:9px 10px;background:white;color:var(--ink);max-width:100%}button{background:var(--teal);color:#fff;border-color:var(--teal);cursor:pointer;font-weight:650}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c48e36;outline-offset:3px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}.stat{background:white;border:1px solid var(--line);border-radius:10px;padding:15px}.stat strong{display:block;font-size:clamp(1.45rem,3vw,1.95rem);letter-spacing:-.04em;line-height:1.25}.muted{font-size:.86rem;color:var(--muted)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.bar-row{display:grid;grid-template-columns:115px 1fr 76px;gap:10px;align-items:center;margin:12px 0;font-size:.87rem}.track{height:12px;background:#e7edf0;overflow:hidden;border-radius:4px}.fill{height:100%;background:var(--teal)}.table{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:.88rem}th,td{border-bottom:1px solid var(--line);padding:11px 9px;vertical-align:top}th{background:#edf2f5;white-space:nowrap;font-size:.8rem}td small{color:var(--muted)}.notice{border-left:3px solid #c48e36;padding-left:12px;color:#4f6170;font-size:.9rem;margin-bottom:18px}.warning{color:var(--amber);font-weight:650}summary{cursor:pointer;font-weight:650}footer{max-width:1150px;margin:auto;padding:0 20px 30px;color:var(--muted);font-size:.85rem}.list{margin:8px 0;padding-left:20px}.list li{margin:5px 0}@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.panel{padding:15px}.controls label{min-width:100%}.bar-row{grid-template-columns:100px 1fr 65px}}
+</style></head>
+<body><header><nav><a href="index.html">Bridgewell Advisory</a><a href="research-lab.html">Research laboratory</a><a href="cybersecurity.html">Original assessment</a></nav><h1>Cybersecurity delivery planner</h1><p class="sub">R5c · Constraint-aware allocation of evidence reviews and remediation work.</p></header>
+<main><p class="notice"><strong>Illustrative research only.</strong> All institutional scenarios, dependencies, daily rates and utility values are synthetic. This interactive page displays nine precomputed exact planning scenarios; it does not assess actual clients or estimate real risk reduction.</p>
+<section class="panel controls" aria-label="Planning assumptions"><label>Institutional scenario<select id="scenario"></select></label><label>Capacity preset<select id="preset"></select></label><button id="download" type="button">Export work sequence CSV</button></section>
+<div class="stats" id="stats" aria-live="polite"></div>
+<div class="grid"><section class="panel"><h2>Specialist capacity</h2><div id="roles"></div><p class="muted">Person-days by modeled specialist group. Rates and available capacity are assumed.</p></section><section class="panel"><h2>Utility under stress</h2><div id="utility"></div><p class="muted">Authored points across three realization profiles. These are not probabilities or measured outcomes.</p></section></div>
+<section class="panel"><h2>Ordered work sequence</h2><p id="sequenceStatus" class="muted" aria-live="polite"></p><div class="table" tabindex="0" aria-label="Selected dependency-ordered work"><table><thead><tr><th>Control and action</th><th>Role</th><th>Days</th><th>USD</th><th>Prerequisite tasks</th></tr></thead><tbody id="work"></tbody></table></div><p class="muted">Sequence establishes prerequisite order, not calendar dates or simultaneous staffing.</p></section>
+<div class="grid"><section class="panel"><h2>Dependencies and deferred work</h2><p id="blockedCount"></p><ul id="blocked" class="list"></ul><p class="muted" id="unscheduled"></p></section><section class="panel"><h2>Feasibility comparison</h2><div id="comparison"></div><p class="muted">The earlier R5b model used only total person-days; the additional constraints were outside its scope.</p></section></div>
+<section class="panel"><details><summary>Stress test, validation and model assumptions</summary><p id="stress"></p><p>Exact selection maximizes evidence-review importance and count, then worst-profile total utility, then nominal utility. Equal solutions favor lower illustrative cost and effort. An evidence review does not fulfil a remediation prerequisite. No production or real cybersecurity outcome was tested.</p><p id="rates"></p><p><a href="https://github.com/thom1505/Enterprise-AI-Automation-Toolkit/tree/main/03_Cybersecurity/R5c">Source code, report and test evidence</a></p></details></section>
+</main><footer>Bridgewell Advisory Ltd. · Independent research and consultancy development</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("data").textContent),$=id=>document.getElementById(id);
+const esc=value=>String(value??"—").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=value=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(value);
+const names=new Map(data.plans.map(p=>[p.scenario,p.name]));
+for(const [id,name] of names)$("scenario").add(new Option(name,id));
+for(const key of Object.keys(data.presets))$("preset").add(new Option(key+" · "+data.presets[key].days+" days",key));
+$("preset").value="Standard";
+let current=null;
+function bar(label,value,cap,labelValue){
+ const pct=cap?Math.max(0,Math.min(100,100*value/cap)):0;
+ return '<div class="bar-row"><span>'+esc(label)+'</span><div class="track" role="img" aria-label="'+esc(labelValue)+'"><div class="fill" style="width:'+pct+'%"></div></div><span>'+esc(labelValue)+'</span></div>';
+}
+const labels={blocked_prerequisite:"Blocked prerequisite",prerequisite:"Missing prerequisite remediation",financial:"Financial ceiling",specialist_capacity:"Specialist capacity",person_days:"Person-day ceiling",duplicates:"Duplicate action"};
+function render(){
+ current=data.plans.find(p=>p.scenario===$("scenario").value&&p.preset===$("preset").value);
+ if(!current){$("download").disabled=true;return;}
+ $("download").disabled=false;
+ const p=current,m=p.metrics,l=p.limits,base=p.r5b.metrics;
+ $("stats").innerHTML=[["Person-days",m.days+" / "+l.days],["Illustrative spend",money(m.usd)],["Evidence reviews",m.reviews],["Worst-profile points",(Math.min(...m.utility)/10).toFixed(1)]].map(([k,v])=>'<div class="stat"><span class="muted">'+esc(k)+'</span><strong>'+esc(v)+'</strong></div>').join("");
+ $("roles").innerHTML=data.roles.map(r=>bar(r,m.role_days[r],l.role_days[r],m.role_days[r]+" / "+l.role_days[r])).join("");
+ const maximum=Math.max(...m.utility,1);
+ $("utility").innerHTML=["Nominal","Technical stress","Coordination stress"].map((label,i)=>bar(label,m.utility[i],maximum,(m.utility[i]/10).toFixed(1))).join("");
+ $("sequenceStatus").textContent=p.selected.length+" selected actions · "+money(l.usd-m.usd)+" illustrative funds unallocated.";
+ $("work").innerHTML=p.selected.map(t=>'<tr><td><strong>'+esc(t.id)+'</strong> '+esc(t.action)+'<br><small>'+esc(t.kind)+' · '+esc(t.owner)+'</small></td><td>'+esc(t.role)+'</td><td>'+t.days+'</td><td>'+esc(money(t.usd))+'</td><td>'+esc(t.deps.join(", ")||"None")+'</td></tr>').join("")||'<tr><td colspan="5">No feasible actions allocated.</td></tr>';
+ const blocked=Object.entries(p.blocked);
+ $("blockedCount").textContent=blocked.length+" actions blocked by unresolved prerequisites.";
+ $("blocked").innerHTML=blocked.map(([id,req])=>'<li><strong>'+esc(id)+'</strong> — unresolved '+esc(req.join(", "))+'</li>').join("")||'<li>None blocked by unknown prerequisites.</li>';
+ $("unscheduled").textContent="Eligible but unselected: "+(p.unscheduled.join(", ")||"None");
+ $("comparison").innerHTML='<p><strong>R5c:</strong> feasible under all modeled constraints.</p><p><strong>Day-only R5b:</strong> '+(base.feasible?"feasible":'<span class="warning">not feasible under added constraints</span>')+'</p><ul class="list">'+base.violations.map(v=>'<li>'+esc(labels[v]||v)+'</li>').join("")+'</ul><p class="muted">Earlier plan: '+base.days+' days; '+esc(money(base.usd))+' at the same illustrative rates.</p>';
+}
+for(const id of ["scenario","preset"])$(id).addEventListener("change",render);
+function safeCSV(v){const s=String(v);return /^[\s]*[=+@-]/.test(s)||/^[\t\r\n]/.test(s)?"'"+s:s;}
+$("download").addEventListener("click",()=>{
+ if(!current)return;
+ const rows=[["classification","scenario","preset","sequence","control","kind","role","owner","person_days","illustrative_usd","prerequisites","action"],...current.selected.map((t,i)=>["SYNTHETIC",current.scenario,current.preset,i+1,t.id,t.kind,t.role,t.owner,t.days,t.usd,t.deps.join(";"),t.action])];
+ const csv=rows.map(row=>row.map(v=>'"'+safeCSV(v).replace(/"/g,'""')+'"').join(",")).join("\r\n")+"\r\n";
+ const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"})),a=document.createElement("a");a.href=url;a.download="Bridgewell_R5c_synthetic_"+current.scenario+"_"+current.preset+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+$("stress").textContent=data.stress.randomized_cases.toLocaleString("en-US")+" seeded comparisons; "+data.stress.exact_feasible.toLocaleString("en-US")+" feasible exact plans; "+data.oracle_cases+" independent subset checks; "+data.full_subset_boundary.feasible_subsets.toLocaleString("en-US")+" subsets at the maximum independent-task boundary. "+data.malformed_rejected+" malformed constraint probes rejected.";
+$("rates").textContent="Illustrative daily rates: "+data.roles.map(r=>r+" "+money(data.rates[r])).join("; ")+". Remediation includes an additional $100 illustrative allowance per task.";
+render();
+</script></body></html>
