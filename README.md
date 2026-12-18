@@ -397,3 +397,11 @@ The frozen dataset is a rounded public-table transcription. Full-precision API e
 - [PDF manuscript](06_Research_Programme/R7a_Manuscript/Bridgewell_Integrated_Research_Manuscript.pdf)
 
 PyCaret historical evaluation is proposed and has not been executed. Findings remain exploratory; no peer review or field validation is claimed.
+
+### R7b historical digital inclusion and PyCaret
+
+- [Interactive research results](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/pycaret-study.html)
+- [Illustrated empirical appendix](02_Digital_Inclusion/R7b/results/REPORT.md)
+- [Protocol, data and reproducibility](02_Digital_Inclusion/R7b/)
+
+Retrospective one-step estimates using latest-revised historical observations; not future forecasts or measured policy impacts. The original R7a manuscript is preserved as a dated working paper.

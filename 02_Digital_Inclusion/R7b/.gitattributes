@@ -1,0 +1,6 @@
+# Preserve evidence checksums and raw observations; binary figures must not be normalized.
+results/** -text
+results/raw_wdi.json -diff
+results/observations.csv -diff
+*.png binary
+*.pdf binary

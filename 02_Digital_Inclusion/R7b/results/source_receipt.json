@@ -1,0 +1,11 @@
+{
+  "source_url": "https://api.worldbank.org/v2/country/ATG;BHS;BRB;BLZ;DMA;GRD;GUY;HTI;JAM;KNA;LCA;VCT;SUR;TTO/indicator/IT.NET.USER.ZS?source=2&date=2000:2024&format=json&per_page=1000&footnote=y",
+  "indicator": "IT.NET.USER.ZS",
+  "license": "CC BY 4.0 (WDI web indicator terms; attribute ITU)",
+  "retrieved_utc": "2026-12-18T12:27:11.427900+00:00",
+  "sha256": "bdb516c37bed7739b2c80e810bc8bdd897dc732fe74d5f9ca2f25fdc25dbc0dc",
+  "acquisition": "live_WDI_API",
+  "source_updated": "2026-12-16",
+  "api_records": 350,
+  "expected_grid": 350
+}

@@ -1,0 +1,574 @@
+{
+  "classification": "RETROSPECTIVE_ONE_STEP_EXPLORATORY",
+  "engine": "PyCaret 3.3.2",
+  "source": {
+    "source_url": "https://api.worldbank.org/v2/country/ATG;BHS;BRB;BLZ;DMA;GRD;GUY;HTI;JAM;KNA;LCA;VCT;SUR;TTO/indicator/IT.NET.USER.ZS?source=2&date=2000:2024&format=json&per_page=1000&footnote=y",
+    "indicator": "IT.NET.USER.ZS",
+    "license": "CC BY 4.0 (WDI web indicator terms; attribute ITU)",
+    "retrieved_utc": "2026-12-18T12:27:11.427900+00:00",
+    "sha256": "bdb516c37bed7739b2c80e810bc8bdd897dc732fe74d5f9ca2f25fdc25dbc0dc",
+    "acquisition": "live_WDI_API",
+    "source_updated": "2026-12-16",
+    "api_records": 350,
+    "expected_grid": 350
+  },
+  "observations": {
+    "observed": 343,
+    "reported_null": 7
+  },
+  "splits": {
+    "train": {
+      "n": 219,
+      "countries": 14,
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ]
+    },
+    "validation": {
+      "n": 37,
+      "countries": 13,
+      "years": [
+        2019,
+        2020,
+        2021
+      ]
+    },
+    "test": {
+      "n": 39,
+      "countries": 13,
+      "years": [
+        2022,
+        2023,
+        2024
+      ]
+    }
+  },
+  "features": [
+    "lag1",
+    "lag2",
+    "lag3",
+    "target_year"
+  ],
+  "model_parameters": {
+    "ridge": {
+      "alpha": 1.0
+    },
+    "rf": {
+      "n_estimators": 128,
+      "max_depth": 5,
+      "min_samples_leaf": 3
+    }
+  },
+  "seed": 271218,
+  "validation": {
+    "persistence": {
+      "n": 37,
+      "countries": 13,
+      "mae_pp": 3.1648642622243246,
+      "rmse_pp": 4.0410513919614965,
+      "bias_pp": -3.092172216278379,
+      "macro_country_mae_pp": 3.3580199564692306
+    },
+    "drift": {
+      "n": 37,
+      "countries": 13,
+      "mae_pp": 1.2915444265864864,
+      "rmse_pp": 2.4969660563146,
+      "bias_pp": 0.1541747534297296,
+      "macro_country_mae_pp": 1.2650294200948715
+    },
+    "ridge": {
+      "n": 37,
+      "countries": 13,
+      "mae_pp": 1.830471447735408,
+      "rmse_pp": 2.090644856169477,
+      "bias_pp": 0.26285507313281936,
+      "macro_country_mae_pp": 1.8577982280364862
+    },
+    "rf": {
+      "n": 37,
+      "countries": 13,
+      "mae_pp": 2.7706528914228454,
+      "rmse_pp": 4.51728310480164,
+      "bias_pp": -1.929048800311418,
+      "macro_country_mae_pp": 2.630388865999723
+    }
+  },
+  "selected_ml": "ridge",
+  "selected_overall_validation": "drift",
+  "test": {
+    "persistence": {
+      "n": 39,
+      "countries": 13,
+      "mae_pp": 1.6133648741025637,
+      "rmse_pp": 2.590421832604726,
+      "bias_pp": -1.546313255128204,
+      "macro_country_mae_pp": 1.613364874102564
+    },
+    "drift": {
+      "n": 39,
+      "countries": 13,
+      "mae_pp": 1.5046599630769246,
+      "rmse_pp": 2.5773709318332925,
+      "bias_pp": 0.5641058307692308,
+      "macro_country_mae_pp": 1.5046599630769248
+    },
+    "ridge": {
+      "n": 39,
+      "countries": 13,
+      "mae_pp": 1.9410185849394834,
+      "rmse_pp": 2.3820082748516658,
+      "bias_pp": 1.3345124937232489,
+      "macro_country_mae_pp": 1.9410185849394834
+    }
+  },
+  "test_ml_minus_persistence_mae_pp": 0.32765371083691974,
+  "country_test": {
+    "ATG": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.3616994233333344,
+        "rmse_pp": 0.40216245004062323,
+        "bias_pp": -0.3616994233333344,
+        "macro_country_mae_pp": 0.3616994233333344
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.16126760333333343,
+        "rmse_pp": 0.23832294075248056,
+        "bias_pp": -0.1097997033333371,
+        "macro_country_mae_pp": 0.16126760333333343
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.8199709520408096,
+        "rmse_pp": 1.8249073856419826,
+        "bias_pp": 1.8199709520408096,
+        "macro_country_mae_pp": 1.8199709520408096
+      }
+    },
+    "BHS": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.10350291333333435,
+        "rmse_pp": 0.10540874835778812,
+        "bias_pp": -0.04096730666666323,
+        "macro_country_mae_pp": 0.10350291333333435
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.09036763333334363,
+        "rmse_pp": 0.13263869131231495,
+        "bias_pp": -0.05976867999999532,
+        "macro_country_mae_pp": 0.09036763333334363
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.4004879426691115,
+        "rmse_pp": 1.403953356009779,
+        "bias_pp": 1.4004879426691115,
+        "macro_country_mae_pp": 1.4004879426691115
+      }
+    },
+    "BLZ": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 3.564308626666673,
+        "rmse_pp": 5.683200920034572,
+        "bias_pp": -3.1173736133333327,
+        "macro_country_mae_pp": 3.564308626666673
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 5.792409720000009,
+        "rmse_pp": 6.847252038917729,
+        "bias_pp": -1.200272073333333,
+        "macro_country_mae_pp": 5.792409720000009
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 4.82127560451778,
+        "rmse_pp": 5.355634206728204,
+        "bias_pp": -0.18467248425260627,
+        "macro_country_mae_pp": 4.82127560451778
+      }
+    },
+    "BRB": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.5710347533333314,
+        "rmse_pp": 0.5828745709073286,
+        "bias_pp": -0.29636637333333243,
+        "macro_country_mae_pp": 0.5710347533333314
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.3680318200000035,
+        "rmse_pp": 0.5926409405993511,
+        "bias_pp": -0.3680318200000035,
+        "macro_country_mae_pp": 0.3680318200000035
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.827479300148828,
+        "rmse_pp": 1.8639297814359275,
+        "bias_pp": 1.827479300148828,
+        "macro_country_mae_pp": 1.827479300148828
+      }
+    },
+    "DMA": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.322466533333331,
+        "rmse_pp": 1.5629865627889346,
+        "bias_pp": -1.322466533333331,
+        "macro_country_mae_pp": 1.322466533333331
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.6224721300000008,
+        "rmse_pp": 1.0080203632837774,
+        "bias_pp": 0.570800783333335,
+        "macro_country_mae_pp": 0.6224721300000008
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.2654971932724852,
+        "rmse_pp": 1.4768056167802186,
+        "bias_pp": 1.2654971932724852,
+        "macro_country_mae_pp": 1.2654971932724852
+      }
+    },
+    "GRD": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.0462671933333307,
+        "rmse_pp": 1.0799568462512028,
+        "bias_pp": -1.0462671933333307,
+        "macro_country_mae_pp": 1.0462671933333307
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.22584024666666855,
+        "rmse_pp": 0.27342582051989417,
+        "bias_pp": 0.2068328866666699,
+        "macro_country_mae_pp": 0.22584024666666855
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.64842826949472,
+        "rmse_pp": 1.6718703450099424,
+        "bias_pp": 1.64842826949472,
+        "macro_country_mae_pp": 1.64842826949472
+      }
+    },
+    "GUY": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 3.7832997666666635,
+        "rmse_pp": 3.8821293647449404,
+        "bias_pp": -3.7832997666666635,
+        "macro_country_mae_pp": 3.7832997666666635
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 2.2522010833333233,
+        "rmse_pp": 2.5524284737077756,
+        "bias_pp": 1.683801010000001,
+        "macro_country_mae_pp": 2.2522010833333233
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.7321118343536218,
+        "rmse_pp": 0.7957334110228912,
+        "bias_pp": 0.37724366012109556,
+        "macro_country_mae_pp": 0.7321118343536218
+      }
+    },
+    "HTI": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.58159892,
+        "rmse_pp": 2.541992942943782,
+        "bias_pp": -1.4940668733333335,
+        "macro_country_mae_pp": 1.58159892
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.6437327066666658,
+        "rmse_pp": 2.431533642135383,
+        "bias_pp": 1.3741327933333334,
+        "macro_country_mae_pp": 1.6437327066666658
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 2.554029857121788,
+        "rmse_pp": 3.1413191448852733,
+        "bias_pp": 2.554029857121788,
+        "macro_country_mae_pp": 2.554029857121788
+      }
+    },
+    "JAM": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 2.582662666666669,
+        "rmse_pp": 2.927313424229226,
+        "bias_pp": -2.582662666666669,
+        "macro_country_mae_pp": 2.582662666666669
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.8784565033333394,
+        "rmse_pp": 2.251433723467946,
+        "bias_pp": 1.780350709999998,
+        "macro_country_mae_pp": 1.8784565033333394
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.1701952316588091,
+        "rmse_pp": 1.4755011873499968,
+        "bias_pp": 0.8021531736728065,
+        "macro_country_mae_pp": 1.1701952316588091
+      }
+    },
+    "KNA": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 0.8374684666666686,
+        "rmse_pp": 0.9495691233038651,
+        "bias_pp": -0.8374684666666686,
+        "macro_country_mae_pp": 0.8374684666666686
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.2672653199999975,
+        "rmse_pp": 1.6249672016886814,
+        "bias_pp": 1.2672653199999975,
+        "macro_country_mae_pp": 1.2672653199999975
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.9628693979839273,
+        "rmse_pp": 1.9690789970742966,
+        "bias_pp": 1.9628693979839273,
+        "macro_country_mae_pp": 1.9628693979839273
+      }
+    },
+    "LCA": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.7139002466666657,
+        "rmse_pp": 2.3051028286770054,
+        "bias_pp": -1.7139002466666657,
+        "macro_country_mae_pp": 1.7139002466666657
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 2.184597013333326,
+        "rmse_pp": 2.578846049151933,
+        "bias_pp": 0.07940037999999561,
+        "macro_country_mae_pp": 2.184597013333326
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 2.104111309364692,
+        "rmse_pp": 2.2614119595051934,
+        "bias_pp": 1.2738586057849044,
+        "macro_country_mae_pp": 2.104111309364692
+      }
+    },
+    "TTO": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.0532989499999985,
+        "rmse_pp": 1.5691832998227044,
+        "bias_pp": -1.0532989499999985,
+        "macro_country_mae_pp": 1.0532989499999985
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.1615702333333406,
+        "rmse_pp": 1.5116512896466396,
+        "bias_pp": 0.5089670800000002,
+        "macro_country_mae_pp": 1.1615702333333406
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.5514603332390493,
+        "rmse_pp": 1.8236133971018693,
+        "bias_pp": 1.3789926118140652,
+        "macro_country_mae_pp": 1.5514603332390493
+      }
+    },
+    "VCT": {
+      "persistence": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 2.4522349033333293,
+        "rmse_pp": 3.468973396103847,
+        "bias_pp": -2.4522349033333293,
+        "macro_country_mae_pp": 2.4522349033333293
+      },
+      "drift": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 1.9123675066666692,
+        "rmse_pp": 2.9804923863530783,
+        "bias_pp": 1.5996971133333393,
+        "macro_country_mae_pp": 1.9123675066666692
+      },
+      "ridge": {
+        "n": 3,
+        "countries": 1,
+        "mae_pp": 2.375324378347661,
+        "rmse_pp": 2.5163449416941397,
+        "bias_pp": 1.2223239385302993,
+        "macro_country_mae_pp": 2.375324378347661
+      }
+    }
+  },
+  "year_test": {
+    "2022": {
+      "persistence": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 2.464585104615385,
+        "rmse_pp": 3.0868757330616066,
+        "bias_pp": -2.2836299507692286,
+        "macro_country_mae_pp": 2.464585104615385
+      },
+      "drift": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 1.5941810176923086,
+        "rmse_pp": 2.5572294500671546,
+        "bias_pp": 0.8478707130769234,
+        "macro_country_mae_pp": 1.5941810176923086
+      },
+      "ridge": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 1.4226855614498155,
+        "rmse_pp": 1.9191740357801448,
+        "bias_pp": 0.9252115157216309,
+        "macro_country_mae_pp": 1.4226855614498155
+      }
+    },
+    "2023": {
+      "persistence": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 0.916126643076925,
+        "rmse_pp": 1.377441231007214,
+        "bias_pp": -0.916126643076925,
+        "macro_country_mae_pp": 0.916126643076925
+      },
+      "drift": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 1.716745747692308,
+        "rmse_pp": 2.340098879480082,
+        "bias_pp": 1.3675033076923029,
+        "macro_country_mae_pp": 1.716745747692308
+      },
+      "ridge": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 2.10921726608038,
+        "rmse_pp": 2.341569502848102,
+        "bias_pp": 2.0242844834682256,
+        "macro_country_mae_pp": 2.10921726608038
+      }
+    },
+    "2024": {
+      "persistence": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 1.4593828746153816,
+        "rmse_pp": 2.9503744976294763,
+        "bias_pp": -1.4391831715384586,
+        "macro_country_mae_pp": 1.4593828746153816
+      },
+      "drift": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 1.2030531238461573,
+        "rmse_pp": 2.813012181762273,
+        "bias_pp": -0.5230565284615337,
+        "macro_country_mae_pp": 1.2030531238461573
+      },
+      "ridge": {
+        "n": 13,
+        "countries": 13,
+        "mae_pp": 2.2911529272882545,
+        "rmse_pp": 2.802804586143042,
+        "bias_pp": 1.0540414819798902,
+        "macro_country_mae_pp": 2.2911529272882545
+      }
+    }
+  },
+  "clipping": {
+    "validation": {
+      "persistence": 0,
+      "drift": 0,
+      "ridge": 0,
+      "rf": 0
+    },
+    "test": {
+      "persistence": 0,
+      "drift": 0,
+      "ridge": 0
+    }
+  }
+}
