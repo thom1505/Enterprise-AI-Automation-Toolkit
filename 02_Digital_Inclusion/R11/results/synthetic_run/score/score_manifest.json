@@ -1,0 +1,26 @@
+{
+  "engine": "bridgewell-r11.0",
+  "files": {
+    "coverage.json": {
+      "bytes": 1681,
+      "sha256": "a563961faa74a074a9b5122e98a8aa043bfe64c89292625d01304158ffa34798"
+    },
+    "outcomes.json": {
+      "bytes": 1184,
+      "sha256": "4b7c35a4678649552ed33c3499de772f8de7969638ae04ad33fb665f1eb46155"
+    },
+    "outcomes.raw": {
+      "bytes": 937,
+      "sha256": "8c8cff09082091c60dd275f3da6544837759753740b4eec41a7faa144e7309a2"
+    },
+    "scored_records.json": {
+      "bytes": 4402,
+      "sha256": "8bb36f57595300640283de9696408e52578295f1a484fc5ef3d5f09dd4d3df38"
+    },
+    "summary.json": {
+      "bytes": 2745,
+      "sha256": "28f3d300b85d799b1243f79f44b354f9c936d80a8559aeb8e39980de0456f2a9"
+    }
+  },
+  "freeze_manifest_sha256": "68eb198b5a72d7b2efe820d346b1f855c993971ac1043e199077c8ed3c8c4ace"
+}

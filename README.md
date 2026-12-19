@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R10-blue)
+![Research release](https://img.shields.io/badge/research_release-R11-blue)
 ![R10 audit tests](https://img.shields.io/badge/R10_audit_tests-16%2F16_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -63,6 +63,15 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 - [WNTR hydraulic design-verification extension](https://github.com/USEPA/WNTR/pull/578) — externally reviewed contribution merged 11 November 2026.
 - [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
 - [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
+
+### R11 — Prospective validation framework
+
+Executable, versioned forecast registration and revision-aware scoring. The fictional workflow is a software demonstration, not real prospective research. External timestamp authentication, independently reconciled provider vintages and independent scientific review remain outstanding.
+
+- [Prospective validation laboratory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r11/)
+- [R11 reproducibility runbook](02_Digital_Inclusion/R11/README.md)
+- [Validation record](02_Digital_Inclusion/R11/VALIDATION.md) · [Independent review template](02_Digital_Inclusion/R11/SOURCE_REVIEW_TEMPLATE.md)
+- 42 automated unit tests, frozen-manifest and score replay checks; a demonstration coverage gate correctly reports insufficient evidence (3/6 fictional countries scored).
 
 ### R10 — Integrated conference review and decision robustness
 

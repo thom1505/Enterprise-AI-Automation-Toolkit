@@ -1,0 +1,29 @@
+{
+  "engine": "bridgewell-r11.0",
+  "engine_sha256": "20a261fcde8780011dd46af6f0ddbd6a3b0f93e463e86a5782cc2ce15d1ef702",
+  "files": {
+    "eligibility.json": {
+      "bytes": 1031,
+      "sha256": "a85f8dbc0c1b5a062e81297f26728133ed932db68a659e7ff0629691633f0168"
+    },
+    "history.json": {
+      "bytes": 2506,
+      "sha256": "0fa40e3871fd5d0a65e9196b1106df48ef3841cc65930a3eb0449ec0fac4b15a"
+    },
+    "history.raw": {
+      "bytes": 2259,
+      "sha256": "0bd82cf67a80b0cdf3ce239c522c5fa1ad09f570f07f0076f20daddec7a07a4b"
+    },
+    "predictions.json": {
+      "bytes": 2105,
+      "sha256": "a0e3370bfce54cadff56897e79d6558a67fc39fb230eda229aa6d0a6fa0e9acc"
+    },
+    "protocol.json": {
+      "bytes": 505,
+      "sha256": "72c66de280d100614fc6b164f3f0ad6cac973c7b54d0d36724b6b6845236d357"
+    }
+  },
+  "issue_at": "2029-12-18T12:00:00Z",
+  "mode": "synthetic",
+  "study_id": "R11-fictional-workflow"
+}

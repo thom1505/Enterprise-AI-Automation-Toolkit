@@ -1,0 +1,50 @@
+[
+  {
+    "country": "SYN-A",
+    "eligible": true,
+    "last_observed_year": 2028,
+    "observation_horizon": 2,
+    "reason": "eligible",
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-B",
+    "eligible": true,
+    "last_observed_year": 2028,
+    "observation_horizon": 2,
+    "reason": "eligible",
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-C",
+    "eligible": true,
+    "last_observed_year": 2027,
+    "observation_horizon": 3,
+    "reason": "eligible",
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-D",
+    "eligible": false,
+    "last_observed_year": 2028,
+    "observation_horizon": 2,
+    "reason": "missing_consecutive_lag",
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-E",
+    "eligible": false,
+    "last_observed_year": 2025,
+    "observation_horizon": 5,
+    "reason": "stale_observation",
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-F",
+    "eligible": true,
+    "last_observed_year": 2028,
+    "observation_horizon": 2,
+    "reason": "eligible",
+    "target_year": 2030
+  }
+]

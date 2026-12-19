@@ -1,0 +1,25 @@
+{
+  "countries": [
+    "SYN-A",
+    "SYN-B",
+    "SYN-C",
+    "SYN-D",
+    "SYN-E",
+    "SYN-F"
+  ],
+  "evaluation_cutoff_at": "2032-12-31T23:59:59Z",
+  "indicator": "IT.NET.USER.ZS",
+  "issue_at": "2029-12-18T12:00:00Z",
+  "max_observation_horizon": 3,
+  "methods": [
+    "persistence",
+    "local_drift",
+    "mean_change"
+  ],
+  "min_coverage": 0.7,
+  "mode": "synthetic",
+  "primary_loss": "MAE_pp",
+  "source_id": "fictional-provider",
+  "study_id": "R11-fictional-workflow",
+  "target_year": 2030
+}

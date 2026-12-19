@@ -1,0 +1,47 @@
+{
+  "fictional": true,
+  "records": [
+    {
+      "country": "SYN-A",
+      "released_at": "2031-06-01T00:00:00Z",
+      "value": 50,
+      "vintage": "first",
+      "year": 2030
+    },
+    {
+      "country": "SYN-A",
+      "released_at": "2032-06-01T00:00:00Z",
+      "value": 49,
+      "vintage": "revision",
+      "year": 2030
+    },
+    {
+      "country": "SYN-B",
+      "released_at": "2031-07-01T00:00:00Z",
+      "value": 98,
+      "vintage": "first",
+      "year": 2030
+    },
+    {
+      "country": "SYN-C",
+      "released_at": "2031-08-01T00:00:00Z",
+      "value": 54,
+      "vintage": "first",
+      "year": 2030
+    },
+    {
+      "country": "SYN-C",
+      "released_at": "2032-08-01T00:00:00Z",
+      "value": 56,
+      "vintage": "revision",
+      "year": 2030
+    },
+    {
+      "country": "SYN-D",
+      "released_at": "2031-06-01T00:00:00Z",
+      "value": 63,
+      "vintage": "first",
+      "year": 2030
+    }
+  ]
+}

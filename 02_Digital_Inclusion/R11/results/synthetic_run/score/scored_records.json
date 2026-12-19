@@ -1,0 +1,200 @@
+[
+  {
+    "actual_pp": 50.0,
+    "country": "SYN-A",
+    "error_pp": -10.0,
+    "last_observed_year": 2028,
+    "method": "persistence",
+    "observation_horizon": 2,
+    "prediction_pp": 40.0,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 98.0,
+    "country": "SYN-B",
+    "error_pp": -6.0,
+    "last_observed_year": 2028,
+    "method": "persistence",
+    "observation_horizon": 2,
+    "prediction_pp": 92.0,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 54.0,
+    "country": "SYN-C",
+    "error_pp": -12.0,
+    "last_observed_year": 2027,
+    "method": "persistence",
+    "observation_horizon": 3,
+    "prediction_pp": 42.0,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 50.0,
+    "country": "SYN-A",
+    "error_pp": 0.0,
+    "last_observed_year": 2028,
+    "method": "local_drift",
+    "observation_horizon": 2,
+    "prediction_pp": 50.0,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 98.0,
+    "country": "SYN-B",
+    "error_pp": 2.0,
+    "last_observed_year": 2028,
+    "method": "local_drift",
+    "observation_horizon": 2,
+    "prediction_pp": 100.0,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 54.0,
+    "country": "SYN-C",
+    "error_pp": 0.0,
+    "last_observed_year": 2027,
+    "method": "local_drift",
+    "observation_horizon": 3,
+    "prediction_pp": 54.0,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 50.0,
+    "country": "SYN-A",
+    "error_pp": 0.0,
+    "last_observed_year": 2028,
+    "method": "mean_change",
+    "observation_horizon": 2,
+    "prediction_pp": 50.0,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 98.0,
+    "country": "SYN-B",
+    "error_pp": 2.0,
+    "last_observed_year": 2028,
+    "method": "mean_change",
+    "observation_horizon": 2,
+    "prediction_pp": 100.0,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 54.0,
+    "country": "SYN-C",
+    "error_pp": -1.5,
+    "last_observed_year": 2027,
+    "method": "mean_change",
+    "observation_horizon": 3,
+    "prediction_pp": 52.5,
+    "target_year": 2030,
+    "vintage": "first"
+  },
+  {
+    "actual_pp": 49.0,
+    "country": "SYN-A",
+    "error_pp": -9.0,
+    "last_observed_year": 2028,
+    "method": "persistence",
+    "observation_horizon": 2,
+    "prediction_pp": 40.0,
+    "target_year": 2030,
+    "vintage": "latest"
+  },
+  {
+    "actual_pp": 98.0,
+    "country": "SYN-B",
+    "error_pp": -6.0,
+    "last_observed_year": 2028,
+    "method": "persistence",
+    "observation_horizon": 2,
+    "prediction_pp": 92.0,
+    "target_year": 2030,
+    "vintage": "latest"
+  },
+  {
+    "actual_pp": 56.0,
+    "country": "SYN-C",
+    "error_pp": -14.0,
+    "last_observed_year": 2027,
+    "method": "persistence",
+    "observation_horizon": 3,
+    "prediction_pp": 42.0,
+    "target_year": 2030,
+    "vintage": "latest"
+  },
+  {
+    "actual_pp": 49.0,
+    "country": "SYN-A",
+    "error_pp": 1.0,
+    "last_observed_year": 2028,
+    "method": "local_drift",
+    "observation_horizon": 2,
+    "prediction_pp": 50.0,
+    "target_year": 2030,
+    "vintage": "latest"
+  },
+  {
+    "actual_pp": 98.0,
+    "country": "SYN-B",
+    "error_pp": 2.0,
+    "last_observed_year": 2028,
+    "method": "local_drift",
+    "observation_horizon": 2,
+    "prediction_pp": 100.0,
+    "target_year": 2030,
+    "vintage": "latest"
+  },
+  {
+    "actual_pp": 56.0,
+    "country": "SYN-C",
+    "error_pp": -2.0,
+    "last_observed_year": 2027,
+    "method": "local_drift",
+    "observation_horizon": 3,
+    "prediction_pp": 54.0,
+    "target_year": 2030,
+    "vintage": "latest"
+  },
+  {
+    "actual_pp": 49.0,
+    "country": "SYN-A",
+    "error_pp": 1.0,
+    "last_observed_year": 2028,
+    "method": "mean_change",
+    "observation_horizon": 2,
+    "prediction_pp": 50.0,
+    "target_year": 2030,
+    "vintage": "latest"
+  },
+  {
+    "actual_pp": 98.0,
+    "country": "SYN-B",
+    "error_pp": 2.0,
+    "last_observed_year": 2028,
+    "method": "mean_change",
+    "observation_horizon": 2,
+    "prediction_pp": 100.0,
+    "target_year": 2030,
+    "vintage": "latest"
+  },
+  {
+    "actual_pp": 56.0,
+    "country": "SYN-C",
+    "error_pp": -3.5,
+    "last_observed_year": 2027,
+    "method": "mean_change",
+    "observation_horizon": 3,
+    "prediction_pp": 52.5,
+    "target_year": 2030,
+    "vintage": "latest"
+  }
+]

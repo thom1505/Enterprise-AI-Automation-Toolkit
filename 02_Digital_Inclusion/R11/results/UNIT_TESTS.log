@@ -1,0 +1,47 @@
+test_anchor_after_target_start (test_prospective.R11Tests.test_anchor_after_target_start) ... ok
+test_anchor_before_issue (test_prospective.R11Tests.test_anchor_before_issue) ... ok
+test_duplicate_country (test_prospective.R11Tests.test_duplicate_country) ... ok
+test_duplicate_first_label (test_prospective.R11Tests.test_duplicate_first_label) ... ok
+test_duplicate_history (test_prospective.R11Tests.test_duplicate_history) ... ok
+test_duplicate_json_key (test_prospective.R11Tests.test_duplicate_json_key) ... ok
+test_duplicate_release (test_prospective.R11Tests.test_duplicate_release) ... ok
+test_extra_bundle_file (test_prospective.R11Tests.test_extra_bundle_file) ... ok
+test_fake_demo_anchor (test_prospective.R11Tests.test_fake_demo_anchor) ... ok
+test_forged_expected_manifest (test_prospective.R11Tests.test_forged_expected_manifest) ... ok
+test_freeze_existing_directory (test_prospective.R11Tests.test_freeze_existing_directory) ... ok
+test_high_clip (test_prospective.R11Tests.test_high_clip) ... ok
+test_history_released_after_retrieval (test_prospective.R11Tests.test_history_released_after_retrieval) ... ok
+test_history_released_before_period_end (test_prospective.R11Tests.test_history_released_before_period_end) ... ok
+test_history_retrieved_after_issue (test_prospective.R11Tests.test_history_retrieved_after_issue) ... ok
+test_history_wrong_source (test_prospective.R11Tests.test_history_wrong_source) ... ok
+test_locked_method_inventory (test_prospective.R11Tests.test_locked_method_inventory) ... ok
+test_matched_denominator (test_prospective.R11Tests.test_matched_denominator) ... ok
+test_naive_timestamp (test_prospective.R11Tests.test_naive_timestamp) ... ok
+test_no_claim_independent (test_prospective.R11Tests.test_no_claim_independent) ... ok
+test_no_history (test_prospective.R11Tests.test_no_history) ... ok
+test_no_scored_targets (test_prospective.R11Tests.test_no_scored_targets) ... ok
+test_nonfinite_json (test_prospective.R11Tests.test_nonfinite_json) ... ok
+test_out_of_range (test_prospective.R11Tests.test_out_of_range) ... ok
+test_outcome_early_release (test_prospective.R11Tests.test_outcome_early_release) ... ok
+test_outcome_hash_mismatch (test_prospective.R11Tests.test_outcome_hash_mismatch) ... ok
+test_outcome_release_after_retrieval (test_prospective.R11Tests.test_outcome_release_after_retrieval) ... ok
+test_outcome_retrieval_after_cutoff (test_prospective.R11Tests.test_outcome_retrieval_after_cutoff) ... ok
+test_protocol_unsorted (test_prospective.R11Tests.test_protocol_unsorted) ... ok
+test_raw_history_hash (test_prospective.R11Tests.test_raw_history_hash) ... ok
+test_real_candidate_label_is_not_verified (test_prospective.R11Tests.test_real_candidate_label_is_not_verified) ... ok
+test_reference_replay (test_prospective.R11Tests.test_reference_replay) ... ok
+test_revision_without_first (test_prospective.R11Tests.test_revision_without_first) ... ok
+test_score_replay_detects_mutation (test_prospective.R11Tests.test_score_replay_detects_mutation) ... ok
+test_stale_and_consecutive_lags (test_prospective.R11Tests.test_stale_and_consecutive_lags) ... ok
+test_tampered_manifest (test_prospective.R11Tests.test_tampered_manifest) ... ok
+test_tampered_prediction (test_prospective.R11Tests.test_tampered_prediction) ... ok
+test_target_observation_in_history (test_prospective.R11Tests.test_target_observation_in_history) ... ok
+test_unregistered_outcome_country (test_prospective.R11Tests.test_unregistered_outcome_country) ... ok
+test_wrong_indicator (test_prospective.R11Tests.test_wrong_indicator) ... ok
+test_wrong_issue_year (test_prospective.R11Tests.test_wrong_issue_year) ... ok
+test_zero_valid_and_negative_clipped (test_prospective.R11Tests.test_zero_valid_and_negative_clipped) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.056s
+
+OK

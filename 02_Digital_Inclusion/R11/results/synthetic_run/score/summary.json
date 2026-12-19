@@ -1,0 +1,80 @@
+{
+  "coverage_floor": 0.7,
+  "coverage_gate": "INSUFFICIENT",
+  "declared_anchor": {
+    "manifest_sha256": "68eb198b5a72d7b2efe820d346b1f855c993971ac1043e199077c8ed3c8c4ace",
+    "published_at": "2029-12-18T12:01:00Z",
+    "reference": "synthetic-demo-not-registered"
+  },
+  "earliest_available_observation_horizon": 2,
+  "eligible_forecast": 4,
+  "engine": "bridgewell-r11.0",
+  "evaluation_cutoff_at": "2032-12-31T23:59:59Z",
+  "external_anchor_verified": false,
+  "forecast_coverage": 0.6666666666666666,
+  "independent_human_review": false,
+  "indicator": "IT.NET.USER.ZS",
+  "issue_at": "2029-12-18T12:00:00Z",
+  "largest_available_observation_horizon": 3,
+  "limitations": "Anchor timestamp/reference and observation availability/release labels are supplied, not independently authenticated; normalized rows are not independently reconciled to provider raw bytes. No client outcomes, no independent-source validation, no significance test. Latest means latest declared available revision as of cutoff (first if no revision).",
+  "matched_scored": 3,
+  "mode": "synthetic",
+  "outcome_raw_sha256": "8c8cff09082091c60dd275f3da6544837759753740b4eec41a7faa144e7309a2",
+  "outcome_snapshot_sha256": "4b7c35a4678649552ed33c3499de772f8de7969638ae04ad33fb665f1eb46155",
+  "paired_revision_mean_abs_change_pp": 1.0,
+  "scheduled": 6,
+  "scored_country_revisions": 2,
+  "scores": {
+    "first": {
+      "local_drift": {
+        "bias_pp": 0.6666666666666666,
+        "mae_pp": 0.6666666666666666,
+        "max_abs_pp": 2.0,
+        "n": 3,
+        "rmse_pp": 1.1547005383792515
+      },
+      "mean_change": {
+        "bias_pp": 0.16666666666666666,
+        "mae_pp": 1.1666666666666667,
+        "max_abs_pp": 2.0,
+        "n": 3,
+        "rmse_pp": 1.4433756729740645
+      },
+      "persistence": {
+        "bias_pp": -9.333333333333334,
+        "mae_pp": 9.333333333333334,
+        "max_abs_pp": 12.0,
+        "n": 3,
+        "rmse_pp": 9.66091783079296
+      }
+    },
+    "latest": {
+      "local_drift": {
+        "bias_pp": 0.3333333333333333,
+        "mae_pp": 1.6666666666666667,
+        "max_abs_pp": 2.0,
+        "n": 3,
+        "rmse_pp": 1.7320508075688772
+      },
+      "mean_change": {
+        "bias_pp": -0.16666666666666666,
+        "mae_pp": 2.1666666666666665,
+        "max_abs_pp": 3.5,
+        "n": 3,
+        "rmse_pp": 2.3979157616563596
+      },
+      "persistence": {
+        "bias_pp": -9.666666666666666,
+        "mae_pp": 9.666666666666666,
+        "max_abs_pp": 14.0,
+        "n": 3,
+        "rmse_pp": 10.214368964029708
+      }
+    }
+  },
+  "scoring_coverage": 0.5,
+  "source_provenance_verified": false,
+  "status": "SYNTHETIC_WORKFLOW_DEMONSTRATION",
+  "study_id": "R11-fictional-workflow",
+  "target_year": 2030
+}

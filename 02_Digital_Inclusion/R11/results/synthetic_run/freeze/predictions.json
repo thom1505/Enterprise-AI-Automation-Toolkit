@@ -1,0 +1,98 @@
+[
+  {
+    "country": "SYN-A",
+    "last_observed_year": 2028,
+    "method": "persistence",
+    "observation_horizon": 2,
+    "prediction_pp": 40.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-A",
+    "last_observed_year": 2028,
+    "method": "local_drift",
+    "observation_horizon": 2,
+    "prediction_pp": 50.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-A",
+    "last_observed_year": 2028,
+    "method": "mean_change",
+    "observation_horizon": 2,
+    "prediction_pp": 50.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-B",
+    "last_observed_year": 2028,
+    "method": "persistence",
+    "observation_horizon": 2,
+    "prediction_pp": 92.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-B",
+    "last_observed_year": 2028,
+    "method": "local_drift",
+    "observation_horizon": 2,
+    "prediction_pp": 100.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-B",
+    "last_observed_year": 2028,
+    "method": "mean_change",
+    "observation_horizon": 2,
+    "prediction_pp": 100.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-C",
+    "last_observed_year": 2027,
+    "method": "persistence",
+    "observation_horizon": 3,
+    "prediction_pp": 42.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-C",
+    "last_observed_year": 2027,
+    "method": "local_drift",
+    "observation_horizon": 3,
+    "prediction_pp": 54.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-C",
+    "last_observed_year": 2027,
+    "method": "mean_change",
+    "observation_horizon": 3,
+    "prediction_pp": 52.5,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-F",
+    "last_observed_year": 2028,
+    "method": "persistence",
+    "observation_horizon": 2,
+    "prediction_pp": 68.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-F",
+    "last_observed_year": 2028,
+    "method": "local_drift",
+    "observation_horizon": 2,
+    "prediction_pp": 72.0,
+    "target_year": 2030
+  },
+  {
+    "country": "SYN-F",
+    "last_observed_year": 2028,
+    "method": "mean_change",
+    "observation_horizon": 2,
+    "prediction_pp": 75.0,
+    "target_year": 2030
+  }
+]
