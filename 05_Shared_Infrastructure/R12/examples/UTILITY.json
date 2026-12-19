@@ -1,0 +1,138 @@
+{
+  "assessments": {
+    "C01": {
+      "evidence_ref": "FICTIONAL-UTILITY-C01",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "tested"
+    },
+    "C02": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "F01": {
+      "evidence_ref": "FICTIONAL-UTILITY-F01",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "F02": {
+      "evidence_ref": "FICTIONAL-UTILITY-F02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "F03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "G01": {
+      "evidence_ref": "FICTIONAL-UTILITY-G01",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G02": {
+      "evidence_ref": "FICTIONAL-UTILITY-G02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G03": {
+      "evidence_ref": "FICTIONAL-UTILITY-G03",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G04": {
+      "evidence_ref": "FICTIONAL-UTILITY-G04",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G06": {
+      "evidence_ref": "FICTIONAL-UTILITY-G06",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G07": {
+      "evidence_ref": "FICTIONAL-UTILITY-G07",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "I01": {
+      "evidence_ref": "FICTIONAL-UTILITY-I01",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "I02": {
+      "evidence_ref": "FICTIONAL-UTILITY-I02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "I03": {
+      "evidence_ref": "FICTIONAL-UTILITY-I03",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "I06": {
+      "evidence_ref": "FICTIONAL-UTILITY-I06",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "tested"
+    },
+    "I07": {
+      "evidence_ref": "",
+      "note": "Physical and survey validation remains outstanding.",
+      "reviewer_role": "",
+      "status": "gap"
+    },
+    "I08": {
+      "evidence_ref": "FICTIONAL-UTILITY-I08",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "tested"
+    },
+    "T02": {
+      "evidence_ref": "FICTIONAL-UTILITY-T02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "tested"
+    },
+    "T03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T06": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    }
+  },
+  "case_id": "UTILITY",
+  "mode": "synthetic",
+  "scope": {
+    "agentic": false,
+    "ai": false,
+    "consequential": false,
+    "dpi": true,
+    "engineering": true,
+    "exchange": true,
+    "identity": false,
+    "payment": false,
+    "personal": false
+  },
+  "title": "Shared utility and geospatial data concept (fictional)"
+}

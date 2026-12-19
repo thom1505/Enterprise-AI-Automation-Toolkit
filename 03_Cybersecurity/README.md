@@ -2,7 +2,13 @@
 
 [Return to master roadmap](../README.md)
 
-Status: Planned research.
+## R12 — Digital transformation assurance
+
+R12 adds defensive evidence requirements for trust boundaries, minimum access, incident readiness, restoration, vendor exit and training. Actual institutional controls and authorized defensive tests remain to be independently evaluated.
+
+[Open R12 toolkit](../05_Shared_Infrastructure/R12/README.md).
+
+Status: R12 advisory checklist implemented; dedicated field validation and client delivery remain outstanding.
 
 ## Research Objectives
 

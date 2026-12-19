@@ -2,7 +2,13 @@
 
 [Return to master roadmap](../README.md)
 
-Status: Planned research.
+## R12 — Digital transformation assurance
+
+R12 adds scoped DPI classification, alternative identity access, payment and exchange checks, inclusion tests, redress and a readiness brief. R4a–R11 are separate country-level statistical and prospective-framework releases; no household-level inclusion or live DPI deployment is claimed.
+
+[Open R12 toolkit](../05_Shared_Infrastructure/R12/README.md).
+
+Status: R12 advisory checklist implemented; dedicated field validation and client delivery remain outstanding.
 
 ## Research Objectives
 

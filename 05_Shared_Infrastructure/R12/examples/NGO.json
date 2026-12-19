@@ -1,0 +1,150 @@
+{
+  "assessments": {
+    "C01": {
+      "evidence_ref": "FICTIONAL-NGO-C01",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "tested"
+    },
+    "C02": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "C03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "F01": {
+      "evidence_ref": "",
+      "note": "No recurrent cost owner.",
+      "reviewer_role": "",
+      "status": "gap"
+    },
+    "F02": {
+      "evidence_ref": "FICTIONAL-NGO-F02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "F03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "G01": {
+      "evidence_ref": "FICTIONAL-NGO-G01",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G02": {
+      "evidence_ref": "FICTIONAL-NGO-G02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G03": {
+      "evidence_ref": "FICTIONAL-NGO-G03",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G05": {
+      "evidence_ref": "FICTIONAL-NGO-G05",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G06": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "G07": {
+      "evidence_ref": "FICTIONAL-NGO-G07",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "I01": {
+      "evidence_ref": "",
+      "note": "Assisted low-bandwidth workflows not yet specified.",
+      "reviewer_role": "",
+      "status": "gap"
+    },
+    "I02": {
+      "evidence_ref": "FICTIONAL-NGO-I02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "I06": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "I08": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T01": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T02": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T04": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T05": {
+      "evidence_ref": "",
+      "note": "Agent action allowlist and independent approval tests missing.",
+      "reviewer_role": "",
+      "status": "gap"
+    },
+    "T06": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    }
+  },
+  "case_id": "NGO",
+  "mode": "synthetic",
+  "scope": {
+    "agentic": true,
+    "ai": true,
+    "consequential": false,
+    "dpi": false,
+    "engineering": false,
+    "exchange": false,
+    "identity": false,
+    "payment": false,
+    "personal": true
+  },
+  "title": "NGO operations framework (fictional)"
+}

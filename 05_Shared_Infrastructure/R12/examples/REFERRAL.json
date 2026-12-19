@@ -1,0 +1,150 @@
+{
+  "assessments": {
+    "C01": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "C02": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "C04": {
+      "evidence_ref": "",
+      "note": "Independent, accessible redress not established.",
+      "reviewer_role": "",
+      "status": "gap"
+    },
+    "F01": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "F02": {
+      "evidence_ref": "FICTIONAL-REFERRAL-F02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "F03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "G01": {
+      "evidence_ref": "FICTIONAL-REFERRAL-G01",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G02": {
+      "evidence_ref": "",
+      "note": "Authority for cross-agency referral not established.",
+      "reviewer_role": "",
+      "status": "gap"
+    },
+    "G03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "G04": {
+      "evidence_ref": "FICTIONAL-REFERRAL-G04",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "G06": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "G07": {
+      "evidence_ref": "FICTIONAL-REFERRAL-G07",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "I01": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "I02": {
+      "evidence_ref": "FICTIONAL-REFERRAL-I02",
+      "note": "Hypothetical evidence declaration only; no test of a real service.",
+      "reviewer_role": "Simulated reviewer",
+      "status": "documented"
+    },
+    "I03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "I04": {
+      "evidence_ref": "",
+      "note": "Alternative identity verification not tested.",
+      "reviewer_role": "",
+      "status": "gap"
+    },
+    "I06": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "I08": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T01": {
+      "evidence_ref": "",
+      "note": "Privacy impact assessment not yet completed.",
+      "reviewer_role": "",
+      "status": "gap"
+    },
+    "T02": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T03": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    },
+    "T06": {
+      "evidence_ref": "",
+      "note": "",
+      "reviewer_role": "",
+      "status": "unknown"
+    }
+  },
+  "case_id": "REFERRAL",
+  "mode": "synthetic",
+  "scope": {
+    "agentic": false,
+    "ai": false,
+    "consequential": true,
+    "dpi": true,
+    "engineering": false,
+    "exchange": true,
+    "identity": true,
+    "payment": false,
+    "personal": true
+  },
+  "title": "Public service referral concept (fictional)"
+}

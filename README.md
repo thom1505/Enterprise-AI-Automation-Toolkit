@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R11-blue)
+![Research release](https://img.shields.io/badge/research_release-R12-blue)
 ![R10 audit tests](https://img.shields.io/badge/R10_audit_tests-16%2F16_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -63,6 +63,15 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 - [WNTR hydraulic design-verification extension](https://github.com/USEPA/WNTR/pull/578) — externally reviewed contribution merged 11 November 2026.
 - [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
 - [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
+
+### R12 — Digital transformation, DPI and responsible AI assurance
+
+Bridgewell's own applied advisory toolkit informed by supplied study summaries and independently checked public references. It implements 28 readiness controls across infrastructure, governance, capacity, finance and trust, conditional on scope; it never grants deployment approval. Four fictional consultancy scenarios exercise the complete catalogue. The framework is not a UNDP or ITU assessment.
+
+- [Digital transformation assurance dashboard](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r12/index.html)
+- [R12 assessment toolkit](05_Shared_Infrastructure/R12/README.md) · [Delivery method](05_Shared_Infrastructure/R12/DELIVERY_METHOD.md) · [Source register](05_Shared_Infrastructure/R12/SOURCE_REGISTER.md)
+- [Trinidad and Tobago AI landscape context](05_Shared_Infrastructure/R12/TRINIDAD_TOBAGO_CONTEXT.md) · [Acceptance tests and monitoring](05_Shared_Infrastructure/R12/ACCEPTANCE_AND_MONITORING.md) · [Executive brief](05_Shared_Infrastructure/R12/EXECUTIVE_BRIEF.md)
+- 32 unit tests, four deterministic assessment replays and 48 dashboard filter combinations passed in development. No real client evidence, country readiness audit, official endorsement or actual service outcome is claimed.
 
 ### R11 — Prospective validation framework
 

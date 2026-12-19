@@ -1,0 +1,37 @@
+test_action_counts (test_assess.Tests.test_action_counts) ... ok
+test_agent_requires_ai (test_assess.Tests.test_agent_requires_ai) ... ok
+test_ai_scope (test_assess.Tests.test_ai_scope) ... ok
+test_all_controls_covered (test_assess.Tests.test_all_controls_covered) ... ok
+test_blank_unknown (test_assess.Tests.test_blank_unknown) ... ok
+test_candidate_not_certified (test_assess.Tests.test_candidate_not_certified) ... ok
+test_catalog_sources (test_assess.Tests.test_catalog_sources) ... ok
+test_catalog_unique (test_assess.Tests.test_catalog_unique) ... ok
+test_create_no_overwrite (test_assess.Tests.test_create_no_overwrite) ... ok
+test_deterministic (test_assess.Tests.test_deterministic) ... ok
+test_digest_change (test_assess.Tests.test_digest_change) ... ok
+test_dimension_counts (test_assess.Tests.test_dimension_counts) ... ok
+test_dimensions (test_assess.Tests.test_dimensions) ... ok
+test_documented_discovery (test_assess.Tests.test_documented_discovery) ... ok
+test_documented_not_tested (test_assess.Tests.test_documented_not_tested) ... ok
+test_duplicate_keys (test_assess.Tests.test_duplicate_keys) ... ok
+test_extra_record (test_assess.Tests.test_extra_record) ... ok
+test_gap_note_required (test_assess.Tests.test_gap_note_required) ... ok
+test_hidden_field_not_accepted (test_assess.Tests.test_hidden_field_not_accepted) ... ok
+test_identity_requires_personal (test_assess.Tests.test_identity_requires_personal) ... ok
+test_invalid_case_id (test_assess.Tests.test_invalid_case_id) ... ok
+test_known_blocking_gap (test_assess.Tests.test_known_blocking_gap) ... ok
+test_missing_record (test_assess.Tests.test_missing_record) ... ok
+test_no_auto_approval (test_assess.Tests.test_no_auto_approval) ... ok
+test_no_unjustified_na (test_assess.Tests.test_no_unjustified_na) ... ok
+test_optional_gap (test_assess.Tests.test_optional_gap) ... ok
+test_payment_not_automatically_dpi (test_assess.Tests.test_payment_not_automatically_dpi) ... ok
+test_reference_required (test_assess.Tests.test_reference_required) ... ok
+test_replay (test_assess.Tests.test_replay) ... ok
+test_reviewer_required (test_assess.Tests.test_reviewer_required) ... ok
+test_scope_incomplete (test_assess.Tests.test_scope_incomplete) ... ok
+test_scope_type (test_assess.Tests.test_scope_type) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.069s
+
+OK

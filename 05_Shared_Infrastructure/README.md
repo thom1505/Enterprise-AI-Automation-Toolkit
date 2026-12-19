@@ -2,7 +2,13 @@
 
 [Return to master roadmap](../README.md)
 
-Status: Planned expansion of the existing baseline.
+## R12 — Digital transformation assurance
+
+R12 is implemented as a standard-library Python advisory checklist with 28 controls, four fictional examples and an interactive evidence dashboard. It covers cross-workstream governance and readiness without claiming independent assurance.
+
+[Open R12 toolkit](R12/README.md).
+
+Status: R12 assurance toolkit implemented; remaining infrastructure expansion is planned.
 
 ## Proposed Technology
 

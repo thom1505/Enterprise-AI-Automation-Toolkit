@@ -1,0 +1,484 @@
+{
+  "version": "R12.0",
+  "sources": {
+    "F2": "Foundations notes p.2",
+    "F3": "Foundations notes p.3",
+    "F4": "Foundations notes p.4",
+    "F5": "Foundations notes p.5",
+    "F6": "Foundations notes p.6",
+    "F7": "Foundations notes p.7",
+    "F8": "Foundations notes p.8",
+    "F9": "Foundations notes p.9",
+    "D2": "DPI expanded notes p.2",
+    "D3": "DPI expanded notes p.3",
+    "D4": "DPI expanded notes p.4",
+    "D5": "DPI expanded notes p.5",
+    "D6": "DPI expanded notes p.6",
+    "D8": "DPI expanded notes p.8",
+    "D11": "DPI expanded notes p.11",
+    "D12": "DPI expanded notes p.12",
+    "D13": "DPI expanded notes p.13",
+    "D14": "DPI expanded notes p.14",
+    "D15": "DPI expanded notes p.15",
+    "D17": "DPI expanded notes p.17",
+    "D20": "DPI expanded notes p.20–21",
+    "A1": "AI critical points p.1",
+    "A2": "AI critical points p.2",
+    "A3": "AI critical points p.3",
+    "A4": "AI critical points p.4",
+    "B1": "Bridgewell R3b workflow controls; original extension, not course taxonomy"
+  },
+  "controls": [
+    {
+      "id": "G01",
+      "dimension": "Governance",
+      "title": "Service purpose and alternatives",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Discovery",
+      "owner": "Programme sponsor",
+      "evidence": "Approved problem statement, affected groups, alternatives and outcome baseline",
+      "action": "Define public value, examine non-digital and non-AI options, agree success measures",
+      "source_keys": [
+        "F3",
+        "F8",
+        "A2",
+        "D11"
+      ]
+    },
+    {
+      "id": "G02",
+      "dimension": "Governance",
+      "title": "Authority and institutional ownership",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Discovery",
+      "owner": "Accountable sponsor",
+      "evidence": "Documented mandates, named decision owner, responsibility map and jurisdiction review",
+      "action": "Confirm authority and accountable roles; obtain qualified local legal input",
+      "source_keys": [
+        "F4",
+        "D17",
+        "A1"
+      ]
+    },
+    {
+      "id": "G03",
+      "dimension": "Governance",
+      "title": "Data governance and permitted purpose",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Design",
+      "owner": "Data steward",
+      "evidence": "Data inventory, provenance, approved purposes, minimum fields, retention and correction plan",
+      "action": "Agree permitted data uses and steward responsibilities; remove unnecessary fields",
+      "source_keys": [
+        "F5",
+        "D6",
+        "D14"
+      ]
+    },
+    {
+      "id": "G04",
+      "dimension": "Governance",
+      "title": "DPI classification and reusable capability",
+      "applies_when": "dpi",
+      "blocking": true,
+      "phase": "Discovery",
+      "owner": "Architecture lead",
+      "evidence": "Service inventory, participating institutions, shared capability, governance and access rules",
+      "action": "Separate service interface from reusable rails; confirm actual shared operation",
+      "source_keys": [
+        "F6",
+        "D2",
+        "D11"
+      ]
+    },
+    {
+      "id": "G05",
+      "dimension": "Governance",
+      "title": "AI inventory and consequence classification",
+      "applies_when": "ai",
+      "blocking": true,
+      "phase": "Discovery",
+      "owner": "AI risk owner",
+      "evidence": "AI inventory including embedded tools, use classification, decision authority and approval boundaries",
+      "action": "Map AI uses and distinguish assistance from consequential decisions",
+      "source_keys": [
+        "F7",
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "id": "G06",
+      "dimension": "Governance",
+      "title": "Procurement sovereignty and exit",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Design",
+      "owner": "Procurement lead",
+      "evidence": "Contract conditions for licensing, audit, portability, APIs, vendor obligations, exit and handover",
+      "action": "Define exit tests and acceptance evidence before contract approval",
+      "source_keys": [
+        "D5",
+        "D13",
+        "A2"
+      ]
+    },
+    {
+      "id": "G07",
+      "dimension": "Governance",
+      "title": "Stakeholder co-design and evidence review",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Discovery",
+      "owner": "Engagement lead",
+      "evidence": "Consultation plan, accessible participation, findings, unresolved dissent and response record",
+      "action": "Include underserved users and institutional owners; document changes made",
+      "source_keys": [
+        "F4",
+        "D14",
+        "D17"
+      ]
+    },
+    {
+      "id": "I01",
+      "dimension": "Infrastructure",
+      "title": "Access, connectivity and assisted channels",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Design",
+      "owner": "Service design lead",
+      "evidence": "Accessibility and low-bandwidth test plan, assisted or non-digital routes and failure scenarios",
+      "action": "Design alternative routes and test with representative users",
+      "source_keys": [
+        "F4",
+        "F6",
+        "D14",
+        "D17"
+      ]
+    },
+    {
+      "id": "I02",
+      "dimension": "Infrastructure",
+      "title": "Architecture decision and trust boundaries",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Design",
+      "owner": "Architecture lead",
+      "evidence": "Data flow, alternatives comparison, dependency and trust-boundary map",
+      "action": "Compare centralised, federated and distributed designs against risks and capacity",
+      "source_keys": [
+        "D4",
+        "D12"
+      ]
+    },
+    {
+      "id": "I03",
+      "dimension": "Infrastructure",
+      "title": "Secure interoperability and source stewardship",
+      "applies_when": "exchange",
+      "blocking": true,
+      "phase": "Design",
+      "owner": "Integration lead",
+      "evidence": "Interface schemas, approved minimum attributes, authentication, audit and ownership",
+      "action": "Specify purpose-bound exchange and cross-system correction procedures",
+      "source_keys": [
+        "D3",
+        "D12",
+        "D13"
+      ]
+    },
+    {
+      "id": "I04",
+      "dimension": "Infrastructure",
+      "title": "Identity verification and alternative access",
+      "applies_when": "identity",
+      "blocking": true,
+      "phase": "Design",
+      "owner": "Identity service owner",
+      "evidence": "Verification rules, failure and correction tests, assisted alternative and access authorization",
+      "action": "Separate identity, authentication and authorization; test failure without automatic denial",
+      "source_keys": [
+        "D3",
+        "D15",
+        "F6"
+      ]
+    },
+    {
+      "id": "I05",
+      "dimension": "Infrastructure",
+      "title": "Payment integrity and exception handling",
+      "applies_when": "payment",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Payment operations lead",
+      "evidence": "Settlement/reconciliation tests, duplicate detection, failed transfer handling and complaints route",
+      "action": "Test payment exceptions with synthetic records and independent reconciliation",
+      "source_keys": [
+        "D3",
+        "D15",
+        "F2"
+      ]
+    },
+    {
+      "id": "I06",
+      "dimension": "Infrastructure",
+      "title": "Data validity and model evidence",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Technical evidence lead",
+      "evidence": "Source inventory, quality checks, missingness, validation dataset and limitations",
+      "action": "Validate completeness and suitability; preserve unknowns and independent evidence gaps",
+      "source_keys": [
+        "F5",
+        "A2",
+        "D11"
+      ]
+    },
+    {
+      "id": "I07",
+      "dimension": "Infrastructure",
+      "title": "Engineering and geospatial field verification",
+      "applies_when": "engineering",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Engineering lead",
+      "evidence": "Survey/measurement provenance, field validation, access restrictions and scope limitations",
+      "action": "Check data against physical evidence; withhold design sign-off until required validation",
+      "source_keys": [
+        "F9",
+        "D8"
+      ]
+    },
+    {
+      "id": "I08",
+      "dimension": "Infrastructure",
+      "title": "Recovery and continuity testing",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Operations lead",
+      "evidence": "Backup restoration, outage scenario, alternative channels and agreed recovery objectives",
+      "action": "Perform authorized recovery and outage tests before deployment",
+      "source_keys": [
+        "D12",
+        "D14",
+        "D15"
+      ]
+    },
+    {
+      "id": "C01",
+      "dimension": "Capacity",
+      "title": "Skills, staffing and handover",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Capacity development lead",
+      "evidence": "Skills gap, training plan, local administrator handover and support responsibilities",
+      "action": "Train staff and verify an independent operator can support the service",
+      "source_keys": [
+        "F3",
+        "D13",
+        "A3"
+      ]
+    },
+    {
+      "id": "C02",
+      "dimension": "Capacity",
+      "title": "Ecosystem and shared expertise",
+      "applies_when": "all",
+      "blocking": false,
+      "phase": "Discovery",
+      "owner": "Innovation lead",
+      "evidence": "Map agencies, civil society, academia, providers and skills/innovation partnerships",
+      "action": "Identify capacity partnerships and local knowledge-transfer options",
+      "source_keys": [
+        "F3",
+        "D17",
+        "A3"
+      ]
+    },
+    {
+      "id": "C03",
+      "dimension": "Capacity",
+      "title": "Human oversight competence and authority",
+      "applies_when": "ai",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Service decision owner",
+      "evidence": "Human review protocol, authority to intervene, training and realistic workloads",
+      "action": "Test human override, escalation and review against realistic examples",
+      "source_keys": [
+        "A1",
+        "A2",
+        "F7"
+      ]
+    },
+    {
+      "id": "C04",
+      "dimension": "Capacity",
+      "title": "Meaningful review and accessible appeals",
+      "applies_when": "consequential",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Service decision owner",
+      "evidence": "Review and appeal procedure, accessible contact channels, correction and remedy tests",
+      "action": "Provide accountable human redress; never rely solely on automated denial",
+      "source_keys": [
+        "A1",
+        "A2",
+        "F7",
+        "D15"
+      ]
+    },
+    {
+      "id": "F01",
+      "dimension": "Finance",
+      "title": "Lifecycle affordability and recurrent funding",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Design",
+      "owner": "Finance lead",
+      "evidence": "Lifecycle cost assumptions, security/accessibility/staff costs, recurrent funding owner and replacement plan",
+      "action": "Budget operating and transition costs; verify responsibility beyond pilot",
+      "source_keys": [
+        "F3",
+        "D17",
+        "A3"
+      ]
+    },
+    {
+      "id": "F02",
+      "dimension": "Finance",
+      "title": "Benefits baseline and outcome monitoring",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Discovery",
+      "owner": "Monitoring lead",
+      "evidence": "Indicator definitions, denominator, baseline, outcome, exclusions and collection plan",
+      "action": "Track successful completion, service costs, harms and accessibility instead of adoption alone",
+      "source_keys": [
+        "F4",
+        "D11",
+        "A2"
+      ]
+    },
+    {
+      "id": "F03",
+      "dimension": "Finance",
+      "title": "Phased evaluation and scaling decision",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Programme board",
+      "evidence": "Bounded pilot, agreed acceptance criteria, independent evaluation plan and scale/suspension criteria",
+      "action": "Require evidence of value, harm mitigation, finance and ownership before expansion",
+      "source_keys": [
+        "D20",
+        "A3"
+      ]
+    },
+    {
+      "id": "T01",
+      "dimension": "Trust",
+      "title": "Privacy, minimisation and data protection impact",
+      "applies_when": "personal",
+      "blocking": true,
+      "phase": "Design",
+      "owner": "Privacy lead",
+      "evidence": "Data protection impact analysis, lawful purpose review, minimisation, retention and affected-user rights",
+      "action": "Conduct context-specific privacy assessment and obtain local legal review",
+      "source_keys": [
+        "F5",
+        "D6",
+        "D14",
+        "A1"
+      ]
+    },
+    {
+      "id": "T02",
+      "dimension": "Trust",
+      "title": "Access control, security and incident response",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Security lead",
+      "evidence": "Least-privilege access tests, segregation, logs, incident process and security review",
+      "action": "Exercise permitted defensive controls and escalation; protect audit integrity",
+      "source_keys": [
+        "D12",
+        "D14",
+        "D15",
+        "A2"
+      ]
+    },
+    {
+      "id": "T03",
+      "dimension": "Trust",
+      "title": "Inclusion, disparity and accessibility testing",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Inclusion lead",
+      "evidence": "Representative testing plan, disaggregated denominators where lawful, exclusion/complaint evidence",
+      "action": "Test with underserved groups; retain unknowns and offer correction/alternative channels",
+      "source_keys": [
+        "F2",
+        "F4",
+        "D14",
+        "D17"
+      ]
+    },
+    {
+      "id": "T04",
+      "dimension": "Trust",
+      "title": "AI reliability, bias and explanation",
+      "applies_when": "ai",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "AI evaluation lead",
+      "evidence": "Representative test data, baseline comparisons, subgroup limitations, factual verification and explanation tests",
+      "action": "Assess failure and bias; verify generated claims against evidence; do not equate plausibility with accuracy",
+      "source_keys": [
+        "F7",
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "id": "T05",
+      "dimension": "Trust",
+      "title": "AI agent boundaries and action approval",
+      "applies_when": "agentic",
+      "blocking": true,
+      "phase": "Validation",
+      "owner": "Automation owner",
+      "evidence": "Approved tool/action allowlist, sandbox, external-action confirmation, audit and adversarial tests",
+      "action": "Constrain agents; block unauthorized release, secrets and irreversible actions",
+      "source_keys": [
+        "A1",
+        "A2",
+        "B1"
+      ]
+    },
+    {
+      "id": "T06",
+      "dimension": "Trust",
+      "title": "Change, retirement and safe data disposal",
+      "applies_when": "all",
+      "blocking": true,
+      "phase": "Handover",
+      "owner": "Operations lead",
+      "evidence": "Change approval, reassessment, migration, retention/disposal, revocation and supplier exit plan",
+      "action": "Test handover and continuity; reassess new data links or automation scope",
+      "source_keys": [
+        "D14",
+        "D13",
+        "A3"
+      ]
+    }
+  ]
+}

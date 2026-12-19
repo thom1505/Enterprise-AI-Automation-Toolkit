@@ -1,0 +1,660 @@
+{
+  "actions": [
+    {
+      "action": "Check data against physical evidence; withhold design sign-off until required validation",
+      "blocking": true,
+      "evidence": "Survey/measurement provenance, field validation, access restrictions and scope limitations",
+      "id": "I07",
+      "owner": "Engineering lead",
+      "phase": "Validation",
+      "required_level": "tested",
+      "status": "gap",
+      "title": "Engineering and geospatial field verification"
+    },
+    {
+      "action": "Require evidence of value, harm mitigation, finance and ownership before expansion",
+      "blocking": true,
+      "evidence": "Bounded pilot, agreed acceptance criteria, independent evaluation plan and scale/suspension criteria",
+      "id": "F03",
+      "owner": "Programme board",
+      "phase": "Validation",
+      "required_level": "tested",
+      "status": "unknown",
+      "title": "Phased evaluation and scaling decision"
+    },
+    {
+      "action": "Test with underserved groups; retain unknowns and offer correction/alternative channels",
+      "blocking": true,
+      "evidence": "Representative testing plan, disaggregated denominators where lawful, exclusion/complaint evidence",
+      "id": "T03",
+      "owner": "Inclusion lead",
+      "phase": "Validation",
+      "required_level": "tested",
+      "status": "unknown",
+      "title": "Inclusion, disparity and accessibility testing"
+    },
+    {
+      "action": "Test handover and continuity; reassess new data links or automation scope",
+      "blocking": true,
+      "evidence": "Change approval, reassessment, migration, retention/disposal, revocation and supplier exit plan",
+      "id": "T06",
+      "owner": "Operations lead",
+      "phase": "Handover",
+      "required_level": "tested",
+      "status": "unknown",
+      "title": "Change, retirement and safe data disposal"
+    },
+    {
+      "action": "Identify capacity partnerships and local knowledge-transfer options",
+      "blocking": false,
+      "evidence": "Map agencies, civil society, academia, providers and skills/innovation partnerships",
+      "id": "C02",
+      "owner": "Innovation lead",
+      "phase": "Discovery",
+      "required_level": "documented",
+      "status": "unknown",
+      "title": "Ecosystem and shared expertise"
+    }
+  ],
+  "authorization_granted": false,
+  "case_id": "UTILITY",
+  "catalog_sha256": "ea242b70f82c0df8c650e0d1c999bbee7535f7bb8d2337a7f6753805186a052a",
+  "controls": [
+    {
+      "action": "Define public value, examine non-digital and non-AI options, agree success measures",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Governance",
+      "evidence": "Approved problem statement, affected groups, alternatives and outcome baseline",
+      "id": "G01",
+      "meets_declared_evidence": true,
+      "owner": "Programme sponsor",
+      "phase": "Discovery",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-G01",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F3",
+        "F8",
+        "A2",
+        "D11"
+      ],
+      "status": "documented",
+      "title": "Service purpose and alternatives"
+    },
+    {
+      "action": "Confirm authority and accountable roles; obtain qualified local legal input",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Governance",
+      "evidence": "Documented mandates, named decision owner, responsibility map and jurisdiction review",
+      "id": "G02",
+      "meets_declared_evidence": true,
+      "owner": "Accountable sponsor",
+      "phase": "Discovery",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-G02",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F4",
+        "D17",
+        "A1"
+      ],
+      "status": "documented",
+      "title": "Authority and institutional ownership"
+    },
+    {
+      "action": "Agree permitted data uses and steward responsibilities; remove unnecessary fields",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Governance",
+      "evidence": "Data inventory, provenance, approved purposes, minimum fields, retention and correction plan",
+      "id": "G03",
+      "meets_declared_evidence": true,
+      "owner": "Data steward",
+      "phase": "Design",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-G03",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F5",
+        "D6",
+        "D14"
+      ],
+      "status": "documented",
+      "title": "Data governance and permitted purpose"
+    },
+    {
+      "action": "Separate service interface from reusable rails; confirm actual shared operation",
+      "action_required": false,
+      "applies_when": "dpi",
+      "blocking": true,
+      "dimension": "Governance",
+      "evidence": "Service inventory, participating institutions, shared capability, governance and access rules",
+      "id": "G04",
+      "meets_declared_evidence": true,
+      "owner": "Architecture lead",
+      "phase": "Discovery",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-G04",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F6",
+        "D2",
+        "D11"
+      ],
+      "status": "documented",
+      "title": "DPI classification and reusable capability"
+    },
+    {
+      "action": "Define exit tests and acceptance evidence before contract approval",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Governance",
+      "evidence": "Contract conditions for licensing, audit, portability, APIs, vendor obligations, exit and handover",
+      "id": "G06",
+      "meets_declared_evidence": true,
+      "owner": "Procurement lead",
+      "phase": "Design",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-G06",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "D5",
+        "D13",
+        "A2"
+      ],
+      "status": "documented",
+      "title": "Procurement sovereignty and exit"
+    },
+    {
+      "action": "Include underserved users and institutional owners; document changes made",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Governance",
+      "evidence": "Consultation plan, accessible participation, findings, unresolved dissent and response record",
+      "id": "G07",
+      "meets_declared_evidence": true,
+      "owner": "Engagement lead",
+      "phase": "Discovery",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-G07",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F4",
+        "D14",
+        "D17"
+      ],
+      "status": "documented",
+      "title": "Stakeholder co-design and evidence review"
+    },
+    {
+      "action": "Design alternative routes and test with representative users",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Infrastructure",
+      "evidence": "Accessibility and low-bandwidth test plan, assisted or non-digital routes and failure scenarios",
+      "id": "I01",
+      "meets_declared_evidence": true,
+      "owner": "Service design lead",
+      "phase": "Design",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-I01",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F4",
+        "F6",
+        "D14",
+        "D17"
+      ],
+      "status": "documented",
+      "title": "Access, connectivity and assisted channels"
+    },
+    {
+      "action": "Compare centralised, federated and distributed designs against risks and capacity",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Infrastructure",
+      "evidence": "Data flow, alternatives comparison, dependency and trust-boundary map",
+      "id": "I02",
+      "meets_declared_evidence": true,
+      "owner": "Architecture lead",
+      "phase": "Design",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-I02",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "D4",
+        "D12"
+      ],
+      "status": "documented",
+      "title": "Architecture decision and trust boundaries"
+    },
+    {
+      "action": "Specify purpose-bound exchange and cross-system correction procedures",
+      "action_required": false,
+      "applies_when": "exchange",
+      "blocking": true,
+      "dimension": "Infrastructure",
+      "evidence": "Interface schemas, approved minimum attributes, authentication, audit and ownership",
+      "id": "I03",
+      "meets_declared_evidence": true,
+      "owner": "Integration lead",
+      "phase": "Design",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-I03",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "D3",
+        "D12",
+        "D13"
+      ],
+      "status": "documented",
+      "title": "Secure interoperability and source stewardship"
+    },
+    {
+      "action": "Validate completeness and suitability; preserve unknowns and independent evidence gaps",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Infrastructure",
+      "evidence": "Source inventory, quality checks, missingness, validation dataset and limitations",
+      "id": "I06",
+      "meets_declared_evidence": true,
+      "owner": "Technical evidence lead",
+      "phase": "Validation",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-I06",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "tested"
+      },
+      "required_level": "tested",
+      "source_keys": [
+        "F5",
+        "A2",
+        "D11"
+      ],
+      "status": "tested",
+      "title": "Data validity and model evidence"
+    },
+    {
+      "action": "Check data against physical evidence; withhold design sign-off until required validation",
+      "action_required": true,
+      "applies_when": "engineering",
+      "blocking": true,
+      "dimension": "Infrastructure",
+      "evidence": "Survey/measurement provenance, field validation, access restrictions and scope limitations",
+      "id": "I07",
+      "meets_declared_evidence": false,
+      "owner": "Engineering lead",
+      "phase": "Validation",
+      "record": {
+        "evidence_ref": "",
+        "note": "Physical and survey validation remains outstanding.",
+        "reviewer_role": "",
+        "status": "gap"
+      },
+      "required_level": "tested",
+      "source_keys": [
+        "F9",
+        "D8"
+      ],
+      "status": "gap",
+      "title": "Engineering and geospatial field verification"
+    },
+    {
+      "action": "Perform authorized recovery and outage tests before deployment",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Infrastructure",
+      "evidence": "Backup restoration, outage scenario, alternative channels and agreed recovery objectives",
+      "id": "I08",
+      "meets_declared_evidence": true,
+      "owner": "Operations lead",
+      "phase": "Validation",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-I08",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "tested"
+      },
+      "required_level": "tested",
+      "source_keys": [
+        "D12",
+        "D14",
+        "D15"
+      ],
+      "status": "tested",
+      "title": "Recovery and continuity testing"
+    },
+    {
+      "action": "Train staff and verify an independent operator can support the service",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Capacity",
+      "evidence": "Skills gap, training plan, local administrator handover and support responsibilities",
+      "id": "C01",
+      "meets_declared_evidence": true,
+      "owner": "Capacity development lead",
+      "phase": "Validation",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-C01",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "tested"
+      },
+      "required_level": "tested",
+      "source_keys": [
+        "F3",
+        "D13",
+        "A3"
+      ],
+      "status": "tested",
+      "title": "Skills, staffing and handover"
+    },
+    {
+      "action": "Identify capacity partnerships and local knowledge-transfer options",
+      "action_required": true,
+      "applies_when": "all",
+      "blocking": false,
+      "dimension": "Capacity",
+      "evidence": "Map agencies, civil society, academia, providers and skills/innovation partnerships",
+      "id": "C02",
+      "meets_declared_evidence": false,
+      "owner": "Innovation lead",
+      "phase": "Discovery",
+      "record": {
+        "evidence_ref": "",
+        "note": "",
+        "reviewer_role": "",
+        "status": "unknown"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F3",
+        "D17",
+        "A3"
+      ],
+      "status": "unknown",
+      "title": "Ecosystem and shared expertise"
+    },
+    {
+      "action": "Budget operating and transition costs; verify responsibility beyond pilot",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Finance",
+      "evidence": "Lifecycle cost assumptions, security/accessibility/staff costs, recurrent funding owner and replacement plan",
+      "id": "F01",
+      "meets_declared_evidence": true,
+      "owner": "Finance lead",
+      "phase": "Design",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-F01",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F3",
+        "D17",
+        "A3"
+      ],
+      "status": "documented",
+      "title": "Lifecycle affordability and recurrent funding"
+    },
+    {
+      "action": "Track successful completion, service costs, harms and accessibility instead of adoption alone",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Finance",
+      "evidence": "Indicator definitions, denominator, baseline, outcome, exclusions and collection plan",
+      "id": "F02",
+      "meets_declared_evidence": true,
+      "owner": "Monitoring lead",
+      "phase": "Discovery",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-F02",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "documented"
+      },
+      "required_level": "documented",
+      "source_keys": [
+        "F4",
+        "D11",
+        "A2"
+      ],
+      "status": "documented",
+      "title": "Benefits baseline and outcome monitoring"
+    },
+    {
+      "action": "Require evidence of value, harm mitigation, finance and ownership before expansion",
+      "action_required": true,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Finance",
+      "evidence": "Bounded pilot, agreed acceptance criteria, independent evaluation plan and scale/suspension criteria",
+      "id": "F03",
+      "meets_declared_evidence": false,
+      "owner": "Programme board",
+      "phase": "Validation",
+      "record": {
+        "evidence_ref": "",
+        "note": "",
+        "reviewer_role": "",
+        "status": "unknown"
+      },
+      "required_level": "tested",
+      "source_keys": [
+        "D20",
+        "A3"
+      ],
+      "status": "unknown",
+      "title": "Phased evaluation and scaling decision"
+    },
+    {
+      "action": "Exercise permitted defensive controls and escalation; protect audit integrity",
+      "action_required": false,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Trust",
+      "evidence": "Least-privilege access tests, segregation, logs, incident process and security review",
+      "id": "T02",
+      "meets_declared_evidence": true,
+      "owner": "Security lead",
+      "phase": "Validation",
+      "record": {
+        "evidence_ref": "FICTIONAL-UTILITY-T02",
+        "note": "Hypothetical evidence declaration only; no test of a real service.",
+        "reviewer_role": "Simulated reviewer",
+        "status": "tested"
+      },
+      "required_level": "tested",
+      "source_keys": [
+        "D12",
+        "D14",
+        "D15",
+        "A2"
+      ],
+      "status": "tested",
+      "title": "Access control, security and incident response"
+    },
+    {
+      "action": "Test with underserved groups; retain unknowns and offer correction/alternative channels",
+      "action_required": true,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Trust",
+      "evidence": "Representative testing plan, disaggregated denominators where lawful, exclusion/complaint evidence",
+      "id": "T03",
+      "meets_declared_evidence": false,
+      "owner": "Inclusion lead",
+      "phase": "Validation",
+      "record": {
+        "evidence_ref": "",
+        "note": "",
+        "reviewer_role": "",
+        "status": "unknown"
+      },
+      "required_level": "tested",
+      "source_keys": [
+        "F2",
+        "F4",
+        "D14",
+        "D17"
+      ],
+      "status": "unknown",
+      "title": "Inclusion, disparity and accessibility testing"
+    },
+    {
+      "action": "Test handover and continuity; reassess new data links or automation scope",
+      "action_required": true,
+      "applies_when": "all",
+      "blocking": true,
+      "dimension": "Trust",
+      "evidence": "Change approval, reassessment, migration, retention/disposal, revocation and supplier exit plan",
+      "id": "T06",
+      "meets_declared_evidence": false,
+      "owner": "Operations lead",
+      "phase": "Handover",
+      "record": {
+        "evidence_ref": "",
+        "note": "",
+        "reviewer_role": "",
+        "status": "unknown"
+      },
+      "required_level": "tested",
+      "source_keys": [
+        "D14",
+        "D13",
+        "A3"
+      ],
+      "status": "unknown",
+      "title": "Change, retirement and safe data disposal"
+    }
+  ],
+  "counts": {
+    "applicable": 20,
+    "declared_requirements_met": 15,
+    "documented": 11,
+    "gap": 1,
+    "tested": 4,
+    "unknown": 4,
+    "unresolved_blockers": 4
+  },
+  "dimensions": {
+    "Capacity": {
+      "applicable": 2,
+      "declared_requirements_met": 1,
+      "documented": 0,
+      "gap": 0,
+      "tested": 1,
+      "unknown": 1,
+      "unresolved_blockers": 0
+    },
+    "Finance": {
+      "applicable": 3,
+      "declared_requirements_met": 2,
+      "documented": 2,
+      "gap": 0,
+      "tested": 0,
+      "unknown": 1,
+      "unresolved_blockers": 1
+    },
+    "Governance": {
+      "applicable": 6,
+      "declared_requirements_met": 6,
+      "documented": 6,
+      "gap": 0,
+      "tested": 0,
+      "unknown": 0,
+      "unresolved_blockers": 0
+    },
+    "Infrastructure": {
+      "applicable": 6,
+      "declared_requirements_met": 5,
+      "documented": 3,
+      "gap": 1,
+      "tested": 2,
+      "unknown": 0,
+      "unresolved_blockers": 1
+    },
+    "Trust": {
+      "applicable": 3,
+      "declared_requirements_met": 1,
+      "documented": 0,
+      "gap": 0,
+      "tested": 1,
+      "unknown": 2,
+      "unresolved_blockers": 2
+    }
+  },
+  "evidence_authenticated": false,
+  "gate": "BLOCKED_KNOWN_GAP",
+  "independent_review_completed": false,
+  "input_sha256": "2a894467d03e577b48acd905c7b55bf3f41f6906652a4656cc40f53b5c7cab44",
+  "limitations": "Checklist of declared evidence only; not a maturity score, legal determination, scientific validation, production approval or official UNDP/ITU assessment. Scope and evidence require independent verification.",
+  "mode": "synthetic",
+  "scope": {
+    "agentic": false,
+    "ai": false,
+    "consequential": false,
+    "dpi": true,
+    "engineering": true,
+    "exchange": true,
+    "identity": false,
+    "payment": false,
+    "personal": false
+  },
+  "title": "Shared utility and geospatial data concept (fictional)",
+  "version": "R12.0"
+}

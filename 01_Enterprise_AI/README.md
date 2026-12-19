@@ -2,6 +2,12 @@
 
 [Return to master roadmap](../README.md)
 
+## R12 — Digital transformation assurance
+
+R12 adds an executable AI inventory, scope and evidence checklist: decision authority, data quality, human oversight, bias/reliability, action boundaries, procurement and lifecycle financing. The original v0.1 description below is historical. R2 retrieval and R3b scripted workflow testing are separately documented; no production agent authority is asserted.
+
+[Open R12 toolkit](../05_Shared_Infrastructure/R12/README.md).
+
 ## Research Objectives
 
 - Institutional knowledge retrieval.
@@ -22,11 +28,11 @@ source references, local human review and event logging.
 - [Automated tests](../tests/)
 - [Synthetic documents](../samples/)
 
-## Next Research Phase
+## Original baseline roadmap (historical)
 
 Version 0.2: quantitative retrieval evaluation.
 
 Evaluate precision, recall, mean reciprocal rank,
 unsupported queries and processing latency.
 
-Generative AI and agent orchestration remain planned.
+This was the baseline plan; later R3b provides supervised scripted workflow orchestration, not authorization for autonomous production operations.
