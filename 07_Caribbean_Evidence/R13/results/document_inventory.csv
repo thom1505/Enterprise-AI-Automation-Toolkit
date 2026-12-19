@@ -1,0 +1,631 @@
+iso3,country,document_type,document,priority,status,source_ids,next_step
+ATG,Antigua and Barbuda,CENSUS,Population and housing census,essential,discovery_only,ATG-NSO,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,CIP,UN Country Implementation Plan,high,discovery_only,ATG-MSDCF27,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,Antigua and Barbuda,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,CENSUS,Population and housing census,essential,publication_or_results_located,BHS-NSO;BHS-CENSUS22,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+BHS,The Bahamas,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,The Bahamas,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,CENSUS,Population and housing census,essential,publication_or_results_located,BRB-NSO;BRB-CENSUS21,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+BRB,Barbados,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,Barbados,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,CENSUS,Population and housing census,essential,discovery_only,BLZ-NSO,Locate exact national edition and confirm applicability
+BLZ,Belize,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,Belize,MIGRATION,Migration report,high,publication_or_results_located,BLZ-MIG22,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+BLZ,Belize,MPI,Multidimensional poverty report,high,publication_or_results_located,BLZ-MPI22;BLZ-MPI23,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+BLZ,Belize,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,CENSUS,Population and housing census,essential,discovery_only,DMA-NSO,Locate exact national edition and confirm applicability
+DMA,Dominica,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,CDB,CDB country strategy paper,high,publication_or_results_located,DMA-CDB26,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+DMA,Dominica,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,Dominica,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,CENSUS,Population and housing census,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,Grenada,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,CENSUS,Population and housing census,essential,publication_or_results_located,GUY-NSO;GUY-CENSUS22;GUY-CENSUS-ACCESS,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+GUY,Guyana,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,WB,World Bank country partnership framework,high,publication_or_results_located,GUY-WB23,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+GUY,Guyana,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,Guyana,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,CENSUS,Population and housing census,essential,discovery_only,HTI-POP24,Locate exact national edition and confirm applicability
+HTI,Haiti,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,CDB,CDB country strategy paper,high,publication_or_results_located,HTI-CDB26,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+HTI,Haiti,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,Haiti,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,CENSUS,Population and housing census,essential,discovery_only,JAM-NSO,Locate exact national edition and confirm applicability
+JAM,Jamaica,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,SLC,Survey of Living Conditions,essential,publication_or_results_located,JAM-SLC-PORTAL;JAM-SLC19;JAM-SLC19-FULL,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+JAM,Jamaica,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,WB,World Bank country partnership framework,high,publication_or_results_located,JAM-WB24,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+JAM,Jamaica,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,Jamaica,MPI,Multidimensional poverty report,high,discovery_only,JAM-MPI-NOTICE,Locate exact national edition and confirm applicability
+JAM,Jamaica,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,CENSUS,Population and housing census,essential,publication_or_results_located,MSR-NSO;MSR-CENSUS23,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+MSR,Montserrat,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,Montserrat,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,CENSUS,Population and housing census,essential,publication_or_results_located,KNA-CENSUS22,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+KNA,Saint Kitts and Nevis,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,VITAL,Vital statistics,high,discovery_only,KNA-NSO,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,Saint Kitts and Nevis,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,CENSUS,Population and housing census,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,SLC,Survey of Living Conditions,essential,publication_or_results_located,LCA-SLC16,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+LCA,Saint Lucia,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,Saint Lucia,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,CENSUS,Population and housing census,essential,publication_or_results_located,VCT-NSO;VCT-CENSUS23;VCT-HH23,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+VCT,Saint Vincent and the Grenadines,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,Saint Vincent and the Grenadines,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,CENSUS,Population and housing census,essential,discovery_only,SUR-NSO,Locate exact national edition and confirm applicability
+SUR,Suriname,MICS,Multiple Indicator Cluster Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,NDS,National development strategy,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,BUDGET,National budget / statement,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,PSIP,Public sector investment programme,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,UNRESULT,UN country results report,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,UNDP,UNDP country programme document,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,CDB,CDB country strategy paper,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,IMF,IMF Article IV consultation report,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,NAP,National adaptation plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,NDC,Nationally determined contribution,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,Suriname,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,CENSUS,Population and housing census,essential,discovery_only,TTO-NSO,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,MICS,Multiple Indicator Cluster Survey,essential,publication_or_results_located,TTO-MICS22;TTO-MICS-PORTAL;TTO-MICS-CAT,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,Trinidad and Tobago,SLC,Survey of Living Conditions,essential,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,HBS,Household Budget Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,LFS,Labour Force Survey,essential,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,CPA,Country Poverty Assessment,essential,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,ABSTRACT,Statistical abstract,essential,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,ACCOUNTS,National accounts,essential,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,AGCENSUS,Agricultural census,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,DHS,Demographic and Health Survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,BUSINESS,Business establishment survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,TIMEUSE,Time use survey,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,VITAL,Vital statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,ICT,Household and business ICT surveys,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,ENV,Environmental statistics,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,PPA,Participatory poverty assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,INSTITUTION,Institutional assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,MACROSOCIAL,Macroeconomic and social assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,POVMAP,Poverty and vulnerability mapping,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,NDS,National development strategy,essential,discovery_only,TTO-VISION,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,MTDP,Medium-term development plan,essential,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,BUDGET,National budget / statement,essential,publication_or_results_located,TTO-BUDGET27,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,Trinidad and Tobago,PSIP,Public sector investment programme,essential,publication_or_results_located,TTO-PSIP27;TTO-PSIPTOB27,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,Trinidad and Tobago,CCA,UN Common Country Analysis,essential,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,CIP,UN Country Implementation Plan,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,UNRESULT,UN country results report,high,publication_or_results_located,TTO-UNRESULT24;TTO-UNRESULT25,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,Trinidad and Tobago,UNDP,UNDP country programme document,high,discovery_only,TTO-UNDP,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,SITAN,UNICEF situation analysis,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,VNR,Voluntary National Review,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,CDB,CDB country strategy paper,high,publication_or_results_located,TTO-CDB17,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,Trinidad and Tobago,IDB,IDB country strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,WB,World Bank country partnership framework,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,IMF,IMF Article IV consultation report,high,discovery_only,TTO-IMF,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,NAP,National adaptation plan,high,discovery_only,TTO-NAP,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,NDC,Nationally determined contribution,high,publication_or_results_located,TTO-NDC2,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,Trinidad and Tobago,DIGITAL,National digital transformation strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,GENDER,National gender policy,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,SOCIAL,National social protection strategy,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,DISASTER,National disaster risk assessment,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,MIGRATION,Migration report,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,MPI,Multidimensional poverty report,high,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,Trinidad and Tobago,LAW,Legislation and institutional framework,high,not_yet_located,,Locate exact national edition and confirm applicability

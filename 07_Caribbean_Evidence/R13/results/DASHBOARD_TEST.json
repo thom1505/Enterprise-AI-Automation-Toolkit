@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 459,
+  "scenario_combinations": 221,
+  "limitations": "Node DOM simulation: no viewport rendering, browser accessibility, live GitHub Pages or external link click tests."
+}

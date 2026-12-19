@@ -1,0 +1,6 @@
+iso3,year,metric,value,unit,source_id,interpretation
+TTO,2022,Basic minus safely managed drinking water,41.2,percentage points,TTO-MICS22,Service-quality gap between published aggregate indicators; not a causal or household transition estimate.
+TTO,2022,Basic minus water available when needed,29.4,percentage points,TTO-MICS22,Different indicator definitions; a screening gap only.
+BLZ,2022,Rural minus urban MPI incidence,25.6,percentage points,BLZ-MPI22,Within-country descriptive inequality; no causal inference.
+LCA,2006–2016,Change in national money-metric poverty,-3.8,percentage points,LCA-SLC16,Historical report values; methodology comparability limitations noted by report.
+GUY,2012–2022,Census population change,131719,persons,GUY-CENSUS22,Preliminary census counts; not a projection or a migration estimate.

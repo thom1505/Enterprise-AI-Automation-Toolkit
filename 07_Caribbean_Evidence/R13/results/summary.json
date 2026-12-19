@@ -1,0 +1,46 @@
+{
+  "sources": 76,
+  "specific_publication_links": 28,
+  "national_members": 15,
+  "document_types": 42,
+  "checklist_slots": 630,
+  "located_slots": 20,
+  "discovery_slots": 14,
+  "not_yet_located_slots": 596,
+  "census_rows": 10,
+  "census_review_countries": [
+    "BHS",
+    "KNA",
+    "MSR"
+  ],
+  "census_conflicts": 4,
+  "report_observations": 27,
+  "report_countries": [
+    "BLZ",
+    "GUY",
+    "LCA",
+    "TTO"
+  ],
+  "wdi_rows": 350,
+  "wdi_observed": 343,
+  "wdi_missing": 7,
+  "wdi_archive_sha256": "bdb516c37bed7739b2c80e810bc8bdd897dc732fe74d5f9ca2f25fdc25dbc0dc",
+  "wdi_provider_lastupdated": "2026-12-16",
+  "wdi_common_year_2024": {
+    "year": 2024,
+    "n": 13,
+    "target_n": 14,
+    "missing": [
+      "SUR"
+    ],
+    "mean": 76.32246380384615,
+    "median": 76.88400269,
+    "min": 47.8614006,
+    "max": 92.47270203
+  },
+  "requested_future_wdi_series": 22,
+  "fresh_multi_indicator_api_executed": false,
+  "full_documents_downloaded": 0,
+  "microdata_downloaded": 0,
+  "independent_human_review": false
+}

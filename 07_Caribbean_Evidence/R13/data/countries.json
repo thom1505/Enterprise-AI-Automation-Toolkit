@@ -1,0 +1,92 @@
+[
+  {
+    "iso3": "ATG",
+    "name": "Antigua and Barbuda",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "BHS",
+    "name": "The Bahamas",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "BRB",
+    "name": "Barbados",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "BLZ",
+    "name": "Belize",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "DMA",
+    "name": "Dominica",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "GRD",
+    "name": "Grenada",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "GUY",
+    "name": "Guyana",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "HTI",
+    "name": "Haiti",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "JAM",
+    "name": "Jamaica",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "MSR",
+    "name": "Montserrat",
+    "scope": "CARICOM full member",
+    "wb_scope": false
+  },
+  {
+    "iso3": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "LCA",
+    "name": "Saint Lucia",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "SUR",
+    "name": "Suriname",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  },
+  {
+    "iso3": "TTO",
+    "name": "Trinidad and Tobago",
+    "scope": "CARICOM full member",
+    "wb_scope": true
+  }
+]

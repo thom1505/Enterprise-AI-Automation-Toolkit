@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R12-blue)
+![Research release](https://img.shields.io/badge/research_release-R13-blue)
 ![R10 audit tests](https://img.shields.io/badge/R10_audit_tests-16%2F16_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -63,6 +63,17 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 - [WNTR hydraulic design-verification extension](https://github.com/USEPA/WNTR/pull/578) — externally reviewed contribution merged 11 November 2026.
 - [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
 - [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
+
+### R13 — Caribbean country statistics and development evidence library
+
+R13 adds a source-traceable development evidence registry, 15 CARICOM full members, 42 document families and 12 diagnostic dimensions. The initial inventory identifies 76 official-source entries, 28 specific publications/results links, 20 located country-document slots, 14 discovery-only slots and 596 slots still to locate. The linked publications are not a downloaded full-text library.
+
+The first analytical release contains 27 cited national aggregate observations, census reconciliation checks and 350 existing archived World Bank/ITU internet-use records. A separate opt-in acquisition runner requests 22 candidate WDI series from the source API; fresh multi-series acquisition and independent source review remain outstanding.
+
+- [Interactive Caribbean evidence library](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r13/)
+- [R13 method and acquisition instructions](07_Caribbean_Evidence/R13/README.md)
+- [Research report and source limitations](07_Caribbean_Evidence/R13/REPORT.md)
+- [Country-document discovery worklist](07_Caribbean_Evidence/R13/results/document_inventory.csv)
 
 ### R12 — Digital transformation, DPI and responsible AI assurance
 

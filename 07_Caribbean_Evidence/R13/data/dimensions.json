@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Population and demographics"
+  },
+  {
+    "id": 2,
+    "name": "Economic performance"
+  },
+  {
+    "id": 3,
+    "name": "Poverty and inequality"
+  },
+  {
+    "id": 4,
+    "name": "Employment and skills"
+  },
+  {
+    "id": 5,
+    "name": "Education and health"
+  },
+  {
+    "id": 6,
+    "name": "Gender and social inclusion"
+  },
+  {
+    "id": 7,
+    "name": "Migration and mobility"
+  },
+  {
+    "id": 8,
+    "name": "Water and food security"
+  },
+  {
+    "id": 9,
+    "name": "Climate and disaster vulnerability"
+  },
+  {
+    "id": 10,
+    "name": "Digital readiness and AI"
+  },
+  {
+    "id": 11,
+    "name": "Governance and institutional capacity"
+  },
+  {
+    "id": 12,
+    "name": "Development financing"
+  }
+]

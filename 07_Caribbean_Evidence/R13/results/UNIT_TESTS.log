@@ -1,0 +1,66 @@
+test_absent_is_not_zero (test_evidence.TestR13.test_absent_is_not_zero) ... ok
+test_archive_guard (test_evidence.TestR13.test_archive_guard) ... ok
+test_bad_dimension (test_evidence.TestR13.test_bad_dimension) ... ok
+test_bad_source (test_evidence.TestR13.test_bad_source) ... ok
+test_catalog (test_evidence.TestR13.test_catalog) ... ok
+test_census_formula (test_evidence.TestR13.test_census_formula) ... ok
+test_census_gate (test_evidence.TestR13.test_census_gate) ... ok
+test_conflicts (test_evidence.TestR13.test_conflicts) ... ok
+test_download_outside_repo (test_evidence.TestR13.test_download_outside_repo) ... ok
+test_duplicate_wdi (test_evidence.TestR13.test_duplicate_wdi) ... ok
+test_grid (test_evidence.TestR13.test_grid) ... ok
+test_internet_summary (test_evidence.TestR13.test_internet_summary) ... ok
+test_invalid_census (test_evidence.TestR13.test_invalid_census) ... ok
+test_mock_source_failure (test_evidence.TestR13.test_mock_source_failure) ... ok
+test_no_data_mean (test_evidence.TestR13.test_no_data_mean) ... ok
+test_no_unsupported_country (test_evidence.TestR13.test_no_unsupported_country) ... ok
+test_null (test_evidence.TestR13.test_null) ... ok
+test_numbers (test_evidence.TestR13.test_numbers) ... ok
+test_pagination (test_evidence.TestR13.test_pagination) ... ok
+test_restricted (test_evidence.TestR13.test_restricted) ... ok
+test_retrieval (test_evidence.TestR13.test_retrieval) ... ok
+test_retrieve_abstains (test_evidence.TestR13.test_retrieve_abstains) ... ok
+test_source_unique (test_evidence.TestR13.test_source_unique) ... ok
+test_survey_gaps (test_evidence.TestR13.test_survey_gaps) ... ok
+test_wdi_url (test_evidence.TestR13.test_wdi_url) ... ok
+test_wrong_country (test_evidence.TestR13.test_wrong_country) ... ok
+test_wrong_country_year (test_evidence.TestR13.test_wrong_country_year) ... ok
+test_wrong_series (test_evidence.TestR13.test_wrong_series) ... ok
+test_zero_missing (test_evidence.TestR13.test_zero_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.010s
+
+OK
+{
+  "status": "REVIEW_REQUIRED_NOT_PUBLISHED",
+  "series_requested": 22,
+  "series_parsed": 0,
+  "series_failed": 22,
+  "scope": [
+    "ATG",
+    "BHS",
+    "BLZ",
+    "BRB",
+    "DMA",
+    "GRD",
+    "GUY",
+    "HTI",
+    "JAM",
+    "KNA",
+    "LCA",
+    "SUR",
+    "TTO",
+    "VCT"
+  ],
+  "excluded_country": [
+    "MSR"
+  ],
+  "years": [
+    2024,
+    2024
+  ],
+  "records": 0,
+  "non_null": 0,
+  "note": "Aggregate WDI only; unweighted observed-country statistics; country-only indicators not summarized across countries. Verify metadata, third-party terms, missingness, vintage, methods and publication rights separately. No auto publication."
+}

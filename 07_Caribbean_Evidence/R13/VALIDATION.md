@@ -1,0 +1,6 @@
+# R13 validation record
+- Python standard-library analysis ran against the existing R7c WDI source archive. Local raw file Git blob SHA-1 8ac71b4421c260464d86a742974f944fe71b0964 matched the GitHub file at R12 commit 95c956e; SHA-256 is frozen in the code and summary.
+- 29 Python unit tests passed. Tests include 15-member/42-family inventory, explicit missingness, duplicate and invalid numerical record rejection, source/indicator/country/year and pagination checks, conflict gating, source-cited retrieval and abstention, archive integrity, and simulated acquisition failure. The mocked downloader failure is not a real WDI outage measurement.
+- Dashboard script: Node simulation, 459 assertions and 221 country/dimension combinations passed. It verifies filter result-count parity, pagination, source and case diagnostic displays, restricted catalogue and missingness status.
+- Optional real local browser acceptance attempted; the Chromium launcher was present, but its actual executable was unavailable. No desktop/mobile rendering or full accessibility verification or live Pages deployment claimed. Run optional Playwright acceptance where installed.
+- No full-text download, fresh 22-series API acquisition, licensed microdata acquisition or independent field/source review performed. This is an initial registry and exploratory descriptive analysis.

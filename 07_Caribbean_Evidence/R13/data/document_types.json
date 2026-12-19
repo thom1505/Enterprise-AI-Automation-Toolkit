@@ -1,0 +1,401 @@
+[
+  {
+    "code": "CENSUS",
+    "name": "Population and housing census",
+    "dimensions": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "MICS",
+    "name": "Multiple Indicator Cluster Survey",
+    "dimensions": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "SLC",
+    "name": "Survey of Living Conditions",
+    "dimensions": [
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "HBS",
+    "name": "Household Budget Survey",
+    "dimensions": [
+      2,
+      3,
+      6
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "LFS",
+    "name": "Labour Force Survey",
+    "dimensions": [
+      4,
+      6
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "CPA",
+    "name": "Country Poverty Assessment",
+    "dimensions": [
+      3,
+      6,
+      11
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "ABSTRACT",
+    "name": "Statistical abstract",
+    "dimensions": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "ACCOUNTS",
+    "name": "National accounts",
+    "dimensions": [
+      2,
+      12
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "AGCENSUS",
+    "name": "Agricultural census",
+    "dimensions": [
+      8,
+      9
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "DHS",
+    "name": "Demographic and Health Survey",
+    "dimensions": [
+      1,
+      5,
+      6
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "BUSINESS",
+    "name": "Business establishment survey",
+    "dimensions": [
+      2,
+      4,
+      10
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "TIMEUSE",
+    "name": "Time use survey",
+    "dimensions": [
+      4,
+      6
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "VITAL",
+    "name": "Vital statistics",
+    "dimensions": [
+      1,
+      5
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "ICT",
+    "name": "Household and business ICT surveys",
+    "dimensions": [
+      10,
+      6
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "ENV",
+    "name": "Environmental statistics",
+    "dimensions": [
+      8,
+      9
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "PPA",
+    "name": "Participatory poverty assessment",
+    "dimensions": [
+      3,
+      6
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "INSTITUTION",
+    "name": "Institutional assessment",
+    "dimensions": [
+      11,
+      3
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "MACROSOCIAL",
+    "name": "Macroeconomic and social assessment",
+    "dimensions": [
+      2,
+      3,
+      12
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "POVMAP",
+    "name": "Poverty and vulnerability mapping",
+    "dimensions": [
+      3,
+      6,
+      9
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "NDS",
+    "name": "National development strategy",
+    "dimensions": [
+      11,
+      2,
+      12
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "MTDP",
+    "name": "Medium-term development plan",
+    "dimensions": [
+      11,
+      12
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "BUDGET",
+    "name": "National budget / statement",
+    "dimensions": [
+      12,
+      2
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "PSIP",
+    "name": "Public sector investment programme",
+    "dimensions": [
+      12,
+      8,
+      9
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "CCA",
+    "name": "UN Common Country Analysis",
+    "dimensions": [
+      3,
+      6,
+      11
+    ],
+    "priority": "essential"
+  },
+  {
+    "code": "CIP",
+    "name": "UN Country Implementation Plan",
+    "dimensions": [
+      11,
+      12
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "UNRESULT",
+    "name": "UN country results report",
+    "dimensions": [
+      11,
+      12
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "UNDP",
+    "name": "UNDP country programme document",
+    "dimensions": [
+      11,
+      12
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "SITAN",
+    "name": "UNICEF situation analysis",
+    "dimensions": [
+      5,
+      6,
+      3
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "VNR",
+    "name": "Voluntary National Review",
+    "dimensions": [
+      11,
+      6
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "CDB",
+    "name": "CDB country strategy paper",
+    "dimensions": [
+      12,
+      11
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "IDB",
+    "name": "IDB country strategy",
+    "dimensions": [
+      12,
+      11
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "WB",
+    "name": "World Bank country partnership framework",
+    "dimensions": [
+      12,
+      11
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "IMF",
+    "name": "IMF Article IV consultation report",
+    "dimensions": [
+      2,
+      12
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "NAP",
+    "name": "National adaptation plan",
+    "dimensions": [
+      9,
+      8
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "NDC",
+    "name": "Nationally determined contribution",
+    "dimensions": [
+      9,
+      12
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "DIGITAL",
+    "name": "National digital transformation strategy",
+    "dimensions": [
+      10,
+      11
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "GENDER",
+    "name": "National gender policy",
+    "dimensions": [
+      6,
+      11
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "SOCIAL",
+    "name": "National social protection strategy",
+    "dimensions": [
+      3,
+      6,
+      11
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "DISASTER",
+    "name": "National disaster risk assessment",
+    "dimensions": [
+      9,
+      8
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "MIGRATION",
+    "name": "Migration report",
+    "dimensions": [
+      7,
+      1
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "MPI",
+    "name": "Multidimensional poverty report",
+    "dimensions": [
+      3,
+      6
+    ],
+    "priority": "high"
+  },
+  {
+    "code": "LAW",
+    "name": "Legislation and institutional framework",
+    "dimensions": [
+      11,
+      6
+    ],
+    "priority": "high"
+  }
+]
