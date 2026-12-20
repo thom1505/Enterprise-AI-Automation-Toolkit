@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "countries": 15,
+  "checks": 110,
+  "limitations": "Node DOM simulation, not graphical browser or accessibility testing"
+}

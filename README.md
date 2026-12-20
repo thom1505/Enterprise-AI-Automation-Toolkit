@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R14-blue)
+![Research release](https://img.shields.io/badge/research_release-R15-blue)
 ![R10 audit tests](https://img.shields.io/badge/R10_audit_tests-16%2F16_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -63,6 +63,16 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 - [WNTR hydraulic design-verification extension](https://github.com/USEPA/WNTR/pull/578) — externally reviewed contribution merged 11 November 2026.
 - [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
 - [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
+
+### R15 — Gender, development and race relations observatory
+
+Integrated Caribbean gender and socioeconomic equity research, with 15 member profiles, 11 matched gender-income pairs and 45 national observations from four countries. Explore education, income, labour participation, ethnic composition, poverty and reported discrimination separately in one interactive dashboard.
+
+- [Open the integrated observatory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r15/)
+- [Research report](07_Caribbean_Evidence/R15/REPORT.md) and [prospective validation protocol](07_Caribbean_Evidence/R15/RESEARCH_PROTOCOL.md)
+- [Official source register](07_Caribbean_Evidence/R15/data/sources.json), [results](07_Caribbean_Evidence/R15/results) and [reproduction instructions](07_Caribbean_Evidence/R15/README.md)
+
+All 11 matched female estimated GNI per capita values are below male values; nine have mean schooling at least equal. These are exploratory aggregate comparisons, not wage measurements or causal evidence. Missing values are retained; national classifications and complaint denominators are not pooled. Independent source verification and cross-classified gender-by-ethnicity evidence remain outstanding.
 
 ### R14 — Automated Caribbean country diagnostic reports
 

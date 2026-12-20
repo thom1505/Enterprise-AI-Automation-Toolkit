@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "byte_identical_outputs": {
+    "summary.json": "39ccbf0f23561145dc86e3ca40813d1c4b1a29c72784efb18542e2fc0685b79e",
+    "dashboard_data.json": "19856e8f87fb46965eeb0123357fe4cb1b5294c389da097d5a5bab4cc3f00d3b",
+    "country_gaps.csv": "655fd5967df8c135727cd3e6f6c73cb337940da7da027821d25d5b533b4c1633",
+    "local_diagnostics.csv": "c06c0989a13bb6fb78e5bb5b56aa9e28d6a46c8ea93b6fb6f55f4b7d5b5349ee",
+    "index.html": "df57a2eae0dd05585b146083a17ef1d7fb40c89798574a97e42f1042c1152d7a"
+  },
+  "scope": "Fresh local rerun from pinned transcriptions; not independent source verification."
+}

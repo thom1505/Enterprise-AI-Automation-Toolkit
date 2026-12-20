@@ -1,0 +1,46 @@
+iso3,year,kind,indicator,category,value,unit,denominator,source_id,locator,notes
+TTO,2011,composition,Ethnic group share,East Indian,35.43,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,African,34.22,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,Mixed - Other,15.16,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,Mixed - African and East Indian,7.66,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,Not stated,6.22,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Missing self-identification retained
+TTO,2011,composition,Ethnic group share,Caucasian,0.59,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,Chinese,0.30,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,Other ethnic group,0.17,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,Indigenous,0.11,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,Syrian/Lebanese,0.08,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+TTO,2011,composition,Ethnic group share,Portuguese,0.06,percent,total census population,TTO_CENSUS,Chart 1.10 p15,Historical census categories
+GUY,2012,composition,Ethnic group share,African / Black,29.25,percent,total census population,GUY_CENSUS,Table 2.1,No-contact and not stated prorated by source
+GUY,2012,composition,Ethnic group share,Amerindian,10.51,percent,total census population,GUY_CENSUS,Table 2.1,Historical source category
+GUY,2012,composition,Ethnic group share,Chinese,0.18,percent,total census population,GUY_CENSUS,Table 2.1,Historical source category
+GUY,2012,composition,Ethnic group share,East Indian,39.83,percent,total census population,GUY_CENSUS,Table 2.1,Historical source category
+GUY,2012,composition,Ethnic group share,Mixed,19.88,percent,total census population,GUY_CENSUS,Table 2.1,Historical source category
+GUY,2012,composition,Ethnic group share,Portuguese,0.26,percent,total census population,GUY_CENSUS,Table 2.1,Historical source category
+GUY,2012,composition,Ethnic group share,White,0.06,percent,total census population,GUY_CENSUS,Table 2.1,Historical source category
+GUY,2012,composition,Ethnic group share,Other,0.03,percent,total census population,GUY_CENSUS,Table 2.1,Historical source category
+BLZ,2022,composition,Selected ethnic group share,Mestizo/Hispanic/Latino,51.74,percent,census population,BLZ_CENSUS,table ethnicity PDF p53,Selected categories only; not a complete distribution
+BLZ,2022,composition,Selected ethnic group share,Creole,25.19,percent,census population,BLZ_CENSUS,table ethnicity PDF p53,Selected categories only
+BLZ,2022,composition,Selected ethnic group share,Maya Ketchi,6.60,percent,census population,BLZ_CENSUS,table ethnicity PDF p53,Selected categories only
+BLZ,2022,composition,Selected ethnic group share,Maya Mopan,4.01,percent,census population,BLZ_CENSUS,table ethnicity PDF p53,Selected categories only
+BLZ,2022,composition,Selected ethnic group share,Garifuna,3.99,percent,census population,BLZ_CENSUS,table ethnicity PDF p53,Selected categories only
+BLZ,2022,composition,Selected ethnic group share,East Indian,1.54,percent,census population,BLZ_CENSUS,table ethnicity PDF p53,Selected categories only
+BLZ,2022,ethnic_poverty,Multidimensional poverty incidence,Creole,11.3,percent,households grouped by ethnicity of head,BLZ_MPI,Table 20 p47,Descriptive difference; not evidence of causation
+BLZ,2022,ethnic_poverty,Multidimensional poverty incidence,Garifuna,12.3,percent,households grouped by ethnicity of head,BLZ_MPI,Table 20 p47,Descriptive difference
+BLZ,2022,ethnic_poverty,Multidimensional poverty incidence,Mestizo/Hispanic,25.4,percent,households grouped by ethnicity of head,BLZ_MPI,Table 20 p47,Descriptive difference
+BLZ,2022,ethnic_poverty,Multidimensional poverty incidence,Other,38.4,percent,households grouped by ethnicity of head,BLZ_MPI,Table 20 p47,Descriptive difference
+BLZ,2022,ethnic_poverty,Multidimensional poverty incidence,Maya,62.9,percent,households grouped by ethnicity of head,BLZ_MPI,Table 20 p47,Descriptive difference
+BLZ,2022,gender_poverty,Multidimensional poverty incidence,Male-headed: national,29.2,percent,households grouped by sex of head,BLZ_MPI,Table 19 p44,Household head sex not individual gender poverty
+BLZ,2022,gender_poverty,Multidimensional poverty incidence,Female-headed: national,21.2,percent,households grouped by sex of head,BLZ_MPI,Table 19 p44,Household head sex not individual gender poverty
+BLZ,2022,gender_poverty,Multidimensional poverty incidence,Male-headed: rural,39.5,percent,rural households grouped by sex of head,BLZ_MPI,Figure 13 p45,Household head sex and area
+BLZ,2022,gender_poverty,Multidimensional poverty incidence,Female-headed: rural,31.3,percent,rural households grouped by sex of head,BLZ_MPI,Figure 13 p45,Household head sex and area
+BLZ,2022,gender_poverty,Multidimensional poverty incidence,Male-headed: urban,10.9,percent,urban households grouped by sex of head,BLZ_MPI,Figure 13 p45,Household head sex and area
+BLZ,2022,gender_poverty,Multidimensional poverty incidence,Female-headed: urban,13.0,percent,urban households grouped by sex of head,BLZ_MPI,Figure 13 p45,Household head sex and area
+JAM,2022,survey_discrimination,Ethnic or immigration origin,National,2.6,percent,women ages 15-49; past 12 months,JAM_MICS,Table EQ.3.1W p265,Combined ethnic or immigration ground; weighted reported estimate
+JAM,2022,survey_discrimination,Gender,National,4.8,percent,women ages 15-49; past 12 months,JAM_MICS,Table EQ.3.1W p265,Self-reported harassment or discrimination
+JAM,2022,survey_discrimination,Any listed reason,National,13.5,percent,women ages 15-49; past 12 months,JAM_MICS,Table EQ.3.1W p265,Multiple grounds may overlap
+JAM,2022,survey_discrimination,Ethnic or immigration origin,Urban,3.4,percent,women ages 15-49 in urban area; past 12 months,JAM_MICS,Table EQ.3.1W p265,No survey design-adjusted test performed
+JAM,2022,survey_discrimination,Ethnic or immigration origin,Rural,1.8,percent,women ages 15-49 in rural area; past 12 months,JAM_MICS,Table EQ.3.1W p265,No survey design-adjusted test performed
+TTO,2019,administrative_complaints,All complaints,All received,108,count,all complaints received,EOC2019,Table 09 p35,Not prevalence
+TTO,2019,administrative_complaints,Complaints alleging recognized grounds,Eligible recognized grounds,83,count,all complaints received,EOC2019,Table 09 p35,Not adjudicated findings
+TTO,2019,administrative_complaints,Complaints alleging race and/or ethnicity,Recognized grounds,26,count,83 recognized-ground complaints,EOC2019,p36,Overlapping grounds; allegations not findings
+TTO,2019,administrative_complaints,Complaints alleging sex,Recognized grounds,21,count,83 recognized-ground complaints,EOC2019,p37,Overlapping grounds; allegations not findings

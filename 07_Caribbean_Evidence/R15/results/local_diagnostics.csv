@@ -1,0 +1,9 @@
+iso3,year,metric,value,unit,source_id,caveat
+BLZ,2022,Maya minus Creole household-head poverty incidence,51.6,percentage points,BLZ_MPI,"Not adjusted for geography, income, household size or other confounders; not a causal discrimination estimate."
+BLZ,2022,Male-headed minus female-headed poverty incidence (national),8.0,percentage points,BLZ_MPI,"Household-head sex, not person-level poverty."
+BLZ,2022,Male-headed minus female-headed poverty incidence (rural),8.2,percentage points,BLZ_MPI,Household-head sex and rural residence.
+BLZ,2022,Male-headed minus female-headed poverty incidence (urban),-2.1,percentage points,BLZ_MPI,Household-head sex and urban residence; direction reverses relative to rural.
+JAM,2022,Urban minus rural ethnic or immigration origin discrimination/harassment,1.6,percentage points,JAM_MICS,"Women ages 15–49 only, preceding 12 months. No design-based confidence interval available."
+TTO,2019,Race/ethnicity allegations among recognized-ground complaints,31.3253012,percent,EOC2019,"26/83; not a population prevalence, overlapping grounds."
+TTO,2019,Race/ethnicity allegations among all received complaints,24.07407407,percent,EOC2019,26/108; denominator differs from about 31% stated in report text.
+TTO,2019,Sex allegations among recognized-ground complaints,25.30120482,percent,EOC2019,21/83; overlapping grounds; not proven discrimination.
