@@ -1,0 +1,44 @@
+{
+  "status": "EXPLORATORY_EVIDENCE_DIAGNOSTICS",
+  "source_commit": "c046c991381ff4c62f6a4edafc3310a773f754a1",
+  "inputs": {
+    "dashboard_data.json": {
+      "git_blob_sha1": "999aae10ce8092641350e948f44432a710e3649c",
+      "sha256": "d83565529b13a8e18bbf7aeea664ed6fe9fdc86a212a4817abfd2061cd498b26"
+    },
+    "archived_internet_use.csv": {
+      "git_blob_sha1": "852f17b7cc20a2db75d93a13df4fd27455040795",
+      "sha256": "8bc69b556cfc5f9a413d2e85a6c1494bc35c6823d45ec067e157b91c7671bc5e"
+    }
+  },
+  "countries": 15,
+  "dimension_country_cells": 180,
+  "dimension_status_counts": {
+    "SCREENING_EVIDENCE": 25,
+    "CONFLICT_REVIEW_REQUIRED": 3,
+    "DOCUMENT_LINKS_ONLY": 66,
+    "EVIDENCE_GAP": 86
+  },
+  "document_slots": 630,
+  "essential_slots": 195,
+  "located": 20,
+  "discovery": 14,
+  "pending": 596,
+  "archived_wdi_observed": 343,
+  "independent_review": false,
+  "fresh_data_acquired": false,
+  "benchmark": {
+    "year": 2024,
+    "n": 13,
+    "eligible": 14,
+    "mean": 76.32246380384615,
+    "median": 76.88400269,
+    "missing": [
+      "SUR"
+    ],
+    "excluded": [
+      "MSR"
+    ],
+    "definition": "Unweighted mean and median of observed sovereign CARICOM countries; not a population-weighted regional estimate."
+  }
+}

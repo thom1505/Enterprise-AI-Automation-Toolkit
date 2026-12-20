@@ -1,0 +1,87 @@
+test_bad_null (test_profiles.CountryTests.test_bad_null) ... ok
+test_benchmark (test_profiles.CountryTests.test_benchmark) ... ok
+test_citations (test_profiles.CountryTests.test_citations) ... ok
+test_conflict_gate (test_profiles.CountryTests.test_conflict_gate) ... ok
+test_coverage_is_not_score (test_profiles.CountryTests.test_coverage_is_not_score) ... ok
+test_dimensions (test_profiles.CountryTests.test_dimensions) ... ok
+test_document_count (test_profiles.CountryTests.test_document_count) ... ok
+test_duplicate (test_profiles.CountryTests.test_duplicate) ... ok
+test_missing (test_profiles.CountryTests.test_missing) ... ok
+test_nonfinite (test_profiles.CountryTests.test_nonfinite) ... ok
+test_repeat (test_profiles.CountryTests.test_repeat) ... ok
+test_replay_mock_and_tamper (test_profiles.CountryTests.test_replay_mock_and_tamper) ... ok
+test_replay_success_fixture (test_profiles.CountryTests.test_replay_success_fixture) ... ok
+test_scope (test_profiles.CountryTests.test_scope) ... ok
+test_unknown_source (test_profiles.CountryTests.test_unknown_source) ... ok
+test_wrong_input_hash (test_profiles.CountryTests.test_wrong_input_hash) ... ok
+test_years (test_profiles.CountryTests.test_years) ... ok
+test_zero_is_observed (test_profiles.CountryTests.test_zero_is_observed) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.066s
+
+OK
+{
+  "status": "REVIEW_REQUIRED_NOT_PUBLISHED",
+  "series_requested": 22,
+  "series_parsed": 0,
+  "series_failed": 22,
+  "scope": [
+    "ATG",
+    "BHS",
+    "BLZ",
+    "BRB",
+    "DMA",
+    "GRD",
+    "GUY",
+    "HTI",
+    "JAM",
+    "KNA",
+    "LCA",
+    "SUR",
+    "TTO",
+    "VCT"
+  ],
+  "excluded_country": [
+    "MSR"
+  ],
+  "years": [
+    2024,
+    2024
+  ],
+  "records": 0,
+  "non_null": 0,
+  "note": "Aggregate WDI only; unweighted observed-country statistics; country-only indicators not summarized across countries. Verify metadata, third-party terms, missingness, vintage, methods and publication rights separately. No auto publication."
+}
+{
+  "status": "REVIEW_REQUIRED_NOT_PUBLISHED",
+  "series_requested": 22,
+  "series_parsed": 22,
+  "series_failed": 0,
+  "scope": [
+    "ATG",
+    "BHS",
+    "BLZ",
+    "BRB",
+    "DMA",
+    "GRD",
+    "GUY",
+    "HTI",
+    "JAM",
+    "KNA",
+    "LCA",
+    "SUR",
+    "TTO",
+    "VCT"
+  ],
+  "excluded_country": [
+    "MSR"
+  ],
+  "years": [
+    2024,
+    2024
+  ],
+  "records": 308,
+  "non_null": 0,
+  "note": "Aggregate WDI only; unweighted observed-country statistics; country-only indicators not summarized across countries. Verify metadata, third-party terms, missingness, vintage, methods and publication rights separately. No auto publication."
+}

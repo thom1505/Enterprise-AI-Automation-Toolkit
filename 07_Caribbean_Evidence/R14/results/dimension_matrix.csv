@@ -1,0 +1,181 @@
+iso3,dimension,name,status,document_slots,located,discovery,pending,report_observations,census_screening,archived_internet_history,internet_2024_available,next_step
+ATG,1,Population and demographics,DOCUMENT_LINKS_ONLY,5,0,1,4,0,False,False,False,Validate population denominators and census edition with the national statistical office.
+ATG,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+ATG,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+ATG,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+ATG,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+ATG,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,0,1,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+ATG,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,0,1,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+ATG,8,Water and food security,DOCUMENT_LINKS_ONLY,8,0,1,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+ATG,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+ATG,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+ATG,11,Governance and institutional capacity,DOCUMENT_LINKS_ONLY,16,0,1,15,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+ATG,12,Development financing,DOCUMENT_LINKS_ONLY,14,0,1,13,0,False,False,False,"Obtain budget, public investment and development financing documents."
+BHS,1,Population and demographics,CONFLICT_REVIEW_REQUIRED,5,1,0,4,0,False,False,False,Validate population denominators and census edition with the national statistical office.
+BHS,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+BHS,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+BHS,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+BHS,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+BHS,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,0,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+BHS,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,1,0,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+BHS,8,Water and food security,DOCUMENT_LINKS_ONLY,8,1,0,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+BHS,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+BHS,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+BHS,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+BHS,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+BRB,1,Population and demographics,SCREENING_EVIDENCE,5,1,0,4,0,True,False,False,Validate population denominators and census edition with the national statistical office.
+BRB,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+BRB,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+BRB,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+BRB,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+BRB,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,0,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+BRB,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,1,0,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+BRB,8,Water and food security,DOCUMENT_LINKS_ONLY,8,1,0,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+BRB,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+BRB,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+BRB,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+BRB,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+BLZ,1,Population and demographics,SCREENING_EVIDENCE,5,1,1,3,0,True,False,False,Validate population denominators and census edition with the national statistical office.
+BLZ,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+BLZ,3,Poverty and inequality,SCREENING_EVIDENCE,12,1,0,11,6,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+BLZ,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+BLZ,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+BLZ,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,1,16,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+BLZ,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,1,1,0,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+BLZ,8,Water and food security,DOCUMENT_LINKS_ONLY,8,0,1,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+BLZ,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+BLZ,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+BLZ,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+BLZ,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+DMA,1,Population and demographics,DOCUMENT_LINKS_ONLY,5,0,1,4,0,False,False,False,Validate population denominators and census edition with the national statistical office.
+DMA,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+DMA,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+DMA,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+DMA,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+DMA,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,0,1,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+DMA,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,0,1,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+DMA,8,Water and food security,DOCUMENT_LINKS_ONLY,8,0,1,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+DMA,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+DMA,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+DMA,11,Governance and institutional capacity,DOCUMENT_LINKS_ONLY,16,1,0,15,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+DMA,12,Development financing,DOCUMENT_LINKS_ONLY,14,1,0,13,0,False,False,False,"Obtain budget, public investment and development financing documents."
+GRD,1,Population and demographics,SCREENING_EVIDENCE,5,0,0,5,0,True,False,False,Validate population denominators and census edition with the national statistical office.
+GRD,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+GRD,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+GRD,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+GRD,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+GRD,6,Gender and social inclusion,EVIDENCE_GAP,18,0,0,18,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+GRD,7,Migration and mobility,EVIDENCE_GAP,2,0,0,2,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+GRD,8,Water and food security,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+GRD,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+GRD,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+GRD,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+GRD,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+GUY,1,Population and demographics,SCREENING_EVIDENCE,5,1,0,4,8,True,False,False,Validate population denominators and census edition with the national statistical office.
+GUY,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+GUY,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+GUY,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+GUY,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+GUY,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,0,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+GUY,7,Migration and mobility,SCREENING_EVIDENCE,2,1,0,1,2,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+GUY,8,Water and food security,DOCUMENT_LINKS_ONLY,8,1,0,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+GUY,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+GUY,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+GUY,11,Governance and institutional capacity,DOCUMENT_LINKS_ONLY,16,1,0,15,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+GUY,12,Development financing,DOCUMENT_LINKS_ONLY,14,1,0,13,0,False,False,False,"Obtain budget, public investment and development financing documents."
+HTI,1,Population and demographics,DOCUMENT_LINKS_ONLY,5,0,1,4,0,False,False,False,Validate population denominators and census edition with the national statistical office.
+HTI,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+HTI,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+HTI,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+HTI,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+HTI,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,0,1,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+HTI,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,0,1,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+HTI,8,Water and food security,DOCUMENT_LINKS_ONLY,8,0,1,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+HTI,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+HTI,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+HTI,11,Governance and institutional capacity,DOCUMENT_LINKS_ONLY,16,1,0,15,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+HTI,12,Development financing,DOCUMENT_LINKS_ONLY,14,1,0,13,0,False,False,False,"Obtain budget, public investment and development financing documents."
+JAM,1,Population and demographics,SCREENING_EVIDENCE,5,0,1,4,0,True,False,False,Validate population denominators and census edition with the national statistical office.
+JAM,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+JAM,3,Poverty and inequality,DOCUMENT_LINKS_ONLY,12,1,1,10,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+JAM,4,Employment and skills,DOCUMENT_LINKS_ONLY,5,1,0,4,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+JAM,5,Education and health,DOCUMENT_LINKS_ONLY,6,1,0,5,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+JAM,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,2,15,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+JAM,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,0,1,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+JAM,8,Water and food security,DOCUMENT_LINKS_ONLY,8,1,1,6,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+JAM,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+JAM,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+JAM,11,Governance and institutional capacity,DOCUMENT_LINKS_ONLY,16,1,0,15,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+JAM,12,Development financing,DOCUMENT_LINKS_ONLY,14,1,0,13,0,False,False,False,"Obtain budget, public investment and development financing documents."
+MSR,1,Population and demographics,CONFLICT_REVIEW_REQUIRED,5,1,0,4,0,False,False,False,Validate population denominators and census edition with the national statistical office.
+MSR,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+MSR,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+MSR,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+MSR,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+MSR,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,0,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+MSR,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,1,0,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+MSR,8,Water and food security,DOCUMENT_LINKS_ONLY,8,1,0,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+MSR,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+MSR,10,Digital readiness and AI,EVIDENCE_GAP,4,0,0,4,0,False,False,False,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+MSR,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+MSR,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+KNA,1,Population and demographics,CONFLICT_REVIEW_REQUIRED,5,1,1,3,0,False,False,False,Validate population denominators and census edition with the national statistical office.
+KNA,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+KNA,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+KNA,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+KNA,5,Education and health,DOCUMENT_LINKS_ONLY,6,0,1,5,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+KNA,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,0,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+KNA,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,1,0,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+KNA,8,Water and food security,DOCUMENT_LINKS_ONLY,8,1,0,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+KNA,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+KNA,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+KNA,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+KNA,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+LCA,1,Population and demographics,SCREENING_EVIDENCE,5,0,0,5,0,True,False,False,Validate population denominators and census edition with the national statistical office.
+LCA,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+LCA,3,Poverty and inequality,SCREENING_EVIDENCE,12,1,0,11,4,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+LCA,4,Employment and skills,DOCUMENT_LINKS_ONLY,5,1,0,4,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+LCA,5,Education and health,DOCUMENT_LINKS_ONLY,6,1,0,5,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+LCA,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,0,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+LCA,7,Migration and mobility,EVIDENCE_GAP,2,0,0,2,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+LCA,8,Water and food security,DOCUMENT_LINKS_ONLY,8,1,0,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+LCA,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+LCA,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+LCA,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+LCA,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+VCT,1,Population and demographics,SCREENING_EVIDENCE,5,1,0,4,0,True,False,False,Validate population denominators and census edition with the national statistical office.
+VCT,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+VCT,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+VCT,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+VCT,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+VCT,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,0,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+VCT,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,1,0,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+VCT,8,Water and food security,DOCUMENT_LINKS_ONLY,8,1,0,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+VCT,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+VCT,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+VCT,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+VCT,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+SUR,1,Population and demographics,DOCUMENT_LINKS_ONLY,5,0,1,4,0,False,False,False,Validate population denominators and census edition with the national statistical office.
+SUR,2,Economic performance,EVIDENCE_GAP,8,0,0,8,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+SUR,3,Poverty and inequality,EVIDENCE_GAP,12,0,0,12,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+SUR,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+SUR,5,Education and health,EVIDENCE_GAP,6,0,0,6,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+SUR,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,0,1,17,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+SUR,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,0,1,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+SUR,8,Water and food security,DOCUMENT_LINKS_ONLY,8,0,1,7,0,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+SUR,9,Climate and disaster vulnerability,EVIDENCE_GAP,7,0,0,7,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+SUR,10,Digital readiness and AI,SCREENING_EVIDENCE,4,0,0,4,0,False,True,False,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+SUR,11,Governance and institutional capacity,EVIDENCE_GAP,16,0,0,16,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+SUR,12,Development financing,EVIDENCE_GAP,14,0,0,14,0,False,False,False,"Obtain budget, public investment and development financing documents."
+TTO,1,Population and demographics,DOCUMENT_LINKS_ONLY,5,0,1,4,0,False,False,False,Validate population denominators and census edition with the national statistical office.
+TTO,2,Economic performance,DOCUMENT_LINKS_ONLY,8,1,2,5,0,False,False,False,"Acquire national accounts, GDP series and sector definitions."
+TTO,3,Poverty and inequality,DOCUMENT_LINKS_ONLY,12,1,0,11,0,False,False,False,"Obtain the latest poverty assessment and verify definitions, weights and survey year."
+TTO,4,Employment and skills,EVIDENCE_GAP,5,0,0,5,0,False,False,False,Obtain labour force survey and comparable employment/skills definitions.
+TTO,5,Education and health,DOCUMENT_LINKS_ONLY,6,1,0,5,0,False,False,False,Acquire education and health administrative or survey aggregates and denominators.
+TTO,6,Gender and social inclusion,DOCUMENT_LINKS_ONLY,18,1,1,16,0,False,False,False,Acquire disaggregated indicators and check confidentiality and sample sizes.
+TTO,7,Migration and mobility,DOCUMENT_LINKS_ONLY,2,0,1,1,0,False,False,False,Obtain migration stock/flow and mobility evidence; do not infer migration from population change.
+TTO,8,Water and food security,SCREENING_EVIDENCE,8,2,2,4,7,False,False,False,"Obtain water, sanitation, nutrition and food security indicators and service definitions."
+TTO,9,Climate and disaster vulnerability,DOCUMENT_LINKS_ONLY,7,2,1,4,0,False,False,False,"Acquire hazard exposure, vulnerability and national adaptation evidence."
+TTO,10,Digital readiness and AI,SCREENING_EVIDENCE,4,1,0,3,0,False,True,True,"Validate internet access alongside affordability, accessibility and digital skills evidence."
+TTO,11,Governance and institutional capacity,DOCUMENT_LINKS_ONLY,16,2,2,12,0,False,False,False,"Review institutional mandates, operative strategies and governance arrangements."
+TTO,12,Development financing,DOCUMENT_LINKS_ONLY,14,5,3,6,0,False,False,False,"Obtain budget, public investment and development financing documents."

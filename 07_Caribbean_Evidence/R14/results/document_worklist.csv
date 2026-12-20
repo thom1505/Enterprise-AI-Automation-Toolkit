@@ -1,0 +1,631 @@
+iso3,priority,document_type,document,status,source_ids,action
+ATG,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,CENSUS,Population and housing census,discovery_only,ATG-NSO,Locate exact national edition and confirm applicability
+ATG,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,CIP,UN Country Implementation Plan,discovery_only,ATG-MSDCF27,Locate exact national edition and confirm applicability
+ATG,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+ATG,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,essential,CENSUS,Population and housing census,publication_or_results_located,BHS-NSO;BHS-CENSUS22,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+BHS,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+BHS,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,essential,CENSUS,Population and housing census,publication_or_results_located,BRB-NSO;BRB-CENSUS21,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+BRB,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+BRB,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,CENSUS,Population and housing census,discovery_only,BLZ-NSO,Locate exact national edition and confirm applicability
+BLZ,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+BLZ,high,MIGRATION,Migration report,publication_or_results_located,BLZ-MIG22,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+BLZ,high,MPI,Multidimensional poverty report,publication_or_results_located,BLZ-MPI22;BLZ-MPI23,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+DMA,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,CENSUS,Population and housing census,discovery_only,DMA-NSO,Locate exact national edition and confirm applicability
+DMA,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+DMA,high,CDB,CDB country strategy paper,publication_or_results_located,DMA-CDB26,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+GRD,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,CENSUS,Population and housing census,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+GRD,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,essential,CENSUS,Population and housing census,publication_or_results_located,GUY-NSO;GUY-CENSUS22;GUY-CENSUS-ACCESS,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+GUY,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+GUY,high,WB,World Bank country partnership framework,publication_or_results_located,GUY-WB23,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+HTI,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,CENSUS,Population and housing census,discovery_only,HTI-POP24,Locate exact national edition and confirm applicability
+HTI,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+HTI,high,CDB,CDB country strategy paper,publication_or_results_located,HTI-CDB26,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+JAM,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,CENSUS,Population and housing census,discovery_only,JAM-NSO,Locate exact national edition and confirm applicability
+JAM,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,essential,SLC,Survey of Living Conditions,publication_or_results_located,JAM-SLC-PORTAL;JAM-SLC19;JAM-SLC19-FULL,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+JAM,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,MPI,Multidimensional poverty report,discovery_only,JAM-MPI-NOTICE,Locate exact national edition and confirm applicability
+JAM,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+JAM,high,WB,World Bank country partnership framework,publication_or_results_located,JAM-WB24,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+MSR,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,essential,CENSUS,Population and housing census,publication_or_results_located,MSR-NSO;MSR-CENSUS23,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+MSR,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+MSR,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,essential,CENSUS,Population and housing census,publication_or_results_located,KNA-CENSUS22,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+KNA,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,VITAL,Vital statistics,discovery_only,KNA-NSO,Locate exact national edition and confirm applicability
+KNA,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+KNA,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,CENSUS,Population and housing census,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,essential,SLC,Survey of Living Conditions,publication_or_results_located,LCA-SLC16,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+LCA,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+LCA,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,essential,CENSUS,Population and housing census,publication_or_results_located,VCT-NSO;VCT-CENSUS23;VCT-HH23,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+VCT,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+VCT,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,BUDGET,National budget / statement,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,CENSUS,Population and housing census,discovery_only,SUR-NSO,Locate exact national edition and confirm applicability
+SUR,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,MICS,Multiple Indicator Cluster Survey,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,NDS,National development strategy,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,PSIP,Public sector investment programme,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,CDB,CDB country strategy paper,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,IMF,IMF Article IV consultation report,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,NAP,National adaptation plan,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,NDC,Nationally determined contribution,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,UNDP,UNDP country programme document,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,UNRESULT,UN country results report,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+SUR,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,ABSTRACT,Statistical abstract,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,ACCOUNTS,National accounts,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,CCA,UN Common Country Analysis,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,CENSUS,Population and housing census,discovery_only,TTO-NSO,Locate exact national edition and confirm applicability
+TTO,essential,CPA,Country Poverty Assessment,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,HBS,Household Budget Survey,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,LFS,Labour Force Survey,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,MTDP,Medium-term development plan,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,NDS,National development strategy,discovery_only,TTO-VISION,Locate exact national edition and confirm applicability
+TTO,essential,SLC,Survey of Living Conditions,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,essential,BUDGET,National budget / statement,publication_or_results_located,TTO-BUDGET27,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,essential,MICS,Multiple Indicator Cluster Survey,publication_or_results_located,TTO-MICS22;TTO-MICS-PORTAL;TTO-MICS-CAT,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,essential,PSIP,Public sector investment programme,publication_or_results_located,TTO-PSIP27;TTO-PSIPTOB27,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,high,AGCENSUS,Agricultural census,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,BUSINESS,Business establishment survey,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,CIP,UN Country Implementation Plan,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,DHS,Demographic and Health Survey,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,DIGITAL,National digital transformation strategy,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,DISASTER,National disaster risk assessment,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,ENV,Environmental statistics,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,GENDER,National gender policy,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,ICT,Household and business ICT surveys,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,IDB,IDB country strategy,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,IMF,IMF Article IV consultation report,discovery_only,TTO-IMF,Locate exact national edition and confirm applicability
+TTO,high,INSTITUTION,Institutional assessment,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,LAW,Legislation and institutional framework,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,MACROSOCIAL,Macroeconomic and social assessment,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,MIGRATION,Migration report,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,MPI,Multidimensional poverty report,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,NAP,National adaptation plan,discovery_only,TTO-NAP,Locate exact national edition and confirm applicability
+TTO,high,POVMAP,Poverty and vulnerability mapping,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,PPA,Participatory poverty assessment,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,SITAN,UNICEF situation analysis,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,SOCIAL,National social protection strategy,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,TIMEUSE,Time use survey,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,UNDP,UNDP country programme document,discovery_only,TTO-UNDP,Locate exact national edition and confirm applicability
+TTO,high,VITAL,Vital statistics,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,VNR,Voluntary National Review,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,WB,World Bank country partnership framework,not_yet_located,,Locate exact national edition and confirm applicability
+TTO,high,CDB,CDB country strategy paper,publication_or_results_located,TTO-CDB17,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,high,NDC,Nationally determined contribution,publication_or_results_located,TTO-NDC2,"Check edition, access rights, methodology, acquire permitted aggregate fields"
+TTO,high,UNRESULT,UN country results report,publication_or_results_located,TTO-UNRESULT24;TTO-UNRESULT25,"Check edition, access rights, methodology, acquire permitted aggregate fields"

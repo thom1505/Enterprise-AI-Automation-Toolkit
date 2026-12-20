@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R13-blue)
+![Research release](https://img.shields.io/badge/research_release-R14-blue)
 ![R10 audit tests](https://img.shields.io/badge/R10_audit_tests-16%2F16_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -63,6 +63,17 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 - [WNTR hydraulic design-verification extension](https://github.com/USEPA/WNTR/pull/578) — externally reviewed contribution merged 11 November 2026.
 - [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
 - [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
+
+### R14 — Automated Caribbean country diagnostic reports
+
+R14 generates 15 citation-linked preliminary country briefs, a 180-cell country-dimension evidence matrix and a 630-slot document acquisition worklist from the pinned R13 evidence release. It includes a responsive, printable country diagnostic dashboard and a raw-response replay validator for future local WDI acquisitions.
+
+25 cells have screening evidence, three require census conflict review, 66 have document links only and 86 are evidence gaps. These are evidence-availability categories, not country-performance scores. No fresh multi-indicator acquisition, source review or country assessment completeness is claimed.
+
+- [Interactive country diagnostics](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r14/)
+- [R14 documentation and methods](07_Caribbean_Evidence/R14/README.md)
+- [Research note](07_Caribbean_Evidence/R14/REPORT.md)
+- [Individual country briefs](07_Caribbean_Evidence/R14/results/profiles/)
 
 ### R13 — Caribbean country statistics and development evidence library
 

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "scenario_combinations": 75,
+  "checks": 530,
+  "limitations": "Node DOM simulation; not live browser rendering or accessibility conformance."
+}
