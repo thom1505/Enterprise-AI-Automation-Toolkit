@@ -1,0 +1,9 @@
+iso3,period,metric,value,unit,caveat
+JAM,2022,Poorest minus richest child functional difficulty,4.7,percentage points,"Caregiver-reported, not disability diagnosis or poverty effect; no design-based interval."
+JAM,2022,Male minus female child functional difficulty,2.2,percentage points,"Separate sex distribution, not intersectional or causal."
+JAM,2022,Rural minus urban child functional difficulty,1.1,percentage points,"Descriptive difference, no significance claim."
+JAM,2022,Transfer coverage gap by household-head sex: female minus male,13.8,percentage points,"Household members, not individual recipient sex, no eligibility or impact inference."
+JAM,2022,Bottom-two-quintile household transfer gap: female-headed minus male-headed,27.8,percentage points,"Households, different denominator from members; not proof of need or programme effectiveness."
+BLZ,2024-09,Youth participation: male minus female,24.3,percentage points,"National age band 14–24; not ILO NEET, survey-specific."
+BLZ,2024-09,Adult participation: male minus female,27.7,percentage points,National age band 25+; survey-specific.
+JAM,2022,Bottom-two-quintile households not reporting any transfer or benefit,43.8,percent,Three-month recall; not a legal entitlement or poverty measure.

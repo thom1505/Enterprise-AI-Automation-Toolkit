@@ -1,0 +1,91 @@
+iso3,indicator,series_code,year,value,unit,population,source_id,status
+ATG,migrant_stock,SM.POP.TOTL,2024,30473,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+ATG,migrant_share,SM.POP.TOTL.ZS,2024,32.5,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+ATG,neet_total,SL.UEM.NEET.ME.ZS,2025,,percent,All youth ages 15–24,WDI_NEET_TOTAL,not_available_in_display
+ATG,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,,percent,Female youth ages 15–24,WDI_NEET_F,not_available_in_display
+ATG,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,,percent,Male youth ages 15–24,WDI_NEET_M,not_available_in_display
+ATG,youth_unemployment,SL.UEM.1524.ZS,2025,,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,not_available_in_display
+BHS,migrant_stock,SM.POP.TOTL,2024,67285,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+BHS,migrant_share,SM.POP.TOTL.ZS,2024,16.8,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+BHS,neet_total,SL.UEM.NEET.ME.ZS,2025,15.0,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+BHS,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,19.8,percent,Female youth ages 15–24,WDI_NEET_F,available
+BHS,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,10.3,percent,Male youth ages 15–24,WDI_NEET_M,available
+BHS,youth_unemployment,SL.UEM.1524.ZS,2025,19.2,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+BRB,migrant_stock,SM.POP.TOTL,2024,35187,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+BRB,migrant_share,SM.POP.TOTL.ZS,2024,12.5,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+BRB,neet_total,SL.UEM.NEET.ME.ZS,2025,26.2,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+BRB,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,22.2,percent,Female youth ages 15–24,WDI_NEET_F,available
+BRB,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,30.1,percent,Male youth ages 15–24,WDI_NEET_M,available
+BRB,youth_unemployment,SL.UEM.1524.ZS,2025,18.5,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+BLZ,migrant_stock,SM.POP.TOTL,2024,68706,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+BLZ,migrant_share,SM.POP.TOTL.ZS,2024,16.5,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+BLZ,neet_total,SL.UEM.NEET.ME.ZS,2025,24.8,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+BLZ,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,35.7,percent,Female youth ages 15–24,WDI_NEET_F,available
+BLZ,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,14.3,percent,Male youth ages 15–24,WDI_NEET_M,available
+BLZ,youth_unemployment,SL.UEM.1524.ZS,2025,19.3,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+DMA,migrant_stock,SM.POP.TOTL,2024,8440,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+DMA,migrant_share,SM.POP.TOTL.ZS,2024,12.7,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+DMA,neet_total,SL.UEM.NEET.ME.ZS,2025,,percent,All youth ages 15–24,WDI_NEET_TOTAL,not_available_in_display
+DMA,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,,percent,Female youth ages 15–24,WDI_NEET_F,not_available_in_display
+DMA,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,,percent,Male youth ages 15–24,WDI_NEET_M,not_available_in_display
+DMA,youth_unemployment,SL.UEM.1524.ZS,2025,,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,not_available_in_display
+GRD,migrant_stock,SM.POP.TOTL,2024,7340,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+GRD,migrant_share,SM.POP.TOTL.ZS,2024,6.3,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+GRD,neet_total,SL.UEM.NEET.ME.ZS,2025,,percent,All youth ages 15–24,WDI_NEET_TOTAL,not_available_in_display
+GRD,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,,percent,Female youth ages 15–24,WDI_NEET_F,not_available_in_display
+GRD,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,,percent,Male youth ages 15–24,WDI_NEET_M,not_available_in_display
+GRD,youth_unemployment,SL.UEM.1524.ZS,2025,,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,not_available_in_display
+GUY,migrant_stock,SM.POP.TOTL,2024,54175,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+GUY,migrant_share,SM.POP.TOTL.ZS,2024,6.5,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+GUY,neet_total,SL.UEM.NEET.ME.ZS,2025,43.0,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+GUY,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,50.2,percent,Female youth ages 15–24,WDI_NEET_F,available
+GUY,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,36.0,percent,Male youth ages 15–24,WDI_NEET_M,available
+GUY,youth_unemployment,SL.UEM.1524.ZS,2025,24.9,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+HTI,migrant_stock,SM.POP.TOTL,2024,19581,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+HTI,migrant_share,SM.POP.TOTL.ZS,2024,0.2,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+HTI,neet_total,SL.UEM.NEET.ME.ZS,2025,21.4,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+HTI,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,28.1,percent,Female youth ages 15–24,WDI_NEET_F,available
+HTI,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,14.6,percent,Male youth ages 15–24,WDI_NEET_M,available
+HTI,youth_unemployment,SL.UEM.1524.ZS,2025,37.5,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+JAM,migrant_stock,SM.POP.TOTL,2024,24007,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+JAM,migrant_share,SM.POP.TOTL.ZS,2024,0.8,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+JAM,neet_total,SL.UEM.NEET.ME.ZS,2025,20.0,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+JAM,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,20.7,percent,Female youth ages 15–24,WDI_NEET_F,available
+JAM,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,19.4,percent,Male youth ages 15–24,WDI_NEET_M,available
+JAM,youth_unemployment,SL.UEM.1524.ZS,2025,10.8,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+KNA,migrant_stock,SM.POP.TOTL,2024,7958,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+KNA,migrant_share,SM.POP.TOTL.ZS,2024,17.0,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+KNA,neet_total,SL.UEM.NEET.ME.ZS,2025,,percent,All youth ages 15–24,WDI_NEET_TOTAL,not_available_in_display
+KNA,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,,percent,Female youth ages 15–24,WDI_NEET_F,not_available_in_display
+KNA,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,,percent,Male youth ages 15–24,WDI_NEET_M,not_available_in_display
+KNA,youth_unemployment,SL.UEM.1524.ZS,2025,,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,not_available_in_display
+LCA,migrant_stock,SM.POP.TOTL,2024,8079,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+LCA,migrant_share,SM.POP.TOTL.ZS,2024,4.5,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+LCA,neet_total,SL.UEM.NEET.ME.ZS,2025,22.8,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+LCA,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,21.1,percent,Female youth ages 15–24,WDI_NEET_F,available
+LCA,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,24.4,percent,Male youth ages 15–24,WDI_NEET_M,available
+LCA,youth_unemployment,SL.UEM.1524.ZS,2025,20.3,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+VCT,migrant_stock,SM.POP.TOTL,2024,4820,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+VCT,migrant_share,SM.POP.TOTL.ZS,2024,4.8,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+VCT,neet_total,SL.UEM.NEET.ME.ZS,2025,25.7,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+VCT,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,28.8,percent,Female youth ages 15–24,WDI_NEET_F,available
+VCT,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,22.9,percent,Male youth ages 15–24,WDI_NEET_M,available
+VCT,youth_unemployment,SL.UEM.1524.ZS,2025,41.9,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+SUR,migrant_stock,SM.POP.TOTL,2024,51902,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+SUR,migrant_share,SM.POP.TOTL.ZS,2024,8.2,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+SUR,neet_total,SL.UEM.NEET.ME.ZS,2025,18.9,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+SUR,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,22.4,percent,Female youth ages 15–24,WDI_NEET_F,available
+SUR,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,15.6,percent,Male youth ages 15–24,WDI_NEET_M,available
+SUR,youth_unemployment,SL.UEM.1524.ZS,2025,25.4,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+TTO,migrant_stock,SM.POP.TOTL,2024,113478,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,available
+TTO,migrant_share,SM.POP.TOTL.ZS,2024,7.5,percent,Total resident population at mid-year,WDI_MIG_SHARE,available
+TTO,neet_total,SL.UEM.NEET.ME.ZS,2025,14.9,percent,All youth ages 15–24,WDI_NEET_TOTAL,available
+TTO,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,17.7,percent,Female youth ages 15–24,WDI_NEET_F,available
+TTO,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,12.2,percent,Male youth ages 15–24,WDI_NEET_M,available
+TTO,youth_unemployment,SL.UEM.1524.ZS,2025,8.2,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,available
+MSR,migrant_stock,SM.POP.TOTL,2024,,persons,Estimated international migrants in destination at mid-year,WDI_MIG_COUNT,not_available_in_display
+MSR,migrant_share,SM.POP.TOTL.ZS,2024,,percent,Total resident population at mid-year,WDI_MIG_SHARE,not_available_in_display
+MSR,neet_total,SL.UEM.NEET.ME.ZS,2025,,percent,All youth ages 15–24,WDI_NEET_TOTAL,not_available_in_display
+MSR,neet_female,SL.UEM.NEET.FE.ME.ZS,2025,,percent,Female youth ages 15–24,WDI_NEET_F,not_available_in_display
+MSR,neet_male,SL.UEM.NEET.MA.ME.ZS,2025,,percent,Male youth ages 15–24,WDI_NEET_M,not_available_in_display
+MSR,youth_unemployment,SL.UEM.1524.ZS,2025,,percent,"Youth labour force ages 15–24, not all youth",WDI_YOUTH_U,not_available_in_display

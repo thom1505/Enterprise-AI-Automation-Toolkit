@@ -1,0 +1,8 @@
+{
+  "migrant_stock":{"label":"International migrant stock","code":"SM.POP.TOTL","year":2024,"unit":"persons","population":"Estimated international migrants in destination at mid-year","source_id":"WDI_MIG_COUNT"},
+  "migrant_share":{"label":"International migrant stock (% of population)","code":"SM.POP.TOTL.ZS","year":2024,"unit":"percent","population":"Total resident population at mid-year","source_id":"WDI_MIG_SHARE"},
+  "neet_total":{"label":"Youth NEET, total","code":"SL.UEM.NEET.ME.ZS","year":2025,"unit":"percent","population":"All youth ages 15–24","source_id":"WDI_NEET_TOTAL"},
+  "neet_female":{"label":"Youth NEET, female","code":"SL.UEM.NEET.FE.ME.ZS","year":2025,"unit":"percent","population":"Female youth ages 15–24","source_id":"WDI_NEET_F"},
+  "neet_male":{"label":"Youth NEET, male","code":"SL.UEM.NEET.MA.ME.ZS","year":2025,"unit":"percent","population":"Male youth ages 15–24","source_id":"WDI_NEET_M"},
+  "youth_unemployment":{"label":"Youth unemployment","code":"SL.UEM.1524.ZS","year":2025,"unit":"percent","population":"Youth labour force ages 15–24, not all youth","source_id":"WDI_YOUTH_U"}
+}

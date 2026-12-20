@@ -21,7 +21,7 @@ Integrated Digital Transformation Research
 </p>
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![Research release](https://img.shields.io/badge/research_release-R15-blue)
+![Research release](https://img.shields.io/badge/research_release-R16-blue)
 ![R10 audit tests](https://img.shields.io/badge/R10_audit_tests-16%2F16_passed-green)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
 
@@ -63,6 +63,16 @@ The public demonstration is browser-only: it does not connect to the local Pytho
 - [WNTR hydraulic design-verification extension](https://github.com/USEPA/WNTR/pull/578) — externally reviewed contribution merged 11 November 2026.
 - [Penal Basin flood research](https://github.com/thom1505/Penal-basin-flood-research) — 402.49 km² watershed; computational audit passed, physical validation outstanding.
 - [Maraval WTP bridge research](https://github.com/thom1505/Maraval-WTP-Bridge-Design) — 24-year satellite rainfall assessment; preliminary engineering investigation, design verification pending.
+
+### R16 — Caribbean Inclusive Development Observatory
+
+The integrated R15 gender, development and race-relations observatory now includes migration, youth opportunity, gender-based violence, disability inclusion, social transfers and local labour evidence across the same 15 CARICOM full-member scope. The R15 source is pinned and retained.
+
+- [Open the integrated observatory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r16/)
+- [Illustrated research note](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r16/research-report.html), [research report](07_Caribbean_Evidence/R16/REPORT.md), and [validation and delivery protocol](07_Caribbean_Evidence/R16/PROTOCOL.md)
+- [Sources](07_Caribbean_Evidence/R16/data/sources.json), [reproducible results](07_Caribbean_Evidence/R16/results), [optional WDI acquisition and reproduction instructions](07_Caribbean_Evidence/R16/README.md)
+
+68 regional and 65 national numerical observations added. 2024 migration stock across 14 observed members totals 501,431; 2025 female youth NEET exceeds male NEET in 8 of 10 members with matched estimates. National case evidence retains specific survey periods and denominators, including non-probability DTM respondent data. Pinned displayed aggregates are exploratory and require independent verification; no causal, intersectional or population-wide claims from non-probability samples.
 
 ### R15 — Gender, development and race relations observatory
 

@@ -1,0 +1,38 @@
+test_api_failure_receipt (test_research.ApiTests.test_api_failure_receipt) ... ok
+test_boolean (test_research.ApiTests.test_boolean) ... ok
+test_compare (test_research.ApiTests.test_compare) ... ok
+test_duplicates (test_research.ApiTests.test_duplicates) ... ok
+test_mock_acquisition (test_research.ApiTests.test_mock_acquisition) ... ok
+test_page (test_research.ApiTests.test_page) ... ok
+test_parse (test_research.ApiTests.test_parse) ... ok
+test_wrong_country (test_research.ApiTests.test_wrong_country) ... ok
+test_wrong_indicator (test_research.ApiTests.test_wrong_indicator) ... ok
+test_wrong_year (test_research.ApiTests.test_wrong_year) ... ok
+test_base_unchanged (test_research.Tests.test_base_unchanged) ... ok
+test_count (test_research.Tests.test_count) ... ok
+test_counts (test_research.Tests.test_counts) ... ok
+test_coverage (test_research.Tests.test_coverage) ... ok
+test_diagnostics (test_research.Tests.test_diagnostics) ... ok
+test_dtm_label (test_research.Tests.test_dtm_label) ... ok
+test_duplicate_country (test_research.Tests.test_duplicate_country) ... ok
+test_duplicate_national (test_research.Tests.test_duplicate_national) ... ok
+test_ipv_period (test_research.Tests.test_ipv_period) ... ok
+test_migrant_median (test_research.Tests.test_migrant_median) ... ok
+test_migrant_sum (test_research.Tests.test_migrant_sum) ... ok
+test_missing_not_zero (test_research.Tests.test_missing_not_zero) ... ok
+test_neet (test_research.Tests.test_neet) ... ok
+test_neet_bounds (test_research.Tests.test_neet_bounds) ... ok
+test_neet_gap (test_research.Tests.test_neet_gap) ... ok
+test_neet_partial (test_research.Tests.test_neet_partial) ... ok
+test_outputs (test_research.Tests.test_outputs) ... ok
+test_percent (test_research.Tests.test_percent) ... ok
+test_pinned_base (test_research.Tests.test_pinned_base) ... ok
+test_provenance (test_research.Tests.test_provenance) ... ok
+test_scope (test_research.Tests.test_scope) ... ok
+test_source_keys (test_research.Tests.test_source_keys) ... ok
+test_zero (test_research.Tests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.035s
+
+OK

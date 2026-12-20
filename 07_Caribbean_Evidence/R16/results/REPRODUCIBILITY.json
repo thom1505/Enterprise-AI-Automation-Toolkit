@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "byte_identical_outputs": {
+    "summary.json": "28bae8744615b628ed846ec4069336e140eb4f48de7e6963be2afc48539a09a2",
+    "dashboard_data.json": "8b667799b1fa3a9e2739cd4ea51b5ac92259f0bff0d0c6c15940cd0067d227f6",
+    "regional_indicators.csv": "a58cac596556cce29b952fe80abfd0bfe14a5496c782a74d74245662c23a9316",
+    "regional_long.csv": "2537170297291643f1907402bca9b020f74e81ad5109272cc42d2e3861f71790",
+    "coverage.csv": "e5b495239de1848377d117f005f5662528995032dda763b39c61cb98eb62110e",
+    "national_diagnostics.csv": "a85cb80cfb9eb1f04d34191bb7d8838f438ba6782840f6bc904f24957f759fa9",
+    "index.html": "5f2c53737c502eba934cb8be1b6a9bc71473ca7d7ca34ce396c4519356d62709",
+    "research-report.html": "931aea8604a321cec60f391755b71209908754c553475f146bc09a7d22ea9bd5"
+  },
+  "scope": "Fresh local rerun from pinned published tables; not independent source verification."
+}
