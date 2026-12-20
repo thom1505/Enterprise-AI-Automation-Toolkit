@@ -1,0 +1,593 @@
+{
+  "title": "Bridgewell research and evidence catalogue",
+  "groups": [
+    {
+      "key": "evidence",
+      "title": "Caribbean development & inclusive societies",
+      "folder": "07_Caribbean_Evidence",
+      "description": "Gender, race and ethnicity, migration, disability, youth, social protection and national evidence."
+    },
+    {
+      "key": "inclusion",
+      "title": "Digital inclusion & forecasting",
+      "folder": "02_Digital_Inclusion",
+      "description": "Internet use, forecasting, geographic transfer, policy risk and prospective validation."
+    },
+    {
+      "key": "ai",
+      "title": "Enterprise AI & supervised workflows",
+      "folder": "01_Enterprise_AI",
+      "description": "Knowledge retrieval, neural embeddings, human review and approval-controlled workflow demonstrations."
+    },
+    {
+      "key": "cyber",
+      "title": "Cybersecurity programme delivery",
+      "folder": "03_Cybersecurity",
+      "description": "Programme planning, stress testing, constraints and calendar scheduling."
+    },
+    {
+      "key": "innovation",
+      "title": "Innovation ecosystems",
+      "folder": "04_Innovation_Ecosystems",
+      "description": "Innovation diagnostics, research and consultancy delivery tools."
+    },
+    {
+      "key": "dpi",
+      "title": "Digital transformation & shared infrastructure",
+      "folder": "05_Shared_Infrastructure",
+      "description": "Digital public infrastructure, responsible AI assurance and integrated delivery planning."
+    },
+    {
+      "key": "integration",
+      "title": "Integrated research programme",
+      "folder": "06_Research_Programme",
+      "description": "Cross-workstream research, published working documents and reproducibility guidance."
+    }
+  ],
+  "entries": [
+    {
+      "discipline": "evidence",
+      "release": "R16",
+      "title": "Inclusive Development Observatory",
+      "status": "current",
+      "dashboard": "docs/r16/index.html",
+      "folder": "07_Caribbean_Evidence/R16",
+      "reading": [
+        {
+          "title": "Illustrated research note",
+          "path": "docs/r16/research-report.html",
+          "kind": "research note"
+        },
+        {
+          "title": "Research report",
+          "path": "07_Caribbean_Evidence/R16/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Research protocol",
+          "path": "07_Caribbean_Evidence/R16/PROTOCOL.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Integrated gender, socioeconomic equity, race relations, migration, youth and disability evidence; exploratory aggregate comparisons."
+    },
+    {
+      "discipline": "evidence",
+      "release": "R14",
+      "title": "Country diagnostic reports",
+      "status": "supporting",
+      "dashboard": "docs/r14/index.html",
+      "folder": "07_Caribbean_Evidence/R14",
+      "reading": [
+        {
+          "title": "Research note",
+          "path": "07_Caribbean_Evidence/R14/REPORT.md",
+          "kind": "research note"
+        },
+        {
+          "title": "Country briefs",
+          "path": "07_Caribbean_Evidence/R14/results/profiles",
+          "kind": "reports"
+        }
+      ],
+      "description": "Citation-linked country briefs and evidence-gap worklists; not country-performance scores."
+    },
+    {
+      "discipline": "evidence",
+      "release": "R13",
+      "title": "Country statistics and evidence library",
+      "status": "supporting",
+      "dashboard": "docs/r13/index.html",
+      "folder": "07_Caribbean_Evidence/R13",
+      "reading": [
+        {
+          "title": "Evidence library research report",
+          "path": "07_Caribbean_Evidence/R13/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Source discovery worklist",
+          "path": "07_Caribbean_Evidence/R13/results/document_inventory.csv",
+          "kind": "data register"
+        }
+      ],
+      "description": "Official-source registry, census and development document discovery; not a full-text collection."
+    },
+    {
+      "discipline": "evidence",
+      "release": "R15",
+      "title": "Gender, development and race relations",
+      "status": "archive",
+      "dashboard": "docs/r15/index.html",
+      "folder": "07_Caribbean_Evidence/R15",
+      "reading": [
+        {
+          "title": "Research report",
+          "path": "07_Caribbean_Evidence/R15/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Research protocol",
+          "path": "07_Caribbean_Evidence/R15/RESEARCH_PROTOCOL.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Earlier observatory, retained as the source release for R16."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R10",
+      "title": "Integrated conference working manuscript",
+      "status": "current",
+      "dashboard": null,
+      "folder": "02_Digital_Inclusion/R10",
+      "reading": [
+        {
+          "title": "Integrated research manuscript",
+          "path": "docs/r10/research-paper.html",
+          "kind": "working paper"
+        },
+        {
+          "title": "Independent review protocol",
+          "path": "02_Digital_Inclusion/R10/REVIEW_PROTOCOL.md",
+          "kind": "protocol"
+        },
+        {
+          "title": "Prospective plan",
+          "path": "02_Digital_Inclusion/R10/PROSPECTIVE_PLAN.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Consolidates forecast, policy-loss and country-risk evidence; independent review outstanding."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R9.2",
+      "title": "Caribbean country-risk & decision regret",
+      "status": "current",
+      "dashboard": "docs/r9-2/dashboard.html",
+      "folder": "02_Digital_Inclusion/R9_2",
+      "reading": [
+        {
+          "title": "Country-risk methods",
+          "path": "02_Digital_Inclusion/R9_2/README.md",
+          "kind": "methods"
+        }
+      ],
+      "description": "Exploratory retrospective country-risk and scenario sensitivity."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R9",
+      "title": "Cross-regional policy diagnostics",
+      "status": "supporting",
+      "dashboard": "docs/r9/dashboard.html",
+      "folder": "02_Digital_Inclusion/R9",
+      "reading": [
+        {
+          "title": "Policy diagnostics review supplement",
+          "path": "02_Digital_Inclusion/R9/REVIEW_SUPPLEMENT.md",
+          "kind": "research note"
+        }
+      ],
+      "description": "Policy loss, thresholds and omissions; not a policy outcome evaluation."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R8.1",
+      "title": "Combined Caribbean–Pacific forecasting",
+      "status": "supporting",
+      "dashboard": "docs/r8-1/dashboard.html",
+      "folder": "02_Digital_Inclusion/R8_1",
+      "reading": [
+        {
+          "title": "Review manuscript (HTML)",
+          "path": "docs/r8-1/research-paper.html",
+          "kind": "working paper"
+        },
+        {
+          "title": "Review manuscript (PDF)",
+          "path": "docs/r8-1/Bridgewell_R8_Conference_Manuscript.pdf",
+          "kind": "working paper PDF"
+        },
+        {
+          "title": "Manuscript source",
+          "path": "docs/r8-1/Bridgewell_R8_Conference_Manuscript.md",
+          "kind": "manuscript source"
+        }
+      ],
+      "description": "Same-provider geographic transfer and retrospective computational replay."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R11",
+      "title": "Prospective validation framework",
+      "status": "supporting",
+      "dashboard": "docs/r11/index.html",
+      "folder": "02_Digital_Inclusion/R11",
+      "reading": [
+        {
+          "title": "Validation record",
+          "path": "02_Digital_Inclusion/R11/VALIDATION.md",
+          "kind": "validation"
+        },
+        {
+          "title": "Source review template",
+          "path": "02_Digital_Inclusion/R11/SOURCE_REVIEW_TEMPLATE.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Executable prospective registration and scoring demonstration; fictional validation scenario."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R8",
+      "title": "Conference review revision",
+      "status": "archive",
+      "dashboard": "docs/r8/dashboard.html",
+      "folder": "02_Digital_Inclusion/R8",
+      "reading": [
+        {
+          "title": "Working manuscript (HTML)",
+          "path": "docs/r8/research-paper.html",
+          "kind": "working paper"
+        },
+        {
+          "title": "Working manuscript (PDF)",
+          "path": "docs/r8/Bridgewell_R8_Conference_Manuscript.pdf",
+          "kind": "working paper PDF"
+        },
+        {
+          "title": "Manuscript source",
+          "path": "docs/r8/Bridgewell_R8_Conference_Manuscript.md",
+          "kind": "manuscript source"
+        },
+        {
+          "title": "Reviewer response matrix",
+          "path": "02_Digital_Inclusion/R8/REVISION_MATRIX.md",
+          "kind": "review"
+        }
+      ],
+      "description": "Caribbean-only revision preceding the combined forecasting release."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R7c/R7d",
+      "title": "Forecast robustness and generalisation",
+      "status": "archive",
+      "dashboard": "docs/r7d/dashboard.html",
+      "folder": "02_Digital_Inclusion/R7c",
+      "reading": [
+        {
+          "title": "Research manuscript",
+          "path": "docs/r7d/research-paper.html",
+          "kind": "working paper"
+        },
+        {
+          "title": "Manuscript source",
+          "path": "docs/r7d/Bridgewell_R7d_Research_Manuscript.md",
+          "kind": "manuscript source"
+        }
+      ],
+      "description": "Rolling-origin evaluation, geographic holdouts and uncertainty; earlier revision."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R7b",
+      "title": "Historical digital inclusion & PyCaret",
+      "status": "archive",
+      "dashboard": "docs/pycaret-study.html",
+      "folder": "02_Digital_Inclusion/R7b",
+      "reading": [
+        {
+          "title": "Empirical report",
+          "path": "02_Digital_Inclusion/R7b/results/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Research protocol",
+          "path": "02_Digital_Inclusion/R7b/PROTOCOL.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Retrospective benchmark, followed by robustness revisions."
+    },
+    {
+      "discipline": "inclusion",
+      "release": "R4a",
+      "title": "Caribbean internet-use baseline",
+      "status": "supporting",
+      "dashboard": "docs/digital-inclusion.html",
+      "folder": "02_Digital_Inclusion/R4a",
+      "reading": [
+        {
+          "title": "Baseline report",
+          "path": "02_Digital_Inclusion/R4a/results/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Source register",
+          "path": "02_Digital_Inclusion/R4a/data/SOURCES.md",
+          "kind": "sources"
+        },
+        {
+          "title": "Consultancy toolkit",
+          "path": "02_Digital_Inclusion/R4a/CONSULTANCY_TOOLKIT.md",
+          "kind": "toolkit"
+        }
+      ],
+      "description": "Common-year descriptive baseline using rounded public observations."
+    },
+    {
+      "discipline": "ai",
+      "release": "R3b",
+      "title": "Supervised consultancy workflows",
+      "status": "current",
+      "dashboard": "docs/workflow-lab.html",
+      "folder": "06_Research_Programme/R3b_Workflows",
+      "reading": [
+        {
+          "title": "Workflow validation",
+          "path": "06_Research_Programme/R3b_Workflows/VALIDATION.md",
+          "kind": "validation"
+        }
+      ],
+      "description": "Scripted human-review gates and local release controls; no production authentication."
+    },
+    {
+      "discipline": "ai",
+      "release": "R2c",
+      "title": "Pretrained neural retrieval",
+      "status": "supporting",
+      "dashboard": "docs/neural-study.html",
+      "folder": "06_Research_Programme/results_R2c",
+      "reading": [
+        {
+          "title": "Neural retrieval report",
+          "path": "06_Research_Programme/results_R2c/REPORT.md",
+          "kind": "report"
+        }
+      ],
+      "description": "Development comparison using pretrained embeddings on a synthetic corpus."
+    },
+    {
+      "discipline": "ai",
+      "release": "R2b",
+      "title": "Lexical and hybrid retrieval",
+      "status": "archive",
+      "dashboard": "docs/retrieval-study.html",
+      "folder": "06_Research_Programme/results_R2b",
+      "reading": [
+        {
+          "title": "Comparative retrieval report",
+          "path": "06_Research_Programme/results_R2b/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Research protocol",
+          "path": "06_Research_Programme/R2B_PROTOCOL.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Earlier lexical, latent-semantic and hybrid benchmark."
+    },
+    {
+      "discipline": "cyber",
+      "release": "R5d",
+      "title": "Calendar-based programme scheduling",
+      "status": "current",
+      "dashboard": "docs/cybersecurity-schedule.html",
+      "folder": "03_Cybersecurity/R5d",
+      "reading": [
+        {
+          "title": "Scheduling report",
+          "path": "03_Cybersecurity/R5d/results/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Validation",
+          "path": "03_Cybersecurity/R5d/VALIDATION.md",
+          "kind": "validation"
+        }
+      ],
+      "description": "Latest calendar-based planning demonstration."
+    },
+    {
+      "discipline": "cyber",
+      "release": "R5c",
+      "title": "Constraint-aware delivery planner",
+      "status": "archive",
+      "dashboard": "docs/cybersecurity-delivery.html",
+      "folder": "03_Cybersecurity/R5c",
+      "reading": [
+        {
+          "title": "Delivery planner report",
+          "path": "03_Cybersecurity/R5c/results/REPORT.md",
+          "kind": "report"
+        }
+      ],
+      "description": "Prior constraint-aware planner and robustness checks."
+    },
+    {
+      "discipline": "cyber",
+      "release": "R5b",
+      "title": "Stress-tested cybersecurity planner",
+      "status": "archive",
+      "dashboard": "docs/cybersecurity-stress.html",
+      "folder": "03_Cybersecurity/R5b",
+      "reading": [
+        {
+          "title": "Stress test report",
+          "path": "03_Cybersecurity/R5b/results/REPORT.md",
+          "kind": "report"
+        }
+      ],
+      "description": "Earlier planning and optimization stress tests."
+    },
+    {
+      "discipline": "cyber",
+      "release": "R5a",
+      "title": "Cybersecurity programme diagnostic",
+      "status": "supporting",
+      "dashboard": "docs/cybersecurity.html",
+      "folder": "03_Cybersecurity/R5a",
+      "reading": [
+        {
+          "title": "Diagnostic report",
+          "path": "03_Cybersecurity/R5a/results/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Consultancy toolkit",
+          "path": "03_Cybersecurity/R5a/CONSULTANCY_TOOLKIT.md",
+          "kind": "toolkit"
+        }
+      ],
+      "description": "Synthetic diagnostic and advisory toolkit; distinct baseline capability."
+    },
+    {
+      "discipline": "innovation",
+      "release": "R6a",
+      "title": "Innovation ecosystem intelligence",
+      "status": "current",
+      "dashboard": "docs/innovation-ecosystem.html",
+      "folder": "04_Innovation_Ecosystems/R6a",
+      "reading": [
+        {
+          "title": "Working paper draft",
+          "path": "04_Innovation_Ecosystems/R6a/PAPER_DRAFT.md",
+          "kind": "working paper"
+        },
+        {
+          "title": "Research report",
+          "path": "04_Innovation_Ecosystems/R6a/results/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Source register",
+          "path": "04_Innovation_Ecosystems/R6a/data/SOURCES.md",
+          "kind": "sources"
+        },
+        {
+          "title": "Consultancy toolkit",
+          "path": "04_Innovation_Ecosystems/R6a/CONSULTANCY_TOOLKIT.md",
+          "kind": "toolkit"
+        }
+      ],
+      "description": "Innovation ecosystem research and proposed delivery methods."
+    },
+    {
+      "discipline": "dpi",
+      "release": "R12",
+      "title": "DPI and responsible AI assurance",
+      "status": "current",
+      "dashboard": "docs/r12/index.html",
+      "folder": "05_Shared_Infrastructure/R12",
+      "reading": [
+        {
+          "title": "Executive brief",
+          "path": "05_Shared_Infrastructure/R12/EXECUTIVE_BRIEF.md",
+          "kind": "research note"
+        },
+        {
+          "title": "Delivery method",
+          "path": "05_Shared_Infrastructure/R12/DELIVERY_METHOD.md",
+          "kind": "toolkit"
+        },
+        {
+          "title": "Source register",
+          "path": "05_Shared_Infrastructure/R12/SOURCE_REGISTER.md",
+          "kind": "sources"
+        },
+        {
+          "title": "Trinidad and Tobago context",
+          "path": "05_Shared_Infrastructure/R12/TRINIDAD_TOBAGO_CONTEXT.md",
+          "kind": "research note"
+        },
+        {
+          "title": "Acceptance and monitoring",
+          "path": "05_Shared_Infrastructure/R12/ACCEPTANCE_AND_MONITORING.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Readiness-control toolkit with fictional consultancy scenarios; no certification."
+    },
+    {
+      "discipline": "integration",
+      "release": "R7a",
+      "title": "Integrated digital transformation research",
+      "status": "current",
+      "dashboard": "docs/integrated-research.html",
+      "folder": "05_Shared_Infrastructure/R7a",
+      "reading": [
+        {
+          "title": "Illustrated working manuscript",
+          "path": "docs/research-paper.html",
+          "kind": "working paper"
+        },
+        {
+          "title": "PDF working manuscript",
+          "path": "06_Research_Programme/R7a_Manuscript/Bridgewell_Integrated_Research_Manuscript.pdf",
+          "kind": "working paper PDF"
+        },
+        {
+          "title": "Source register",
+          "path": "06_Research_Programme/R7a_Manuscript/SOURCE_REGISTER.md",
+          "kind": "sources"
+        },
+        {
+          "title": "Integrated results",
+          "path": "05_Shared_Infrastructure/R7a/results/REPORT.md",
+          "kind": "report"
+        }
+      ],
+      "description": "Cross-workstream demonstration and dated integrated research manuscript."
+    },
+    {
+      "discipline": "integration",
+      "release": "R2a",
+      "title": "Four-workstream research laboratory",
+      "status": "archive",
+      "dashboard": "docs/research-lab.html",
+      "folder": "06_Research_Programme",
+      "reading": [
+        {
+          "title": "Threshold study report",
+          "path": "06_Research_Programme/results_R2a/REPORT.md",
+          "kind": "report"
+        },
+        {
+          "title": "Research protocol",
+          "path": "06_Research_Programme/PROTOCOL.md",
+          "kind": "protocol"
+        },
+        {
+          "title": "Independent review guide",
+          "path": "06_Research_Programme/INDEPENDENT_REVIEW_GUIDE.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Foundational synthetic retrieval and four-workstream laboratory."
+    }
+  ]
+}
