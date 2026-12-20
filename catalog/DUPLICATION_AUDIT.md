@@ -6,7 +6,7 @@ Baseline inspected: [`d98a9371cd1ddf03bab2176df1da186d28637b6e`](https://github.
 - 53 groups of exactly equal Git blob IDs; 53 additional file paths in those groups.
 - 1,877,078 logical repeated bytes. Git content-addressing already stores identical blob content once; this is not a claim about repository download savings.
 - The original long README is superseded by the discipline-based index, not duplicated into another live file. It is accessible at the pinned baseline commit.
-- The existing client demonstrator is retained byte-for-byte as `docs/client-platform.html`. The new `docs/index.html` is a compact research directory. Known old homepage fragment links are forwarded to the client demonstrator.
+- The initial catalogue commit preserved the existing client demonstrator byte-for-byte as `docs/client-platform.html`. The follow-up navigation cleanup removes duplicated research panels and links to the canonical directory; the original remains in the pinned baseline commit. All pre-existing client element IDs, tool handlers, research datasets and model logic are retained. Old homepage fragments are forwarded to the corresponding visible client section.
 - All original research release files, figures, manuscripts and relative dashboard URLs (apart from the home entry point) remain in place. Snapshot and web-serving copies are retained to avoid breaking replay manifests, published graphics or software imports.
 
 ## Exact duplicate groups in the baseline
