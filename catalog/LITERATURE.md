@@ -6,6 +6,12 @@ Bridgewell working papers, research notes, reports and methods are organized by 
 
 ## Caribbean development & inclusive societies
 
+### R17 — Gender, race relations and inclusive development (Featured)
+
+- [Evidence audit and research note](../07_Caribbean_Evidence/R17/RESEARCH_NOTE.md) — research note
+- [Follow-up empirical and publication protocol](../07_Caribbean_Evidence/R17/PROTOCOL.md) — protocol
+- [Research files and reproducibility](../07_Caribbean_Evidence/R17/)
+
 ### R16 — Inclusive Development Observatory (Featured)
 
 - [Illustrated research note](../docs/r16/research-report.html) — research note

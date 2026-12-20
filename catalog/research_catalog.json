@@ -47,6 +47,27 @@
   "entries": [
     {
       "discipline": "evidence",
+      "release": "R17",
+      "title": "Gender, race relations and inclusive development",
+      "status": "current",
+      "dashboard": "docs/r17/index.html",
+      "folder": "07_Caribbean_Evidence/R17",
+      "reading": [
+        {
+          "title": "Research note",
+          "path": "07_Caribbean_Evidence/R17/RESEARCH_NOTE.md",
+          "kind": "research note"
+        },
+        {
+          "title": "Follow-up empirical protocol",
+          "path": "07_Caribbean_Evidence/R17/PROTOCOL.md",
+          "kind": "protocol"
+        }
+      ],
+      "description": "Intersectional evidence audit, country coverage matrix, income and schooling comparisons, and national evidence limitations."
+    },
+    {
+      "discipline": "evidence",
       "release": "R16",
       "title": "Inclusive Development Observatory",
       "status": "current",

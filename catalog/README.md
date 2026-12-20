@@ -2,7 +2,7 @@
 
 [Research homepage](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/) · [Literature and reports](LITERATURE.md) · [Duplicate-file audit](DUPLICATION_AUDIT.md) · [Original release history](https://github.com/thom1505/Enterprise-AI-Automation-Toolkit/blob/d98a9371cd1ddf03bab2176df1da186d28637b6e/README.md)
 
-A single ordered directory covering 23 research dashboards and 24 indexed release groups. **Featured** means a suggested entry point, not scientific validation. **Supporting** means a complementary capability or evidence layer. **Earlier release** indicates a preceding version retained for provenance.
+A single ordered directory covering 24 research dashboards and 25 indexed release groups. **Featured** means a suggested entry point, not scientific validation. **Supporting** means a complementary capability or evidence layer. **Earlier release** indicates a preceding version retained for provenance.
 
 ## Caribbean development & inclusive societies
 
@@ -10,6 +10,7 @@ Gender, race and ethnicity, migration, disability, youth, social protection and 
 
 | Release | Status | Dashboard or publication | Research folder |
 | --- | --- | --- | --- |
+| R17 | Featured | [Gender, race relations and inclusive development](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r17/index.html) | [Files](../07_Caribbean_Evidence/R17/) |
 | R16 | Featured | [Inclusive Development Observatory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r16/index.html) | [Files](../07_Caribbean_Evidence/R16/) |
 | R14 | Supporting | [Country diagnostic reports](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r14/index.html) | [Files](../07_Caribbean_Evidence/R14/) |
 | R13 | Supporting | [Country statistics and evidence library](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r13/index.html) | [Files](../07_Caribbean_Evidence/R13/) |
