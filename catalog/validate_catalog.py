@@ -60,10 +60,10 @@ def main():
     for path in dashboards + reading + [e["folder"] for e in entries] + [g["folder"] for g in data["groups"]]:
         require((ROOT / path).exists(), f"Unresolved catalogue path: {path}")
     existing = {p.relative_to(ROOT).as_posix() for p in DOCS.rglob("*.html")}
-    exempt = {"docs/index.html", "docs/client-platform.html"}
+    exempt = {"docs/index.html", "docs/research.html", "docs/client-platform.html", "docs/development-intelligence.html", "docs/client-engagement.html", "docs/governance.html"}
     require(existing == (set(dashboards) | {p for p in reading if p.startswith("docs/") and p.endswith(".html")} | exempt), "Public HTML inventory does not match catalogue")
     parser = Links()
-    parser.feed((DOCS / "index.html").read_text(encoding="utf-8"))
+    parser.feed((DOCS / "research.html").read_text(encoding="utf-8"))
     require(parser.cards == len(entries), "Landing page release count differs from catalogue")
     require(len(parser.ids) == len(set(parser.ids)), "Duplicate HTML element id")
     destinations = set()

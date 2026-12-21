@@ -1,10 +1,18 @@
 <p align="center"><img src="assets/bridgewell-logo.png" alt="Bridgewell Advisory" width="190"></p>
 
-# Bridgewell Advisory | Research & evidence
+# Bridgewell Advisory | Development intelligence & consultancy
 
 Caribbean-focused independent research, consultancy methods and reproducible computational demonstrations.
 
-**[Open the research dashboard directory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/)** · **[Open the client platform](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/client-platform.html)** · **[Research catalogue](catalog/README.md)** · **[Literature and reports](catalog/LITERATURE.md)**
+**[Open the integrated Bridgewell website](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/)** · **[Development intelligence](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/development-intelligence.html)** · **[Research dashboard directory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/research.html)** · **[Open the client platform](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/client-platform.html)** · **[Research catalogue](catalog/README.md)** · **[Literature and reports](catalog/LITERATURE.md)**
+
+## Integrated public platform
+
+- [Project scoping and local registration draft](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/client-engagement.html) — non-confidential local data and file references only.
+- [Quality assurance and governance](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/governance.html) — implementation and independent review status.
+- [Platform source, methods and tests](platform/README.md) — reproducible build and public-room validation.
+
+The new public homepage links the 27 existing dashboards without altering their scientific outputs. The development intelligence register integrates previous R13/R14/E01/E02/E03 source metadata with selected additional official publications and a dated CDB watchlist. It is not full-text document ingestion, a live tender feed, a registered client workspace or independently reviewed research.
 
 ## Research areas
 

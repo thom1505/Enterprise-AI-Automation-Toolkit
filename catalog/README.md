@@ -1,6 +1,6 @@
 # Research catalogue
 
-[Research homepage](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/) · [Literature and reports](LITERATURE.md) · [Duplicate-file audit](DUPLICATION_AUDIT.md) · [Original release history](https://github.com/thom1505/Enterprise-AI-Automation-Toolkit/blob/d98a9371cd1ddf03bab2176df1da186d28637b6e/README.md)
+[Research homepage](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/research.html) · [Literature and reports](LITERATURE.md) · [Duplicate-file audit](DUPLICATION_AUDIT.md) · [Original release history](https://github.com/thom1505/Enterprise-AI-Automation-Toolkit/blob/d98a9371cd1ddf03bab2176df1da186d28637b6e/README.md)
 
 A single ordered directory covering 27 research dashboards and 28 indexed release groups. **Featured** means a suggested entry point, not scientific validation. **Supporting** means a complementary capability or evidence layer. **Earlier release** indicates a preceding version retained for provenance.
 

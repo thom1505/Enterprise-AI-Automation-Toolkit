@@ -1,0 +1,32 @@
+name: Bridgewell platform validation
+on:
+  push:
+    branches: [main]
+    paths: ['platform/**','docs/**','catalog/**','07_Caribbean_Evidence/**','08_Economic_Intelligence/**','.github/workflows/platform-ci.yml']
+  pull_request:
+    paths: ['platform/**','docs/**','catalog/**','07_Caribbean_Evidence/**','08_Economic_Intelligence/**','.github/workflows/platform-ci.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Static evidence and catalogue integrity
+        run: |
+          python platform/validate.py
+          python catalog/validate_catalog.py
+          node platform/test_ui.js
+          git diff --exit-code
+      - name: Install browser test dependency
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Browser acceptance
+        run: python platform/browser_acceptance.py

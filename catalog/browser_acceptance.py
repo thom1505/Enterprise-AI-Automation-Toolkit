@@ -26,7 +26,7 @@ def run(base):
             page = browser.new_page(viewport={"width": width, "height": height})
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))
-            page.goto(base, wait_until="domcontentloaded")
+            page.goto(base + "research.html", wait_until="domcontentloaded")
             count = lambda: page.locator("article.card:visible").count()
             assert count() == active, (width, "default")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, "horizontal overflow")
@@ -45,7 +45,7 @@ def run(base):
             page.get_by_role("button", name="Current & supporting").click()
             page.locator("article.card:visible summary").first.click()
             assert page.locator("article.card:visible details[open]").count() == 1
-            page.goto(base + "#scope", wait_until="domcontentloaded")
+            page.goto(base + "research.html#scope", wait_until="domcontentloaded")
             page.wait_for_url("**/client-platform.html#scope")
             assert page.locator("#scope").is_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, "client overflow")

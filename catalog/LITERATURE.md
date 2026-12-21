@@ -1,6 +1,6 @@
 # Literature, research reports and methods
 
-[Research catalogue](README.md) · [Public dashboard directory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/)
+[Research catalogue](README.md) · [Public dashboard directory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/research.html)
 
 Bridgewell working papers, research notes, reports and methods are organized by discipline and release. **These are independent development documents, not peer-reviewed publications unless a document explicitly establishes otherwise.** HTML and PDF formats of the same manuscript are alternatives, not separate research studies.
 
