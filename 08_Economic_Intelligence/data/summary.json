@@ -1,0 +1,22 @@
+{
+  "jurisdictions": 35,
+  "source_entries": 81,
+  "new_source_entries": 66,
+  "inherited_source_entries": 15,
+  "macro_records": 91,
+  "macro_jurisdictions": 25,
+  "macro_indicators": 5,
+  "fiscal_records": 61,
+  "fiscal_jurisdictions": 4,
+  "derived_calculations": 22,
+  "document_tasks": 420,
+  "budget_entry_points": 25,
+  "source_url_count": 75,
+  "data_sha256": {
+    "document_worklist.csv": "507e1dd8d3fe92f25ae0cb8b846cc0724f237267613327e07824b0e32da6de5f",
+    "fiscal_snapshot.csv": "23559b7873df2c4177822f6fa4e0e094f23f25538a474195e55349f8d750acdb",
+    "jurisdictions.json": "77e8ba6128db9eff2e3f22e346b72211f6ee1dcbf4f45670eed0b6c8bef7cec7",
+    "macro_snapshot.csv": "d9cd8cd41f2677f4cf0a1b5fc0096c672c9cbbfcf4a01db02e7bbe7d75033194",
+    "source_registry.csv": "b681150200e6a6c0fc97ce896f34e4605538196f432da9f9d89cec2f562f8982"
+  }
+}

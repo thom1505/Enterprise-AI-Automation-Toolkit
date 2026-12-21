@@ -1,0 +1,282 @@
+[
+  {
+    "id": "TTO",
+    "name": "Trinidad and Tobago",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Pilot",
+    "wdi_code": "TTO"
+  },
+  {
+    "id": "JAM",
+    "name": "Jamaica",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Pilot",
+    "wdi_code": "JAM"
+  },
+  {
+    "id": "GUY",
+    "name": "Guyana",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Pilot",
+    "wdi_code": "GUY"
+  },
+  {
+    "id": "BRB",
+    "name": "Barbados",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Pilot",
+    "wdi_code": "BRB"
+  },
+  {
+    "id": "ATG",
+    "name": "Antigua and Barbuda",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "ATG"
+  },
+  {
+    "id": "BHS",
+    "name": "The Bahamas",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "BHS"
+  },
+  {
+    "id": "BLZ",
+    "name": "Belize",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "BLZ"
+  },
+  {
+    "id": "DMA",
+    "name": "Dominica",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "DMA"
+  },
+  {
+    "id": "GRD",
+    "name": "Grenada",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "GRD"
+  },
+  {
+    "id": "HTI",
+    "name": "Haiti",
+    "scope": "CARICOM",
+    "language": "fr",
+    "priority": "Expansion",
+    "wdi_code": "HTI"
+  },
+  {
+    "id": "MSR",
+    "name": "Montserrat",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": null
+  },
+  {
+    "id": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "KNA"
+  },
+  {
+    "id": "LCA",
+    "name": "Saint Lucia",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "LCA"
+  },
+  {
+    "id": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "scope": "CARICOM",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "VCT"
+  },
+  {
+    "id": "SUR",
+    "name": "Suriname",
+    "scope": "CARICOM",
+    "language": "nl",
+    "priority": "Expansion",
+    "wdi_code": "SUR"
+  },
+  {
+    "id": "AIA",
+    "name": "Anguilla",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": null
+  },
+  {
+    "id": "VGB",
+    "name": "British Virgin Islands",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "VGB"
+  },
+  {
+    "id": "CYM",
+    "name": "Cayman Islands",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "CYM"
+  },
+  {
+    "id": "TCA",
+    "name": "Turks and Caicos Islands",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "TCA"
+  },
+  {
+    "id": "BMU",
+    "name": "Bermuda",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "BMU"
+  },
+  {
+    "id": "DOM",
+    "name": "Dominican Republic",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "es",
+    "priority": "Expansion",
+    "wdi_code": "DOM"
+  },
+  {
+    "id": "PRI",
+    "name": "Puerto Rico",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "es",
+    "priority": "Expansion",
+    "wdi_code": "PRI"
+  },
+  {
+    "id": "ABW",
+    "name": "Aruba",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "nl",
+    "priority": "Expansion",
+    "wdi_code": "ABW"
+  },
+  {
+    "id": "CUW",
+    "name": "Curaçao",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "nl",
+    "priority": "Expansion",
+    "wdi_code": "CUW"
+  },
+  {
+    "id": "SXM",
+    "name": "Sint Maarten",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "SXM"
+  },
+  {
+    "id": "MTQ",
+    "name": "Martinique",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "fr",
+    "priority": "Expansion",
+    "wdi_code": null
+  },
+  {
+    "id": "GLP",
+    "name": "Guadeloupe",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "fr",
+    "priority": "Expansion",
+    "wdi_code": null
+  },
+  {
+    "id": "GUF",
+    "name": "French Guiana",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "fr",
+    "priority": "Expansion",
+    "wdi_code": null
+  },
+  {
+    "id": "BES-BON",
+    "name": "Bonaire",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "nl",
+    "priority": "Expansion",
+    "wdi_code": null
+  },
+  {
+    "id": "BES-SAB",
+    "name": "Saba",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "nl",
+    "priority": "Expansion",
+    "wdi_code": null
+  },
+  {
+    "id": "BES-EUX",
+    "name": "Sint Eustatius",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "nl",
+    "priority": "Expansion",
+    "wdi_code": null
+  },
+  {
+    "id": "VIR",
+    "name": "US Virgin Islands",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "en",
+    "priority": "Expansion",
+    "wdi_code": "VIR"
+  },
+  {
+    "id": "CUB",
+    "name": "Cuba",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "es",
+    "priority": "Expansion",
+    "wdi_code": "CUB"
+  },
+  {
+    "id": "MAF",
+    "name": "Saint Martin",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "fr",
+    "priority": "Expansion",
+    "wdi_code": "MAF"
+  },
+  {
+    "id": "BLM",
+    "name": "Saint Barthélemy",
+    "scope": "Other Caribbean jurisdictions",
+    "language": "fr",
+    "priority": "Expansion",
+    "wdi_code": null
+  }
+]

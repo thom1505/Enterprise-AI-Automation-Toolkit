@@ -4,6 +4,15 @@
 
 Bridgewell working papers, research notes, reports and methods are organized by discipline and release. **These are independent development documents, not peer-reviewed publications unless a document explicitly establishes otherwise.** HTML and PDF formats of the same manuscript are alternatives, not separate research studies.
 
+## Economic, fiscal & commercial intelligence
+
+### E01 — Economic, Fiscal & Commercial Intelligence Observatory (Featured)
+
+- [Methods & data scope](../08_Economic_Intelligence/README.md) — methods
+- [Master source registry](../08_Economic_Intelligence/data/source_registry.csv) — data register
+- [Validation record](../08_Economic_Intelligence/VALIDATION.md) — validation
+- [Research files and reproducibility](../08_Economic_Intelligence/)
+
 ## Caribbean development & inclusive societies
 
 ### R17 — Gender, race relations and inclusive development (Featured)
@@ -268,3 +277,4 @@ These links include the remaining original Markdown/PDF materials, grouped by re
 - [PUBLIC_DEMO_VALIDATION.md](../docs/PUBLIC_DEMO_VALIDATION.md)
 
 Original chronological descriptions: [R16-era README](https://github.com/thom1505/Enterprise-AI-Automation-Toolkit/blob/d98a9371cd1ddf03bab2176df1da186d28637b6e/README.md).
+

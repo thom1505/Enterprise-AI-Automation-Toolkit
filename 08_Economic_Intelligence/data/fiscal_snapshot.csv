@@ -1,0 +1,62 @@
+country,period,stage,measure,value,currency,scale,scope,source_id,locator,note,acquired_on
+TTO,FY2026,Budget estimate,Total revenue,55.367,TTD,billion,Budget statement central fiscal allocations,TTO_FY26,p.128,As presented; not actual spending.,2026-12-21
+TTO,FY2026,Budget estimate,Total expenditure,59.232,TTD,billion,Budget statement central fiscal allocations,TTO_FY26,p.128,As presented; not actual spending.,2026-12-21
+TTO,FY2026,Budget estimate,Oil revenue,11.254,TTD,billion,Budget statement central fiscal allocations,TTO_FY26,p.128,As presented; not actual spending.,2026-12-21
+TTO,FY2026,Budget estimate,Non-oil revenue,43.402,TTD,billion,Budget statement central fiscal allocations,TTO_FY26,p.128,As presented; not actual spending.,2026-12-21
+TTO,FY2026,Budget estimate,Capital revenue,0.711,TTD,billion,Budget statement central fiscal allocations,TTO_FY26,p.128,As presented; not actual spending.,2026-12-21
+TTO,FY2026,Budget estimate,Education and training allocation,8.766,TTD,billion,Budget statement central fiscal allocations,TTO_FY26,p.128,As presented; not actual spending.,2026-12-21
+TTO,FY2026,Budget estimate,Health allocation,8.214,TTD,billion,Budget statement central fiscal allocations,TTO_FY26,p.128,As presented; not actual spending.,2026-12-21
+JAM,2022/23,Actual,Revenue and grants,827775.1,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2022/23,Actual,Total expenditure,819989.0,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2023/24,Actual,Revenue and grants,925283.0,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2023/24,Actual,Total expenditure,924110.8,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2024/25,Actual,Revenue and grants,1058575.6,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2024/25,Actual,Total expenditure,1050899.6,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2025/26,Provisional,Revenue and grants,1066533.2,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2025/26,Provisional,Total expenditure,1157280.3,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2026/27,Estimate,Revenue and grants,1069692.2,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2026/27,Estimate,Total expenditure,1265396.1,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2027/28,Projection,Revenue and grants,1165158.9,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2027/28,Projection,Total expenditure,1330563.4,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2028/29,Projection,Revenue and grants,1239750.2,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2028/29,Projection,Total expenditure,1370781.8,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2029/30,Projection,Revenue and grants,1317114.4,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2029/30,Projection,Total expenditure,1425669.7,JMD,million,Central government,JAM_A3,"Table A3, PDF p.38",,2026-12-21
+JAM,2026/27,Originally approved,Revenue and grants,1083532.3,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Originally approved,Total expenditure,1274191.1,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Originally approved,Recurrent expenditure,1194450.8,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Originally approved,Capital expenditure,79740.4,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Originally approved,Interest,210955.7,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Proposed supplementary,Revenue and grants,1069692.2,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Proposed supplementary,Total expenditure,1265396.1,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Proposed supplementary,Recurrent expenditure,1195655.8,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Proposed supplementary,Capital expenditure,69740.4,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+JAM,2026/27,Proposed supplementary,Interest,198480.2,JMD,million,Central government,JAM_A1,"Table A1, PDF p.35",Distinct document vintage from Table A3.,2026-12-21
+GUY,2024,Actual,Ministry of Finance,55188968,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Budget estimate,Ministry of Finance,65878569,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Revised estimate,Ministry of Finance,65768018,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2026,Budget estimate,Ministry of Finance,62723629,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2024,Actual,Ministry of Agriculture,38013941,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Budget estimate,Ministry of Agriculture,33957450,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Revised estimate,Ministry of Agriculture,33919652,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2026,Budget estimate,Ministry of Agriculture,37889872,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2024,Actual,Ministry of Education,43040382,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Budget estimate,Ministry of Education,57472306,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Revised estimate,Ministry of Education,58677526,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2026,Budget estimate,Ministry of Education,68994299,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2024,Actual,Ministry of Health,58250712,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Budget estimate,Ministry of Health,73385874,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Revised estimate,Ministry of Health,72942085,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2026,Budget estimate,Ministry of Health,89603261,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2024,Actual,Ministry of Human Services and Social Security,46016226,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Budget estimate,Ministry of Human Services and Social Security,56721639,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Revised estimate,Ministry of Human Services and Social Security,62240442,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2026,Budget estimate,Ministry of Human Services and Social Security,76732873,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2024,Actual,"Ministry of Culture, Youth and Sport",3675944,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Budget estimate,"Ministry of Culture, Youth and Sport",4100749,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2025,Revised estimate,"Ministry of Culture, Youth and Sport",4090297,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+GUY,2026,Budget estimate,"Ministry of Culture, Youth and Sport",4733595,GYD,thousand,Central government agency current expenditure,GUY_T6,"Table 6, PDF p.46",Native agency classification; no capital spending.,2026-12-21
+BRB,2023/24,Approved estimate,Current revenue,3499760311,BBD,units,Estimates cover page,BRB_APPROVED,"Cover page, PDF p.1",Expenditure less current revenue is not a harmonised deficit measure.,2026-12-21
+BRB,2023/24,Approved estimate,Total expenditure,4306180805,BBD,units,Estimates cover page,BRB_APPROVED,"Cover page, PDF p.1",Expenditure less current revenue is not a harmonised deficit measure.,2026-12-21
+BRB,2026/27,Draft estimate,Current revenue,4395536769,BBD,units,Estimates cover page,BRB_DRAFT,"Cover page, PDF p.1",Expenditure less current revenue is not a harmonised deficit measure.,2026-12-21
+BRB,2026/27,Draft estimate,Total expenditure,6138584854,BBD,units,Estimates cover page,BRB_DRAFT,"Cover page, PDF p.1",Expenditure less current revenue is not a harmonised deficit measure.,2026-12-21

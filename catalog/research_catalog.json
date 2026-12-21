@@ -2,6 +2,12 @@
   "title": "Bridgewell research and evidence catalogue",
   "groups": [
     {
+      "key": "economics",
+      "title": "Economic, fiscal & commercial intelligence",
+      "folder": "08_Economic_Intelligence",
+      "description": "Caribbean macroeconomic profiles, national fiscal stages, source registry and commercial evidence acquisition."
+    },
+    {
       "key": "evidence",
       "title": "Caribbean development & inclusive societies",
       "folder": "07_Caribbean_Evidence",
@@ -45,6 +51,31 @@
     }
   ],
   "entries": [
+    {
+      "discipline": "economics",
+      "release": "E01",
+      "title": "Economic, Fiscal & Commercial Intelligence Observatory",
+      "status": "current",
+      "dashboard": "docs/economic-intelligence/index.html",
+      "folder": "08_Economic_Intelligence",
+      "reading": [
+        {
+          "title": "Methods & data scope",
+          "path": "08_Economic_Intelligence/README.md",
+          "kind": "methods"
+        },
+        {
+          "title": "Master source registry",
+          "path": "08_Economic_Intelligence/data/source_registry.csv",
+          "kind": "data register"
+        },
+        {
+          "title": "Validation record",
+          "path": "08_Economic_Intelligence/VALIDATION.md",
+          "kind": "validation"
+        }
+      ]
+    },
     {
       "discipline": "evidence",
       "release": "R17",
