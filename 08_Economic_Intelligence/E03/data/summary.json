@@ -1,0 +1,15 @@
+{
+  "sector": 193,
+  "trade": 120,
+  "enterprise": 18,
+  "projects": 15,
+  "awards": 8,
+  "sources": 43,
+  "countries": [
+    "TTO",
+    "GUY",
+    "JAM",
+    "BRB"
+  ],
+  "as_of": "2026-12-21"
+}

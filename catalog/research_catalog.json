@@ -53,6 +53,31 @@
   "entries": [
     {
       "discipline": "economics",
+      "release": "E03",
+      "title": "Caribbean sectoral investment & commercial intelligence",
+      "status": "current",
+      "dashboard": "docs/sector-commercial/index.html",
+      "folder": "08_Economic_Intelligence/E03",
+      "reading": [
+        {
+          "title": "Sector and commercial methods",
+          "path": "08_Economic_Intelligence/E03/README.md",
+          "kind": "methods"
+        },
+        {
+          "title": "Sector spending observations",
+          "path": "08_Economic_Intelligence/E03/data/sector.csv",
+          "kind": "data"
+        },
+        {
+          "title": "Commercial source registry",
+          "path": "08_Economic_Intelligence/E03/data/sources.csv",
+          "kind": "data register"
+        }
+      ]
+    },
+    {
+      "discipline": "economics",
       "release": "E02",
       "title": "Caribbean historical fiscal intelligence",
       "status": "current",

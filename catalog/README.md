@@ -2,7 +2,7 @@
 
 [Research homepage](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/) · [Literature and reports](LITERATURE.md) · [Duplicate-file audit](DUPLICATION_AUDIT.md) · [Original release history](https://github.com/thom1505/Enterprise-AI-Automation-Toolkit/blob/d98a9371cd1ddf03bab2176df1da186d28637b6e/README.md)
 
-A single ordered directory covering 26 research dashboards and 27 indexed release groups. **Featured** means a suggested entry point, not scientific validation. **Supporting** means a complementary capability or evidence layer. **Earlier release** indicates a preceding version retained for provenance.
+A single ordered directory covering 27 research dashboards and 28 indexed release groups. **Featured** means a suggested entry point, not scientific validation. **Supporting** means a complementary capability or evidence layer. **Earlier release** indicates a preceding version retained for provenance.
 
 ## Economic, fiscal & commercial intelligence
 
@@ -10,6 +10,7 @@ Caribbean macroeconomic profiles, national fiscal stages, source registry and co
 
 | Release | Status | Dashboard or publication | Research folder |
 | --- | --- | --- | --- |
+| E03 | Featured | [Caribbean sectoral investment & commercial intelligence](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/sector-commercial/) | [Files](../08_Economic_Intelligence/E03/) |
 | E02 | Featured | [Caribbean historical fiscal intelligence](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/economic-history/) | [Files](../08_Economic_Intelligence/E02/) |
 | E01 | Featured | [Economic, Fiscal & Commercial Intelligence Observatory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/economic-intelligence/) | [Files](../08_Economic_Intelligence/) |
 

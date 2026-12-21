@@ -1,0 +1,121 @@
+country,source,year,flow,category,item,raw,raw_unit,usd_million,share_pct,rank
+TTO,WITS_TTO,2023,Exports (FOB),Total,All reported merchandise,7864,USD million,7864,,
+TTO,WITS_TTO,2023,Exports (FOB),Top partners,United States,2690,USD million,2690,34.21,1
+TTO,WITS_TTO,2023,Exports (FOB),Top partners,China,382,USD million,382,4.86,2
+TTO,WITS_TTO,2023,Exports (FOB),Top partners,Guyana,375,USD million,375,4.77,3
+TTO,WITS_TTO,2023,Exports (FOB),Top partners,Belgium,356,USD million,356,4.52,4
+TTO,WITS_TTO,2023,Exports (FOB),Top partners,Morocco,321,USD million,321,4.09,5
+TTO,WITS_TTO,2023,Exports (FOB),Top HS6 products (abbreviated),Methanol,1545105.09,USD thousand,1545.10509,,1
+TTO,WITS_TTO,2023,Exports (FOB),Top HS6 products (abbreviated),Ammonia,1489395.63,USD thousand,1489.39563,,2
+TTO,WITS_TTO,2023,Exports (FOB),Top HS6 products (abbreviated),Crude petroleum,1149385.61,USD thousand,1149.38561,,3
+TTO,WITS_TTO,2023,Exports (FOB),Top HS6 products (abbreviated),Liquefied natural gas,608777.09,USD thousand,608.7770899999999,,4
+TTO,WITS_TTO,2023,Exports (FOB),Top HS6 products (abbreviated),Direct-reduced iron,588654.52,USD thousand,588.65452,,5
+TTO,WITS_TTO,2023,Exports (FOB),Processing stage,Raw materials,1388,USD million,1388,17.65,
+TTO,WITS_TTO,2023,Exports (FOB),Processing stage,Intermediate goods,4172,USD million,4172,53.06,
+TTO,WITS_TTO,2023,Exports (FOB),Processing stage,Consumer goods,2040,USD million,2040,25.94,
+TTO,WITS_TTO,2023,Exports (FOB),Processing stage,Capital goods,214,USD million,214,2.72,
+TTO,WITS_TTO,2023,Imports (CIF),Total,All reported merchandise,9160,USD million,9160,,
+TTO,WITS_TTO,2023,Imports (CIF),Top partners,United States,3990,USD million,3990,43.56,1
+TTO,WITS_TTO,2023,Imports (CIF),Top partners,China,720,USD million,720,7.86,2
+TTO,WITS_TTO,2023,Imports (CIF),Top partners,Italy,400,USD million,400,4.36,3
+TTO,WITS_TTO,2023,Imports (CIF),Top partners,Brazil,391,USD million,391,4.27,4
+TTO,WITS_TTO,2023,Imports (CIF),Top partners,Japan,243,USD million,243,2.65,5
+TTO,WITS_TTO,2023,Imports (CIF),Top HS6 products (abbreviated),Refined petroleum,3313748.69,USD thousand,3313.74869,,1
+TTO,WITS_TTO,2023,Imports (CIF),Top HS6 products (abbreviated),Agglomerated iron ores,381060.73,USD thousand,381.06073,,2
+TTO,WITS_TTO,2023,Imports (CIF),Top HS6 products (abbreviated),Passenger cars (specified category),231458.69,USD thousand,231.45869,,3
+TTO,WITS_TTO,2023,Imports (CIF),Top HS6 products (abbreviated),Other medicaments,121333.3,USD thousand,121.33330000000001,,4
+TTO,WITS_TTO,2023,Imports (CIF),Top HS6 products (abbreviated),Diesel trucks (specified category),101512.22,USD thousand,101.51222,,5
+TTO,WITS_TTO,2023,Imports (CIF),Processing stage,Raw materials,745,USD million,745,8.14,
+TTO,WITS_TTO,2023,Imports (CIF),Processing stage,Intermediate goods,1038,USD million,1038,11.34,
+TTO,WITS_TTO,2023,Imports (CIF),Processing stage,Consumer goods,5633,USD million,5633,61.5,
+TTO,WITS_TTO,2023,Imports (CIF),Processing stage,Capital goods,1739,USD million,1739,18.98,
+JAM,WITS_JAM,2023,Exports (FOB),Total,All reported merchandise,2002,USD million,2002,,
+JAM,WITS_JAM,2023,Exports (FOB),Top partners,United States,1011,USD million,1011,50.51,1
+JAM,WITS_JAM,2023,Exports (FOB),Top partners,Russian Federation,138,USD million,138,6.9,2
+JAM,WITS_JAM,2023,Exports (FOB),Top partners,Latvia,131,USD million,131,6.55,3
+JAM,WITS_JAM,2023,Exports (FOB),Top partners,Iceland,95,USD million,95,4.74,4
+JAM,WITS_JAM,2023,Exports (FOB),Top partners,United Kingdom,69,USD million,69,3.44,5
+JAM,WITS_JAM,2023,Exports (FOB),Top HS6 products (abbreviated),Refined petroleum,625645.32,USD thousand,625.64532,,1
+JAM,WITS_JAM,2023,Exports (FOB),Top HS6 products (abbreviated),Aluminium oxide,472552.62,USD thousand,472.55262,,2
+JAM,WITS_JAM,2023,Exports (FOB),Top HS6 products (abbreviated),Liquefied natural gas,239681.25,USD thousand,239.68125,,3
+JAM,WITS_JAM,2023,Exports (FOB),Top HS6 products (abbreviated),Other prepared fruit,69469.01,USD thousand,69.46901,,4
+JAM,WITS_JAM,2023,Exports (FOB),Top HS6 products (abbreviated),Aluminium ores,68007.42,USD thousand,68.00742,,5
+JAM,WITS_JAM,2023,Exports (FOB),Processing stage,Raw materials,172,USD million,172,8.59,
+JAM,WITS_JAM,2023,Exports (FOB),Processing stage,Intermediate goods,525,USD million,525,26.24,
+JAM,WITS_JAM,2023,Exports (FOB),Processing stage,Consumer goods,1283,USD million,1283,64.1,
+JAM,WITS_JAM,2023,Exports (FOB),Processing stage,Capital goods,19,USD million,19,0.94,
+JAM,WITS_JAM,2023,Imports (CIF),Total,All reported merchandise,7592,USD million,7592,,
+JAM,WITS_JAM,2023,Imports (CIF),Top partners,United States,3135,USD million,3135,41.29,1
+JAM,WITS_JAM,2023,Imports (CIF),Top partners,China,608,USD million,608,8,2
+JAM,WITS_JAM,2023,Imports (CIF),Top partners,Brazil,365,USD million,365,4.8,3
+JAM,WITS_JAM,2023,Imports (CIF),Top partners,Japan,291,USD million,291,3.83,4
+JAM,WITS_JAM,2023,Imports (CIF),Top partners,Colombia,283,USD million,283,3.73,5
+JAM,WITS_JAM,2023,Imports (CIF),Top HS6 products (abbreviated),Refined petroleum,1076874.21,USD thousand,1076.87421,,1
+JAM,WITS_JAM,2023,Imports (CIF),Top HS6 products (abbreviated),Crude petroleum,486447.49,USD thousand,486.44749,,2
+JAM,WITS_JAM,2023,Imports (CIF),Top HS6 products (abbreviated),Liquefied natural gas,406324.66,USD thousand,406.32466,,3
+JAM,WITS_JAM,2023,Imports (CIF),Top HS6 products (abbreviated),Medicaments,164960.56,USD thousand,164.96056,,4
+JAM,WITS_JAM,2023,Imports (CIF),Top HS6 products (abbreviated),Passenger cars (specified category),155025.24,USD thousand,155.02524,,5
+JAM,WITS_JAM,2023,Imports (CIF),Processing stage,Raw materials,966,USD million,966,12.73,
+JAM,WITS_JAM,2023,Imports (CIF),Processing stage,Intermediate goods,1055,USD million,1055,13.9,
+JAM,WITS_JAM,2023,Imports (CIF),Processing stage,Consumer goods,4395,USD million,4395,57.89,
+JAM,WITS_JAM,2023,Imports (CIF),Processing stage,Capital goods,1175,USD million,1175,15.48,
+GUY,WITS_GUY,2023,Exports (FOB),Total,All reported merchandise,10812,USD million,10812,,
+GUY,WITS_GUY,2023,Exports (FOB),Top partners,Trinidad and Tobago,1904,USD million,1904,17.61,1
+GUY,WITS_GUY,2023,Exports (FOB),Top partners,United States,1785,USD million,1785,16.51,2
+GUY,WITS_GUY,2023,Exports (FOB),Top partners,Singapore,1640,USD million,1640,15.17,3
+GUY,WITS_GUY,2023,Exports (FOB),Top partners,Netherlands,1003,USD million,1003,9.28,4
+GUY,WITS_GUY,2023,Exports (FOB),Top partners,United Kingdom,832,USD million,832,7.69,5
+GUY,WITS_GUY,2023,Exports (FOB),Top HS6 products (abbreviated),Crude petroleum,7170113.16,USD thousand,7170.11316,,1
+GUY,WITS_GUY,2023,Exports (FOB),Top HS6 products (abbreviated),Shipping containers,1258838.15,USD thousand,1258.8381499999998,,2
+GUY,WITS_GUY,2023,Exports (FOB),Top HS6 products (abbreviated),Nonmonetary unwrought gold,581013.97,USD thousand,581.01397,,3
+GUY,WITS_GUY,2023,Exports (FOB),Top HS6 products (abbreviated),Cruise or excursion boats,230035.72,USD thousand,230.03572,,4
+GUY,WITS_GUY,2023,Exports (FOB),Top HS6 products (abbreviated),Drilling parts,229326.86,USD thousand,229.32685999999998,,5
+GUY,WITS_GUY,2023,Exports (FOB),Processing stage,Raw materials,7384,USD million,7384,68.3,
+GUY,WITS_GUY,2023,Exports (FOB),Processing stage,Intermediate goods,938,USD million,938,8.68,
+GUY,WITS_GUY,2023,Exports (FOB),Processing stage,Consumer goods,303,USD million,303,2.8,
+GUY,WITS_GUY,2023,Exports (FOB),Processing stage,Capital goods,2182,USD million,2182,20.18,
+GUY,WITS_GUY,2023,Imports (CIF),Total,All reported merchandise,5230,USD million,5230,,
+GUY,WITS_GUY,2023,Imports (CIF),Top partners,United States,1581,USD million,1581,30.23,1
+GUY,WITS_GUY,2023,Imports (CIF),Top partners,China,645,USD million,645,12.33,2
+GUY,WITS_GUY,2023,Imports (CIF),Top partners,Trinidad and Tobago,625,USD million,625,11.96,3
+GUY,WITS_GUY,2023,Imports (CIF),Top partners,Bahamas,236,USD million,236,4.51,4
+GUY,WITS_GUY,2023,Imports (CIF),Top partners,United Kingdom,224,USD million,224,4.28,5
+GUY,WITS_GUY,2023,Imports (CIF),Top HS6 products (abbreviated),Refined petroleum,984720.21,USD thousand,984.72021,,1
+GUY,WITS_GUY,2023,Imports (CIF),Top HS6 products (abbreviated),Cargo vessels,267240.12,USD thousand,267.24012,,2
+GUY,WITS_GUY,2023,Imports (CIF),Top HS6 products (abbreviated),Drilling parts,160206.4,USD thousand,160.2064,,3
+GUY,WITS_GUY,2023,Imports (CIF),Top HS6 products (abbreviated),Passenger cars (specified category),110863.26,USD thousand,110.86326,,4
+GUY,WITS_GUY,2023,Imports (CIF),Top HS6 products (abbreviated),Rubber gaskets and seals,107879.91,USD thousand,107.87991000000001,,5
+GUY,WITS_GUY,2023,Imports (CIF),Processing stage,Raw materials,185,USD million,185,3.55,
+GUY,WITS_GUY,2023,Imports (CIF),Processing stage,Intermediate goods,822,USD million,822,15.72,
+GUY,WITS_GUY,2023,Imports (CIF),Processing stage,Consumer goods,2347,USD million,2347,44.87,
+GUY,WITS_GUY,2023,Imports (CIF),Processing stage,Capital goods,1876,USD million,1876,35.87,
+BRB,WITS_BRB,2023,Exports (FOB),Total,All reported merchandise,476,USD million,476,,
+BRB,WITS_BRB,2023,Exports (FOB),Top partners,Unspecified,150,USD million,150,31.56,1
+BRB,WITS_BRB,2023,Exports (FOB),Top partners,United States,88,USD million,88,18.5,2
+BRB,WITS_BRB,2023,Exports (FOB),Top partners,Jamaica,34,USD million,34,7.22,3
+BRB,WITS_BRB,2023,Exports (FOB),Top partners,Trinidad and Tobago,34,USD million,34,7.13,4
+BRB,WITS_BRB,2023,Exports (FOB),Top partners,Guyana,26,USD million,26,5.51,5
+BRB,WITS_BRB,2023,Exports (FOB),Top HS6 products (abbreviated),Refined petroleum,165016.14,USD thousand,165.01614,,1
+BRB,WITS_BRB,2023,Exports (FOB),Top HS6 products (abbreviated),Rum,46594.17,USD thousand,46.59417,,2
+BRB,WITS_BRB,2023,Exports (FOB),Top HS6 products (abbreviated),Medicaments,24615.64,USD thousand,24.61564,,3
+BRB,WITS_BRB,2023,Exports (FOB),Top HS6 products (abbreviated),Margarine,14151.18,USD thousand,14.15118,,4
+BRB,WITS_BRB,2023,Exports (FOB),Top HS6 products (abbreviated),"Biscuits, waffles and wafers",13893.75,USD thousand,13.89375,,5
+BRB,WITS_BRB,2023,Exports (FOB),Processing stage,Raw materials,31,USD million,31,6.59,
+BRB,WITS_BRB,2023,Exports (FOB),Processing stage,Intermediate goods,48,USD million,48,10.01,
+BRB,WITS_BRB,2023,Exports (FOB),Processing stage,Consumer goods,369,USD million,369,77.55,
+BRB,WITS_BRB,2023,Exports (FOB),Processing stage,Capital goods,25,USD million,25,5.36,
+BRB,WITS_BRB,2023,Imports (CIF),Total,All reported merchandise,2143,USD million,2143,,
+BRB,WITS_BRB,2023,Imports (CIF),Top partners,United States,814,USD million,814,37.98,1
+BRB,WITS_BRB,2023,Imports (CIF),Top partners,Trinidad and Tobago,461,USD million,461,21.5,2
+BRB,WITS_BRB,2023,Imports (CIF),Top partners,Netherlands,140,USD million,140,6.54,3
+BRB,WITS_BRB,2023,Imports (CIF),Top partners,United Kingdom,104,USD million,104,4.84,4
+BRB,WITS_BRB,2023,Imports (CIF),Top partners,China,76,USD million,76,3.54,5
+BRB,WITS_BRB,2023,Imports (CIF),Top HS6 products (abbreviated),Refined petroleum,513200.85,USD thousand,513.20085,,1
+BRB,WITS_BRB,2023,Imports (CIF),Top HS6 products (abbreviated),Other automobiles,57881.92,USD thousand,57.88192,,2
+BRB,WITS_BRB,2023,Imports (CIF),Top HS6 products (abbreviated),Medicaments,37837.29,USD thousand,37.83729,,3
+BRB,WITS_BRB,2023,Imports (CIF),Top HS6 products (abbreviated),Other prepared foods,26979.89,USD thousand,26.97989,,4
+BRB,WITS_BRB,2023,Imports (CIF),Top HS6 products (abbreviated),Soybeans,15468.15,USD thousand,15.46815,,5
+BRB,WITS_BRB,2023,Imports (CIF),Processing stage,Raw materials,172,USD million,172,8.02,
+BRB,WITS_BRB,2023,Imports (CIF),Processing stage,Intermediate goods,211,USD million,211,9.87,
+BRB,WITS_BRB,2023,Imports (CIF),Processing stage,Consumer goods,1359,USD million,1359,63.44,
+BRB,WITS_BRB,2023,Imports (CIF),Processing stage,Capital goods,387,USD million,387,18.05,

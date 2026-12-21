@@ -10,7 +10,7 @@ Caribbean-focused independent research, consultancy methods and reproducible com
 
 | Discipline | Start here | Research files |
 | --- | --- | --- |
-| Economic, fiscal & commercial intelligence | [Historical fiscal intelligence (E02)](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/economic-history/) · [Economic, Fiscal & Commercial Intelligence Observatory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/economic-intelligence/) | [08_Economic_Intelligence](08_Economic_Intelligence/) |
+| Economic, fiscal & commercial intelligence | [Sectoral & commercial intelligence (E03)](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/sector-commercial/) · [Historical fiscal intelligence (E02)](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/economic-history/) · [Economic, Fiscal & Commercial Intelligence Observatory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/economic-intelligence/) | [08_Economic_Intelligence](08_Economic_Intelligence/) |
 | Caribbean development & inclusive societies | [Intersectional evidence audit](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r17/index.html) · [Inclusive Development Observatory](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r16/index.html) | [07_Caribbean_Evidence](07_Caribbean_Evidence/) |
 | Digital inclusion & forecasting | [Integrated conference working manuscript](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/r10/research-paper.html) | [02_Digital_Inclusion](02_Digital_Inclusion/) |
 | Enterprise AI & supervised workflows | [Supervised consultancy workflows](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/workflow-lab.html) | [01_Enterprise_AI](01_Enterprise_AI/) |

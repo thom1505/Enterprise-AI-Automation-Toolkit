@@ -1,0 +1,19 @@
+country,source,survey_year,fieldwork,sample,indicator,unit,value,note
+JAM,ES_JAM,2024,Jun 2023–Mar 2025,215,Senior management time on regulations,%,6.2,Survey-weighted indicators; not a firm census.
+JAM,ES_JAM,2024,Jun 2023–Mar 2025,215,Operating licence,days,13.4,Survey-weighted indicators; not a firm census.
+JAM,ES_JAM,2024,Jun 2023–Mar 2025,215,Construction permit (median),days,45,Survey-weighted indicators; not a firm census.
+JAM,ES_JAM,2024,Jun 2023–Mar 2025,215,Construction permit (mean),days,62.1,Survey-weighted indicators; not a firm census.
+JAM,ES_JAM,2024,Jun 2023–Mar 2025,215,Import licence,days,18,Survey-weighted indicators; not a firm census.
+JAM,ES_JAM,2024,Jun 2023–Mar 2025,215,Payment under government contract,days,73.8,Survey-weighted indicators; not a firm census.
+BRB,ES_BRB,2023,Jun–Nov 2023,153,Senior management time on regulations,%,5.5,Survey-weighted indicators; not a firm census.
+BRB,ES_BRB,2023,Jun–Nov 2023,153,Operating licence,days,,Survey-weighted indicators; not a firm census.
+BRB,ES_BRB,2023,Jun–Nov 2023,153,Construction permit (median),days,90,Survey-weighted indicators; not a firm census.
+BRB,ES_BRB,2023,Jun–Nov 2023,153,Construction permit (mean),days,104.6,Survey-weighted indicators; not a firm census.
+BRB,ES_BRB,2023,Jun–Nov 2023,153,Import licence,days,,Survey-weighted indicators; not a firm census.
+BRB,ES_BRB,2023,Jun–Nov 2023,153,Payment under government contract,days,88.7,Survey-weighted indicators; not a firm census.
+GUY,ES_GUY,2010,Mar–Jul 2011,165,Senior management time on regulations,%,11.5,Historical survey; not current market conditions.
+GUY,ES_GUY,2010,Mar–Jul 2011,165,Operating licence,days,22.4,Historical survey; not current market conditions.
+GUY,ES_GUY,2010,Mar–Jul 2011,165,Construction permit (median),days,30,Historical survey; not current market conditions.
+GUY,ES_GUY,2010,Mar–Jul 2011,165,Construction permit (mean),days,65.4,Historical survey; not current market conditions.
+GUY,ES_GUY,2010,Mar–Jul 2011,165,Import licence,days,15,Historical survey; not current market conditions.
+GUY,ES_GUY,2010,Mar–Jul 2011,165,Payment under government contract,days,,Historical survey; not current market conditions.
