@@ -41,3 +41,7 @@ A GitHub Actions workflow is supplied for reproducibility and automated tests. T
 ## Production roadmap
 
 Secure identity and role-based authorization; private file storage; upload malware/type/size controls; retention and access policies; approved document extraction and search; scoped human-review and access logs; independent scientific review; monitored data updates; approved team photographs; client project tracking and review. These require stakeholder acceptance, appropriate hosting, and data protection/security assessment before handling confidential client information.
+
+## Public founder profile
+
+The user-approved public Jewel Ali biography is maintained in `profiles/jewel-ali.json`. The generator updates the dedicated website profile, homepage team card, public client demonstrator founder record and retrieval excerpts, and `profiles/Jewel_Ali_Public_Profile.md`. The historical accreditation is user-confirmed, not independently verified. No diplomatic ID details or private CV material are included.

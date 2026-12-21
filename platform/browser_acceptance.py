@@ -23,6 +23,16 @@ def test(base):
             if w<=840:
                 page.get_by_role("button",name="Menu",exact=True).click()
                 assert page.get_by_role("navigation",name="Main navigation").is_visible()
+            page.goto(base+"jewel-ali.html",wait_until="domcontentloaded")
+            page.get_by_role("heading",name="Jewel Ali",exact=True).wait_for()
+            assert page.locator("#expertise article").count()==8
+            assert "Former Chief of Mission" in page.locator(".founder-highlights").inner_text()
+            assert "not been independently reviewed" in page.locator("#leadership").inner_text()
+            overflow()
+            page.goto(base+"client-platform.html#team",wait_until="domcontentloaded")
+            founder=page.locator("#team-list article").filter(has_text="Jewel Ali")
+            founder.get_by_role("link",name="View full professional profile").wait_for()
+            assert "Founder & Lead Consultant" in founder.inner_text()
             page.goto(base+"development-intelligence.html",wait_until="domcontentloaded")
             page.get_by_text("224 source references",exact=False).first.wait_for()
             page.locator("#country").select_option("GUY");assert "Guyana" in page.locator("#country-stats").inner_text()

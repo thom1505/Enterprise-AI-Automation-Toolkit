@@ -39,7 +39,7 @@ class Page(HTMLParser):
             for k in {"href","src"}:
                 if k in a:self.paths.append(a[k])
         if tag=="label" and "for" in a:self.references.append(a["for"])
-pages=["index.html","development-intelligence.html","research.html","client-engagement.html","governance.html"]
+pages=["index.html","development-intelligence.html","research.html","client-engagement.html","governance.html","jewel-ali.html"]
 parsed={}
 for rel in pages:
     f=DOC/rel;parser=Page();parser.feed(f.read_text())
@@ -59,7 +59,10 @@ for rel,p in parsed.items():
             if dest in parsed:assert_(link.fragment in parsed[dest].ids,f"{rel}: broken anchor {target}")
 assert_((DOC/"assets/bridgewell-logo.png").stat().st_size>0,"Original published logo exists")
 # Verify repeat generation byte-for-byte; compare only generated platform artifacts.
-generated=[DOC/"assets/intelligence.json"]+[DOC/p for p in pages if p!="research.html"]
+generated=[DOC/"assets/intelligence.json",DOC/"client-platform.html",P/"profiles/Jewel_Ali_Public_Profile.md"]+[DOC/p for p in pages if p!="research.html"]
+profile=json.loads((P/"profiles/jewel-ali.json").read_text())
+assert_(len(profile["expertise"])==8 and len(profile["highlights"])==4,"Founder profile scope")
+assert_("jewel-ali.html" in (DOC/"index.html").read_text() and "jewel-ali.html" in (DOC/"client-platform.html").read_text(),"Founder profile links")
 old={p:hashlib.sha256(p.read_bytes()).hexdigest() for p in generated}
 subprocess.run([sys.executable,str(P/"build.py")],check=True)
 subprocess.run([sys.executable,str(P/"generate_pages.py")],check=True)

@@ -33,6 +33,8 @@ The [complete catalogue](catalog/README.md) separates featured, supporting and e
 
 Bridgewell Advisory Ltd brings together programme leadership, technical research, engineering, data science and communications.
 
+**Founder & Lead Consultant: Jewel Ali.** [Public professional profile](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/jewel-ali.html) · [Versioned public biography and areas of expertise](platform/profiles/Jewel_Ali_Public_Profile.md).
+
 - [Client platform](https://thom1505.github.io/Enterprise-AI-Automation-Toolkit/client-platform.html): services, project-scoping brief generator and demonstrations.
 - [Client template guide](docs/CLIENT_TEMPLATE_GUIDE.md) and [public demo validation](docs/PUBLIC_DEMO_VALIDATION.md).
 - [Contact Bridgewell](mailto:bridgewelladvisory@gmail.com).

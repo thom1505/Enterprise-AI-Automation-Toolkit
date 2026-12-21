@@ -1,6 +1,7 @@
 """Render consistent static user-facing pages from component content, no dependencies."""
 from pathlib import Path
 import html,json
+from profile_model import replacements,render_markdown,sync_client_platform
 ROOT=Path(__file__).resolve().parents[1]
 P=ROOT/"platform"; DOC=ROOT/"docs"
 data=json.loads((DOC/"assets/intelligence.json").read_text())
@@ -19,8 +20,14 @@ def shell(page,title,description,body,script=""):
 def render(name,title,desc,f,script=""):
     body=(P/"templates"/f).read_text(encoding="utf-8")
     for k,v in summary.items():body=body.replace("{{"+k+"}}",str(v))
+    for k,v in replacements().items():body=body.replace("{{"+k+"}}",v)
+    assert "{{jewel_" not in body
     (DOC/name).write_text(shell(name,title,desc,body,script),encoding="utf-8")
 render("index.html","Development intelligence & consultancy","Caribbean development intelligence, engineering and strategic advisory. Explore official sources, country diagnostics and research.", "home.html")
 render("development-intelligence.html","Development intelligence","Search the source register, compare Caribbean evidence, examine donor policy and procurement notices.","intelligence.html",'<script src="assets/intelligence.js" defer></script>')
 render("client-engagement.html","Scope a project","Prepare a local project brief, select file references, and contact Bridgewell to discuss secure engagement.","engagement.html",'<script src="assets/engagement.js" defer></script>')
 render("governance.html","Quality assurance & governance","Bridgewell's public evidence standards, validation controls and review status.","governance.html")
+
+render("jewel-ali.html","Jewel Ali — Founder & Lead Consultant","Jewel Ali’s public executive biography, areas of expertise, professional highlights and leadership statement.","jewel-ali.html")
+render_markdown()
+sync_client_platform()
