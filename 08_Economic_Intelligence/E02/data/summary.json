@@ -1,0 +1,243 @@
+{
+  "release": "E02",
+  "as_of": "2026-12-21",
+  "countries": 4,
+  "observations": 669,
+  "source_tables": 34,
+  "unique_documents": 28,
+  "variance_pairs": 89,
+  "status_counts": {
+    "Historical revised": 36,
+    "Historical published": 216,
+    "Estimate": 20,
+    "Budget": 103,
+    "Revised budget": 69,
+    "Provisional": 20,
+    "Actual": 171,
+    "Projection": 34
+  },
+  "country_counts": {
+    "TTO": 152,
+    "JAM": 166,
+    "GUY": 213,
+    "BRB": 138
+  },
+  "coverage": [
+    {
+      "country": "TTO",
+      "metric": "rev_grants",
+      "measure": "Revenue and grants",
+      "historical_year_count": 13,
+      "historical_years": "2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2025",
+      "uncovered_years": ""
+    },
+    {
+      "country": "TTO",
+      "metric": "expenditure",
+      "measure": "Total expenditure",
+      "historical_year_count": 13,
+      "historical_years": "2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2025",
+      "uncovered_years": ""
+    },
+    {
+      "country": "TTO",
+      "metric": "current",
+      "measure": "Current / recurrent expenditure",
+      "historical_year_count": 13,
+      "historical_years": "2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2025",
+      "uncovered_years": ""
+    },
+    {
+      "country": "TTO",
+      "metric": "capital",
+      "measure": "Capital expenditure",
+      "historical_year_count": 13,
+      "historical_years": "2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2025",
+      "uncovered_years": ""
+    },
+    {
+      "country": "TTO",
+      "metric": "balance",
+      "measure": "Reported fiscal balance",
+      "historical_year_count": 6,
+      "historical_years": "2019;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2025",
+      "uncovered_years": "2012;2013;2014;2015;2016;2017;2018"
+    },
+    {
+      "country": "TTO",
+      "metric": "debt",
+      "measure": "Debt stock, source-defined",
+      "historical_year_count": 7,
+      "historical_years": "2018;2019;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2025",
+      "uncovered_years": "2012;2013;2014;2015;2016;2017"
+    },
+    {
+      "country": "JAM",
+      "metric": "rev_grants",
+      "measure": "Revenue and grants",
+      "historical_year_count": 13,
+      "historical_years": "2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "",
+      "uncovered_years": "2012"
+    },
+    {
+      "country": "JAM",
+      "metric": "expenditure",
+      "measure": "Total expenditure",
+      "historical_year_count": 13,
+      "historical_years": "2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "",
+      "uncovered_years": "2012"
+    },
+    {
+      "country": "JAM",
+      "metric": "current",
+      "measure": "Current / recurrent expenditure",
+      "historical_year_count": 5,
+      "historical_years": "2016;2017;2018;2019;2020",
+      "nonhistorical_only_years": "",
+      "uncovered_years": "2012;2013;2014;2015;2021;2022;2023;2024;2025"
+    },
+    {
+      "country": "JAM",
+      "metric": "capital",
+      "measure": "Capital expenditure",
+      "historical_year_count": 3,
+      "historical_years": "2016;2017;2024",
+      "nonhistorical_only_years": "2025",
+      "uncovered_years": "2012;2013;2014;2015;2018;2019;2020;2021;2022;2023"
+    },
+    {
+      "country": "JAM",
+      "metric": "balance",
+      "measure": "Reported fiscal balance",
+      "historical_year_count": 10,
+      "historical_years": "2013;2014;2016;2017;2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "",
+      "uncovered_years": "2012;2015;2018;2019"
+    },
+    {
+      "country": "JAM",
+      "metric": "debt",
+      "measure": "Debt stock, source-defined",
+      "historical_year_count": 3,
+      "historical_years": "2023;2024;2025",
+      "nonhistorical_only_years": "",
+      "uncovered_years": "2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022"
+    },
+    {
+      "country": "GUY",
+      "metric": "rev",
+      "measure": "Total revenue",
+      "historical_year_count": 9,
+      "historical_years": "2015;2016;2017;2018;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2019;2025",
+      "uncovered_years": "2012;2013;2014"
+    },
+    {
+      "country": "GUY",
+      "metric": "expenditure",
+      "measure": "Total expenditure",
+      "historical_year_count": 9,
+      "historical_years": "2015;2016;2017;2018;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2019;2025",
+      "uncovered_years": "2012;2013;2014"
+    },
+    {
+      "country": "GUY",
+      "metric": "current",
+      "measure": "Current / recurrent expenditure",
+      "historical_year_count": 9,
+      "historical_years": "2015;2016;2017;2018;2020;2021;2022;2023;2024",
+      "nonhistorical_only_years": "2019;2025",
+      "uncovered_years": "2012;2013;2014"
+    },
+    {
+      "country": "GUY",
+      "metric": "capital",
+      "measure": "Capital expenditure",
+      "historical_year_count": 8,
+      "historical_years": "2015;2016;2017;2018;2020;2022;2023;2024",
+      "nonhistorical_only_years": "2019;2021;2025",
+      "uncovered_years": "2012;2013;2014"
+    },
+    {
+      "country": "GUY",
+      "metric": "before_grants",
+      "measure": "Overall balance before grants",
+      "historical_year_count": 6,
+      "historical_years": "2015;2018;2020;2022;2023;2024",
+      "nonhistorical_only_years": "2016;2017;2021;2025",
+      "uncovered_years": "2012;2013;2014;2019"
+    },
+    {
+      "country": "GUY",
+      "metric": "after_grants",
+      "measure": "Overall balance after grants",
+      "historical_year_count": 5,
+      "historical_years": "2016;2020;2022;2023;2024",
+      "nonhistorical_only_years": "2017;2018;2021;2025",
+      "uncovered_years": "2012;2013;2014;2015;2019"
+    },
+    {
+      "country": "BRB",
+      "metric": "rev",
+      "measure": "Total revenue",
+      "historical_year_count": 12,
+      "historical_years": "2013;2014;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "2015",
+      "uncovered_years": "2012"
+    },
+    {
+      "country": "BRB",
+      "metric": "current",
+      "measure": "Current / recurrent expenditure",
+      "historical_year_count": 12,
+      "historical_years": "2013;2014;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "2015",
+      "uncovered_years": "2012"
+    },
+    {
+      "country": "BRB",
+      "metric": "capital",
+      "measure": "Capital expenditure",
+      "historical_year_count": 10,
+      "historical_years": "2016;2017;2018;2019;2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "",
+      "uncovered_years": "2012;2013;2014;2015"
+    },
+    {
+      "country": "BRB",
+      "metric": "capital_net",
+      "measure": "Capital expenditure & net lending",
+      "historical_year_count": 12,
+      "historical_years": "2013;2014;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "2015",
+      "uncovered_years": "2012"
+    },
+    {
+      "country": "BRB",
+      "metric": "balance",
+      "measure": "Reported fiscal balance",
+      "historical_year_count": 12,
+      "historical_years": "2013;2014;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "2015",
+      "uncovered_years": "2012"
+    },
+    {
+      "country": "BRB",
+      "metric": "debt",
+      "measure": "Debt stock, source-defined",
+      "historical_year_count": 6,
+      "historical_years": "2020;2021;2022;2023;2024;2025",
+      "nonhistorical_only_years": "",
+      "uncovered_years": "2012;2013;2014;2015;2016;2017;2018;2019"
+    }
+  ]
+}

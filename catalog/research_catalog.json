@@ -53,6 +53,31 @@
   "entries": [
     {
       "discipline": "economics",
+      "release": "E02",
+      "title": "Caribbean historical fiscal intelligence",
+      "status": "current",
+      "dashboard": "docs/economic-history/index.html",
+      "folder": "08_Economic_Intelligence/E02",
+      "reading": [
+        {
+          "title": "Historical fiscal methods and limitations",
+          "path": "08_Economic_Intelligence/E02/README.md",
+          "kind": "methods"
+        },
+        {
+          "title": "Historical observations",
+          "path": "08_Economic_Intelligence/E02/data/observations.csv",
+          "kind": "data"
+        },
+        {
+          "title": "Primary publication registry",
+          "path": "08_Economic_Intelligence/E02/data/sources.csv",
+          "kind": "data register"
+        }
+      ]
+    },
+    {
+      "discipline": "economics",
       "release": "E01",
       "title": "Economic, Fiscal & Commercial Intelligence Observatory",
       "status": "current",

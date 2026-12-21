@@ -1,0 +1,90 @@
+country,year,period,metric,measure,unit,plan_status,plan,actual,actual_status,variance,execution_pct,plan_source,actual_source
+TTO,2019,2019,rev_grants,Revenue and grants,TTD million,Budget,47724.2,46748.6,Historical published,-975.6,97.96,TT19B,TT23
+TTO,2019,2019,rev_grants,Revenue and grants,TTD million,Revised budget,47502.8,46748.6,Historical published,-754.2,98.41,TT19B,TT23
+TTO,2019,2019,expenditure,Total expenditure,TTD million,Budget,51776.3,50777.5,Historical published,-998.8,98.07,TT19B,TT23
+TTO,2019,2019,expenditure,Total expenditure,TTD million,Revised budget,52078.4,50777.5,Historical published,-1300.9,97.5,TT19B,TT23
+GUY,2018,2018,rev,Total revenue,GYD million,Budget,201866.9,217020.1,Actual,15153.2,107.51,GY18,GY19M
+GUY,2018,2018,tax,Tax revenue,GYD million,Budget,181370.9,198512.4,Actual,17141.5,109.45,GY18,GY19M
+GUY,2018,2018,expenditure,Total expenditure,GYD million,Budget,256798.6,254631.7,Actual,-2166.9,99.16,GY18,GY19M
+GUY,2018,2018,current,Current / recurrent expenditure,GYD million,Budget,197096.2,199612.3,Actual,2516.1,101.28,GY18,GY19M
+GUY,2018,2018,capital,Capital expenditure,GYD million,Budget,59702.4,55019.4,Actual,-4683.0,92.16,GY18,GY19M
+GUY,2018,2018,interest,Interest expenditure,GYD million,Budget,8716.7,8510.8,Actual,-205.9,97.64,GY18,GY19M
+JAM,2024,2023/24,rev_grants,Revenue and grants,JMD million,Budget,897567.2,925283,Actual,27715.8,103.09,JM24,JM24
+JAM,2024,2023/24,rev_grants,Revenue and grants,JMD million,Revised budget,947666.3,925283,Actual,-22383.3,97.64,JM24,JM24
+JAM,2024,2023/24,tax,Tax revenue,JMD million,Budget,824295.8,831573.9,Actual,7278.1,100.88,JM24,JM24
+JAM,2024,2023/24,tax,Tax revenue,JMD million,Revised budget,856372.3,831573.9,Actual,-24798.4,97.1,JM24,JM24
+JAM,2024,2023/24,expenditure,Total expenditure,JMD million,Budget,887683.6,924110.8,Actual,36427.2,104.1,JM24,JM24
+JAM,2024,2023/24,expenditure,Total expenditure,JMD million,Revised budget,938524,924110.8,Actual,-14413.2,98.46,JM24,JM24
+JAM,2024,2023/24,nondebt_recurrent,Non-debt recurrent expenditure,JMD million,Budget,657153.2,696082,Actual,38928.8,105.92,JM24,JM24
+JAM,2024,2023/24,nondebt_recurrent,Non-debt recurrent expenditure,JMD million,Revised budget,706769,696082,Actual,-10687.0,98.49,JM24,JM24
+JAM,2024,2023/24,interest,Interest expenditure,JMD million,Budget,155157.5,172165.3,Actual,17007.8,110.96,JM24,JM24
+JAM,2024,2023/24,interest,Interest expenditure,JMD million,Revised budget,172727.7,172165.3,Actual,-562.4,99.67,JM24,JM24
+JAM,2024,2023/24,capital,Capital expenditure,JMD million,Budget,75372.9,55863.5,Actual,-19509.4,74.12,JM24,JM24
+JAM,2024,2023/24,capital,Capital expenditure,JMD million,Revised budget,59027.3,55863.5,Actual,-3163.8,94.64,JM24,JM24
+JAM,2025,2024/25,rev_grants,Revenue and grants,JMD million,Budget,1033594.6,1058575.6,Actual,24981.0,102.42,JM24B,JM26
+JAM,2025,2024/25,tax,Tax revenue,JMD million,Budget,899232.8,882755.8,Actual,-16477.0,98.17,JM24B,JM26
+JAM,2025,2024/25,expenditure,Total expenditure,JMD million,Budget,1023725.1,1050899.6,Actual,27174.5,102.65,JM24B,JM26
+GUY,2016,2016,rev,Total revenue,GYD million,Budget,173329.7,177338.9,Actual,4009.2,102.31,GY17,GY18
+GUY,2016,2016,rev,Total revenue,GYD million,Revised budget,174819.5,177338.9,Actual,2519.4,101.44,GY17,GY18
+GUY,2016,2016,tax,Tax revenue,GYD million,Budget,150406.7,151745.5,Actual,1338.8,100.89,GY17,GY18
+GUY,2016,2016,tax,Tax revenue,GYD million,Revised budget,149280.8,151745.5,Actual,2464.7,101.65,GY17,GY18
+GUY,2016,2016,expenditure,Total expenditure,GYD million,Budget,223278.6,216769.9,Actual,-6508.7,97.08,GY17,GY18
+GUY,2016,2016,expenditure,Total expenditure,GYD million,Revised budget,220986,216769.9,Actual,-4216.1,98.09,GY17,GY18
+GUY,2016,2016,current,Current / recurrent expenditure,GYD million,Budget,171094.8,170151.8,Actual,-943.0,99.45,GY17,GY18
+GUY,2016,2016,current,Current / recurrent expenditure,GYD million,Revised budget,173379.6,170151.8,Actual,-3227.8,98.14,GY17,GY18
+GUY,2016,2016,capital,Capital expenditure,GYD million,Budget,52183.8,46618.1,Actual,-5565.7,89.33,GY17,GY18
+GUY,2016,2016,capital,Capital expenditure,GYD million,Revised budget,47606.5,46618.1,Actual,-988.4,97.92,GY17,GY18
+GUY,2017,2017,rev,Total revenue,GYD million,Budget,186029,195077.3,Actual,9048.3,104.86,GY18,GY19
+GUY,2017,2017,rev,Total revenue,GYD million,Revised budget,192689.8,195077.3,Actual,2387.5,101.24,GY18,GY19
+GUY,2017,2017,tax,Tax revenue,GYD million,Budget,162591.9,171150,Actual,8558.1,105.26,GY18,GY19
+GUY,2017,2017,tax,Tax revenue,GYD million,Revised budget,169083.1,171150,Actual,2066.9,101.22,GY18,GY19
+GUY,2017,2017,expenditure,Total expenditure,GYD million,Budget,242563.6,240018.2,Actual,-2545.4,98.95,GY18,GY19
+GUY,2017,2017,expenditure,Total expenditure,GYD million,Revised budget,242258.7,240018.2,Actual,-2240.5,99.08,GY18,GY19
+GUY,2017,2017,current,Current / recurrent expenditure,GYD million,Budget,185805.2,181399.9,Actual,-4405.3,97.63,GY18,GY19
+GUY,2017,2017,current,Current / recurrent expenditure,GYD million,Revised budget,184112.7,181399.9,Actual,-2712.8,98.53,GY18,GY19
+GUY,2017,2017,capital,Capital expenditure,GYD million,Budget,56758.4,58618.3,Actual,1859.9,103.28,GY18,GY19
+GUY,2017,2017,capital,Capital expenditure,GYD million,Revised budget,58146,58618.3,Actual,472.3,100.81,GY18,GY19
+GUY,2021,2021,rev,Total revenue,GYD million,Budget,266024.9,267040.3,Actual,1015.4,100.38,GY22,GY22M
+GUY,2021,2021,rev,Total revenue,GYD million,Revised budget,266231.1,267040.3,Actual,809.2,100.3,GY22,GY22M
+GUY,2021,2021,tax,Tax revenue,GYD million,Budget,242090.8,255085.5,Actual,12994.7,105.37,GY22,GY22M
+GUY,2021,2021,tax,Tax revenue,GYD million,Revised budget,255085.5,255085.5,Actual,0.0,100.0,GY22,GY22M
+GUY,2021,2021,expenditure,Total expenditure,GYD million,Budget,366897.2,387273.6,Actual,20376.4,105.55,GY22,GY22M
+GUY,2021,2021,expenditure,Total expenditure,GYD million,Revised budget,387273.6,387273.6,Actual,0.0,100.0,GY22,GY22M
+GUY,2021,2021,current,Current / recurrent expenditure,GYD million,Budget,263649.4,282887.4,Actual,19238.0,107.3,GY22,GY22M
+GUY,2021,2021,current,Current / recurrent expenditure,GYD million,Revised budget,282887.4,282887.4,Actual,0.0,100.0,GY22,GY22M
+GUY,2021,2021,interest,Interest expenditure,GYD million,Budget,6964.1,7915.7,Actual,951.6,113.66,GY22,GY22M
+GUY,2021,2021,interest,Interest expenditure,GYD million,Revised budget,7915.7,7915.7,Actual,0.0,100.0,GY22,GY22M
+GUY,2022,2022,rev,Total revenue,GYD million,Budget,432015.6,429478.8,Actual,-2536.8,99.41,GY22M,GY23M
+GUY,2022,2022,rev,Total revenue,GYD million,Revised budget,432024.6,429478.8,Actual,-2545.8,99.41,GY22M,GY23M
+GUY,2022,2022,tax,Tax revenue,GYD million,Budget,286816.8,292336.8,Actual,5520.0,101.92,GY22M,GY23M
+GUY,2022,2022,tax,Tax revenue,GYD million,Revised budget,286816.8,292336.8,Actual,5520.0,101.92,GY22M,GY23M
+GUY,2022,2022,expenditure,Total expenditure,GYD million,Budget,529966.3,593096.9,Actual,63130.6,111.91,GY22M,GY23M
+GUY,2022,2022,expenditure,Total expenditure,GYD million,Revised budget,557215.7,593096.9,Actual,35881.2,106.44,GY22M,GY23M
+GUY,2022,2022,current,Current / recurrent expenditure,GYD million,Budget,312127.9,335010.1,Actual,22882.2,107.33,GY22M,GY23M
+GUY,2022,2022,current,Current / recurrent expenditure,GYD million,Revised budget,318367.2,335010.1,Actual,16642.9,105.23,GY22M,GY23M
+GUY,2022,2022,interest,Interest expenditure,GYD million,Budget,9929.4,8958.3,Actual,-971.1,90.22,GY22M,GY23M
+GUY,2022,2022,interest,Interest expenditure,GYD million,Revised budget,9929.4,8958.3,Actual,-971.1,90.22,GY22M,GY23M
+GUY,2023,2023,rev,Total revenue,GYD million,Budget,578554,597931.9,Actual,19377.9,103.35,GY23M,GY24M
+GUY,2023,2023,rev,Total revenue,GYD million,Revised budget,608790.1,597931.9,Actual,-10858.2,98.22,GY23M,GY24M
+GUY,2023,2023,tax,Tax revenue,GYD million,Budget,320109.8,366615,Actual,46505.2,114.53,GY23M,GY24M
+GUY,2023,2023,tax,Tax revenue,GYD million,Revised budget,350345.9,366615,Actual,16269.1,104.64,GY23M,GY24M
+GUY,2023,2023,expenditure,Total expenditure,GYD million,Budget,756033.7,804148.8,Actual,48115.1,106.36,GY23M,GY24M
+GUY,2023,2023,expenditure,Total expenditure,GYD million,Revised budget,847574.7,804148.8,Actual,-43425.9,94.88,GY23M,GY24M
+GUY,2023,2023,current,Current / recurrent expenditure,GYD million,Budget,368233.9,382329.5,Actual,14095.6,103.83,GY23M,GY24M
+GUY,2023,2023,current,Current / recurrent expenditure,GYD million,Revised budget,378415.9,382329.5,Actual,3913.6,101.03,GY23M,GY24M
+GUY,2023,2023,capital,Capital expenditure,GYD million,Budget,387799.8,421819.4,Actual,34019.6,108.77,GY23M,GY24M
+GUY,2023,2023,capital,Capital expenditure,GYD million,Revised budget,469158.8,421819.4,Actual,-47339.4,89.91,GY23M,GY24M
+GUY,2023,2023,interest,Interest expenditure,GYD million,Budget,14068.3,12339.8,Actual,-1728.5,87.71,GY23M,GY24M
+GUY,2023,2023,interest,Interest expenditure,GYD million,Revised budget,14068.3,12339.8,Actual,-1728.5,87.71,GY23M,GY24M
+GUY,2024,2024,rev,Total revenue,GYD million,Budget,717837.2,784589.1,Actual,66751.9,109.3,GY24M,GY26
+GUY,2024,2024,rev,Total revenue,GYD million,Revised budget,821763.5,784589.1,Actual,-37174.4,95.48,GY24M,GY26
+GUY,2024,2024,tax,Tax revenue,GYD million,Budget,408462.1,420180.3,Actual,11718.2,102.87,GY24M,GY26
+GUY,2024,2024,tax,Tax revenue,GYD million,Revised budget,422562.3,420180.3,Actual,-2382.0,99.44,GY24M,GY26
+GUY,2024,2024,expenditure,Total expenditure,GYD million,Budget,1121129.7,1163766.7,Actual,42637.0,103.8,GY24M,GY26
+GUY,2024,2024,expenditure,Total expenditure,GYD million,Revised budget,1161879.1,1163766.7,Actual,1887.6,100.16,GY24M,GY26
+GUY,2024,2024,current,Current / recurrent expenditure,GYD million,Budget,454954.3,517682.1,Actual,62727.8,113.79,GY24M,GY26
+GUY,2024,2024,current,Current / recurrent expenditure,GYD million,Revised budget,484027.7,517682.1,Actual,33654.4,106.95,GY24M,GY26
+GUY,2024,2024,capital,Capital expenditure,GYD million,Budget,666175.4,646084.6,Actual,-20090.8,96.98,GY24M,GY26
+GUY,2024,2024,capital,Capital expenditure,GYD million,Revised budget,677851.4,646084.6,Actual,-31766.8,95.31,GY24M,GY26
+GUY,2024,2024,interest,Interest expenditure,GYD million,Budget,20144.3,16958.2,Actual,-3186.1,84.18,GY24M,GY26
+GUY,2024,2024,interest,Interest expenditure,GYD million,Revised budget,20144.3,16958.2,Actual,-3186.1,84.18,GY24M,GY26

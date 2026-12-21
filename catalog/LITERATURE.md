@@ -6,6 +6,13 @@ Bridgewell working papers, research notes, reports and methods are organized by 
 
 ## Economic, fiscal & commercial intelligence
 
+### E02 — Caribbean historical fiscal intelligence (Featured)
+
+- [Historical fiscal methods and limitations](../08_Economic_Intelligence/E02/README.md) — methods
+- [Historical observations](../08_Economic_Intelligence/E02/data/observations.csv) — data
+- [Primary publication registry](../08_Economic_Intelligence/E02/data/sources.csv) — data register
+- [Research files and reproducibility](../08_Economic_Intelligence/E02/)
+
 ### E01 — Economic, Fiscal & Commercial Intelligence Observatory (Featured)
 
 - [Methods & data scope](../08_Economic_Intelligence/README.md) — methods
