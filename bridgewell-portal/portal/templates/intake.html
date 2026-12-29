@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Submit a project enquiry</h1>
+<p>Share your project requirements and supporting documents with Bridgewell.</p>
+<form id="intake" enctype="multipart/form-data" action="/api/intake" method="post">
+<label>Organization or working name<input name="organization" required maxlength="120" autocomplete="organization"></label>
+<label>Contact email<input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+<label>Service area<select name="service" required><option value="">Choose a service</option>
+{% for service in services %}<option>{{ service }}</option>{% endfor %}</select></label>
+<label>Project details<textarea name="description" required maxlength="4000" rows="6"></textarea></label>
+<label>Supporting documents<input name="documents" type="file" multiple accept=".pdf,.docx,.xlsx,.csv,.txt"></label>
+<p class="hint">Up to 3 files, 8 MB each. PDF, DOCX, XLSX, CSV and TXT. Scanned PDFs require OCR before submission. Password-protected documents are unsupported.</p>
+<p class="notice">Files and extracted text will be stored privately for authorized Bridgewell staff to review. Share only information you have permission to provide. Avoid highly sensitive personal data.</p>
+<label class="check"><input name="consent" value="yes" type="checkbox" required> I understand and agree to this submission.</label>
+<button type="submit">Submit securely</button>
+<p id="result" role="status" aria-live="polite"></p>
+</form>
+<script src="/static/intake.js" defer></script>
+{% endblock %}

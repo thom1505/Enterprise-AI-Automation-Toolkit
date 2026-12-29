@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Project records | Bridgewell{% endblock %}
+{% block content %}
+<h1>Project records</h1>
+<form method="get" action="/staff"><label>Search organizations, descriptions and extracted text
+<input name="q" maxlength="100" value="{{ q }}"></label><button>Search</button></form>
+{% if projects %}<ul class="records">
+{% for p in projects %}<li><a href="/staff/projects/{{ p.id }}">{{ p.organization }}</a>
+<span>{{ p.service }} · {{ p.created_at }}</span></li>{% endfor %}</ul>
+<p class="hint">Showing up to 200 recent matching records.</p>
+{% else %}<p>No matching records.</p>{% endif %}
+<form action="/staff/logout" method="post"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Sign out</button></form>
+{% endblock %}
