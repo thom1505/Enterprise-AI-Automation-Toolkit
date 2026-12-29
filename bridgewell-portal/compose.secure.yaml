@@ -1,0 +1,6 @@
+services:
+  portal:
+    volumes:
+      - type: bind
+        source: ${PORTAL_DATA_PATH:?Set PORTAL_DATA_PATH to an encrypted host directory}
+        target: /data

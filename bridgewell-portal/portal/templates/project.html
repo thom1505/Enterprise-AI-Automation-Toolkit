@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Project record | Bridgewell{% endblock %}
+{% block content %}
+<a href="/staff">Back to records</a>
+<h1>{{ project.organization }}</h1>
+<p>{{ project.service }} · {{ project.created_at }}</p>
+<p>Contact {{ project.email }}</p><p class="preserve">{{ project.description }}</p>
+<h2>Documents</h2>
+{% for doc in documents %}
+<article><h3>{{ doc.name }}</h3><p>{{ doc.size }} bytes</p>
+<a class="button" href="/staff/documents/{{ doc.id }}">Download original</a>
+<details><summary>Extracted text{% if doc.truncated %} (truncated){% endif %}</summary>
+{% if doc.extracted_text %}<pre>{{ doc.extracted_text }}</pre>{% else %}<p>No text found. This may be a scanned document.</p>{% endif %}
+</details></article>
+{% else %}<p>No documents submitted.</p>{% endfor %}
+<details><summary>Delete project and documents</summary>
+<form method="post" action="/staff/projects/{{ project.id }}/delete">
+<input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="confirm" value="delete">
+<p>This removes the record and its stored files. Backups may retain copies.</p><button class="danger">Confirm deletion</button></form></details>
+{% endblock %}
